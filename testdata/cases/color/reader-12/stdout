@@ -1,0 +1,4 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mPROPNAME[0m[1;31m;[0m[0;34mN=1,2,3,4,5,6,"7,8",9,10,"^'11^'"[0m[1;31m:[0m[0;32mpropValue[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

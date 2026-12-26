@@ -1,0 +1,7 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught Error: Call to undefined method Sabre\VObject\Component\VCalendar::convert() in /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php:369
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(189): Sabre\VObject\Cli->convert()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/bin/vobject(26): Sabre\VObject\Cli->main()
+#2 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php on line 369

@@ -1,0 +1,253 @@
+BEGIN
+ :VCAL
+ ENDAR
+VERSI
+	ON:2.
+	0
+BEGIN
+ :VEVE
+ NT
+UID:f
+ oobar
+SEQUE
+ NCE:1
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+ DEE;P
+ ARTST
+ AT=NE
+ EDS-A
+ CTION
+ ;CN=O
+ ne:ma
+ ilto:
+ one@e
+ xampl
+ e.org
+DTSTA
+	RT:20
+	14072
+	4T120
+	000Z
+SUMMA
+	RY:Da
+	ily s
+	print
+END:V
+	EVENT
+BEGIN
+	:VEVE
+	NT
+UID:f
+	oobar
+SEQUE
+ NCE:1
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+	DEE;P
+	ARTST
+	AT=AC
+	CEPTE
+	D;CN=
+	One:m
+	ailto
+	:one@
+	examp
+	le.or
+	g
+DTSTA
+	RT:20
+	14072
+	6T120
+	000Z
+RECUR
+ RENCE
+ -ID:2
+ 01407
+ 26T12
+ 0000Z
+END:V
+	EVENT
+BEGIN
+ :VEVE
+ NT
+UID:f
+ oobar
+SEQUE
+ NCE:1
+ORGAN
+ IZER;
+ CN=St
+ runk:
+ mailt
+ o:str
+ unk@e
+ xampl
+ e.org
+ATTEN
+	DEE;P
+	ARTST
+	AT=DE
+	CLINE
+	D;CN=
+	One:m
+	ailto
+	:one@
+	examp
+	le.or
+	g
+DTSTA
+ RT:20
+ 14072
+ 4T120
+ 000Z
+RECUR
+	RENCE
+	-ID:2
+	01407
+	24T12
+	0000Z
+END:V
+ EVENT
+BEGIN
+ :VEVE
+ NT
+UID:f
+ oobar
+SEQUE
+ NCE:1
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+	DEE;P
+	ARTST
+	AT=TE
+	NTATI
+	VE;CN
+	=One:
+	mailt
+	o:one
+	@exam
+	ple.o
+	rg
+DTSTA
+ RT:20
+ 14072
+ 8T120
+ 000Z
+RECUR
+	RENCE
+	-ID:2
+	01407
+	28T12
+	0000Z
+END:V
+ EVENT
+BEGIN
+ :VEVE
+ NT
+UID:f
+	oobar
+SEQUE
+	NCE:1
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+ DEE;P
+ ARTST
+ AT=AC
+ CEPTE
+ D;CN=
+ One:m
+ ailto
+ :one@
+ examp
+ le.or
+ g
+DTSTA
+ RT:20
+ 14072
+ 9T120
+ 000Z
+RECUR
+	RENCE
+	-ID:2
+	01407
+	29T12
+	0000Z
+END:V
+	EVENT
+BEGIN
+	:VEVE
+	NT
+UID:f
+	oobar
+SEQUE
+	NCE:1
+ORGAN
+ IZER;
+ CN=St
+ runk:
+ mailt
+ o:str
+ unk@e
+ xampl
+ e.org
+ATTEN
+	DEE;P
+	ARTST
+	AT=DE
+	CLINE
+	D;CN=
+	One:m
+	ailto
+	:one@:\n\;
+	examp
+	le.or
+	g
+DTSTA
+	RT:20
+	14072
+	5T120
+	000Z
+RECUR
+ RENCE
+ -ID:2
+ 01407
+ 25T12
+ 0000Z
+END:V
+ EVENT
+END:V
+ CALEN
+ DAR

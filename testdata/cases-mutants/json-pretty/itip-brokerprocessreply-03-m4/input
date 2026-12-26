@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:1.0
+BEGIN:VEVENT
+SEQUENCE:2
+uid:foobar
+attendee:mailto:foo@example.org
+organizer:mailto:bar@example.org
+END:VEVENT
+END:VCALENDAR

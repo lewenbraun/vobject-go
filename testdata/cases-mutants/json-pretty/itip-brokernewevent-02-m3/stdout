@@ -1,0 +1,18 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vtodo",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo,\ud83d\ude00bar"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,14 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught TypeError: Sabre\VObject\Document::getClassNameForPropertyValue(): Argument #1 ($valueParam) must be of type string, array given, called in /home/lik2/projects/corgi-project/upstream/vobject/lib/Document.php on line 196 and defined in /home/lik2/projects/corgi-project/upstream/vobject/lib/Document.php:224
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Document.php(196): Sabre\VObject\Document->getClassNameForPropertyValue()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(469): Sabre\VObject\Document->createProperty()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(235): Sabre\VObject\Parser\MimeDir->readProperty()
+#3 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(183): Sabre\VObject\Parser\MimeDir->parseLine()
+#4 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(97): Sabre\VObject\Parser\MimeDir->parseDocument()
+#5 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(610): Sabre\VObject\Parser\MimeDir->parse()
+#6 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(143): Sabre\VObject\Cli->readInput()
+#7 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(68): ExtendedCli->runExpand()
+#8 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(318): ExtendedCli->main()
+#9 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Document.php on line 224

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:foo
+N:Doe;;;;;;
+FN:Doe
+FN;CHARSET=Windows-1252:Doeÿ
+END:VCARD

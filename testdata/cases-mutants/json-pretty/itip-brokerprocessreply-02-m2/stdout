@@ -1,0 +1,39 @@
+[
+    "vcalendar",
+    [
+        [
+            "method",
+            {},
+            "text",
+            "REPLY"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED"
+                    },
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    0
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ]
+            ],
+            []
+        ]
+    ]
+]

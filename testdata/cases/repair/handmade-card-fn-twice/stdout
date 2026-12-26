@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:A
+FN:B
+N:Doe;John;Q;Mr;Jr
+KIND:individual
+KIND:group
+UID:d4b14252-b3f4-472a-9b25-54204f39c36a
+END:VCARD

@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["method",{},"text","REPLY"]],[["vevent",[["attendee",{"partstat":"ACCEPTED"},"cal-address","mailto:foo@example.org"],["organizer",{},"cal-address","mailto:ba;\n\u20acr@example.org"],["sequence",{},"integer",2],["recurrence-id",{"tzid":"Europe\/Moscow"},"date-time","2014-07-25T00:00:00"],["uid",{},"text","foobar"]],[]]]]

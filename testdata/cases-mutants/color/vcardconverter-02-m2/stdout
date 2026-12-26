@@ -1,0 +1,13 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m3.0[0m[0m
+[0m[1;33mFN[0m[1;31m:[0m[0;32mSteve[0m[0m
+[0m[1;33mTEL[0m[1;31m;[0m[0;34mPREF=1[0m[1;31m;[0m[0;34mTYPE=HOME[0m[1;31m:[0m[0;32m+1 555 666 777[0m[0m
+[0m[0mITEM1[0m[1;31m.[0m[1;33mTEL[0m[1;31m:[0m[0;32m+1 444 555 666[0m[0m
+[0m[0mITEM1[0m[1;31m.[0m[1;33mX-ABLABEL[0m[1;31m:[0m[0;32mCustomLabel[0m[0m
+[0m[1;33mPHOTO[0m[1;31m:[0m[0membedded binary stripped. (0 bytes)[0m[0m
+[0m[1;33mPHOTO[0m[1;31m;[0m[0;34mX-PARAM=FOO[0m[1;31m:[0m[0membedded binary stripped. (0 bytes)[0m[0m
+[0m[1;33mPHOTO[0m[1;31m:[0m[0membedded binary stripped. (0 bytes)[0m[0m
+[0m[1;33mX-ODD[0m[1;31m:[0m[0;32m[0m[0m
+[0m[1;33mKIND[0m[1;31m:[0m[0;32mORG[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

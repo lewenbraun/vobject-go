@@ -1,0 +1,29 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "percent-complete",
+            {},
+            "unknown",
+            "1.50"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Euro \u20ac"
+        ]
+    ]
+]

@@ -1,0 +1,23 @@
+[
+    "vcard",
+    [
+        [
+            "priority",
+            {},
+            "unknown",
+            "-12"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "lang",
+            {},
+            "language-tag",
+            "de"
+        ]
+    ]
+]

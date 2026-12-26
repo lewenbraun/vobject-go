@@ -1,0 +1,7 @@
+begin:VCARD
+VERSION;VALUE=TEXT:4.0
+uid:foo
+FN:John Doe
+TEL;TYPE=HOME:+1234
+x-odd;VALUE=INTEGER:12
+end:VCARD

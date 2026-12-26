@@ -1,0 +1,43 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Doe;z",
+                "Jon,x",
+                ",x",
+                ";z",
+                ",y"
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Jon Doe"
+        ],
+        [
+            "email",
+            {
+                "x-intern": null
+            },
+            "text",
+            "foo@example.org"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ]
+    ]
+]

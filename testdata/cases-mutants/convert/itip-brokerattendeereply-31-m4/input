@@ -1,0 +1,91 @@
+BEGIN
+ :VCAL
+ ENDAR
+VERSI
+ ON:2.
+ 0
+BEGIN
+	:VEVE
+	NT
+UID:f
+ oobar
+SUMMA
+ RY:B-
+ day p
+ arty
+SEQUE
+ NCE:1
+ORGAN
+ IZER;
+ CN=St
+ runk:
+ mailt
+ o:str
+ unk@e
+ xampl
+ e.org
+DTSTA
+ RT:20
+ 14071
+ 6T120
+ 000Z
+RRULE
+ :FREQ
+X-ODD;VALUE=DURATION:P1DT2H
+ =DAIL
+ Y
+END:V
+ EVENT
+BEGIN
+	:VEVE
+	NT
+UID:f
+ oobar
+RECUR
+	RENCE
+	-ID:2
+	01407
+	17T12
+	0000Z
+SUMMA
+ RY:B-
+ RY:B-
+ day p
+ arty
+SEQUE
+	NCE:1
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+	DEE;P
+	ARTST
+	AT=AC
+	CEPTE
+	D;CN=
+	One:m
+	ailto
+	:one@
+	examp
+	le.or
+	g
+DTSTA
+	RT:20
+	14071
+	7T120
+	000Z
+RRULE
+	:FREQ
+	=DAIL
+	Y
+END:V
+	EVENT
+end:V
+ CALEN
+ DAR

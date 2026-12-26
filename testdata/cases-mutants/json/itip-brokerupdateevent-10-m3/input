@@ -1,0 +1,27 @@
+BEGIN:VCALEN
+	DAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+SEQUENCE:1
+ORGANIZER;CN
+	=Strunk:mail
+	to:strunk@ex
+	ample.org
+ATTENDEE;CN=
+ Strunk;PARTS
+ TAT=ACCEPTED
+ :mailto:stru
+ nk@example.o
+ rg
+ATTENDEE;CN=
+	One:mailto:o
+	ne@example.o
+	rg
+DTSTART:2014
+	0716T120000Z
+DTEND:201407
+ 16T130000Z
+END:VEVENT
+END:VCALENDA
+ R

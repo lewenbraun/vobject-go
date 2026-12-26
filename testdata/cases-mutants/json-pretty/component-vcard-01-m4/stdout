@@ -1,0 +1,47 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "percent-complete",
+            {},
+            "unknown",
+            "abc"
+        ],
+        [
+            "email",
+            {
+                "type": "home"
+            },
+            "text",
+            "1@example.org"
+        ],
+        [
+            "email",
+            {
+                "type": "home"
+            },
+            "text",
+            "1@example.org"
+        ],
+        [
+            "email",
+            {
+                "type": "work"
+            },
+            "text",
+            "2@example.org"
+        ]
+    ]
+]

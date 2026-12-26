@@ -1,0 +1,9 @@
+begin:VCALENDAR
+BEGIN:VEVENT
+uid:foobar
+sequence:1
+ORGANIZER;CN=Strunk:mailto:strunk@example.org
+attendee;CN=One:mailto:one@example.org
+DTSTART;VALUE=DATE:20140716
+end:VEVENT
+END:VCALENDAR

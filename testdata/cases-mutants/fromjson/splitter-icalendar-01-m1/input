@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["uid",{},"text","foo"],["dtstamp",{"x-text":"a\nb^c\"d"},"date-time","2014-01-22T23:32:26Z"],["dtstart",{},"date-time","2014-01-01T07:00:00Z"]],[]]]]

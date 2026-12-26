@@ -1,0 +1,7 @@
+BEGIN:VCALENDAR
+BEGIN:VEVENT
+SEQUENCE;TYPE=home,voice:0
+ATTACH;FMTTYPE=application/postscript:ftp://example.com/pu\:b/reports/r-960
+ 812.ps
+END:VEVENT
+END:VCALENDAR

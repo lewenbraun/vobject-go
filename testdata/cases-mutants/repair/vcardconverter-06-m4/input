@@ -1,0 +1,53 @@
+﻿BEGIN
+ :VCAR
+ D
+VERSI
+	ON:3.
+	0
+PRODI
+	D:foo
+FN;CH
+	ARSET
+	=UTF-
+	8:Ste
+	ve
+TEL;T
+ YPE=P
+ REF,H
+ OME:+
+ 1 555
+  666 
+ 777
+PHOTO
+ ;ENCO
+ DING=
+ b;TYP
+ E=JPE
+ G:Zm9
+ v
+PHOTO
+ ;ENCO
+ DING=
+ b;TYP
+ E=GIF
+ :Zm9v
+PHOTO
+	;X-PA
+	RAM=F
+	OO;EN
+	CODIN
+	G=b;T
+	YPE=P
+	NG:Zm
+	9v
+PHOTO
+ ;VALU
+ E=URI
+ :http
+ ://ex
+ ample
+ .org/
+ foo.p
+ ng
+END:V
+	CARD

@@ -1,0 +1,23 @@
+[
+    "vcalendar",
+    [
+        [
+            "geo",
+            {},
+            "float",
+            [
+                0,
+                18
+            ]
+        ],
+        [
+            "propname",
+            {
+                "paramname": "paramvalue"
+            },
+            "unknown",
+            "propValue:anotherrandomstring"
+        ]
+    ],
+    []
+]

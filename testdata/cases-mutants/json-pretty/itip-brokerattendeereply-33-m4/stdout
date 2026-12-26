@@ -1,0 +1,60 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "Team meeting"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    7
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED",
+                        "cn": "One"
+                    },
+                    "cal-address",
+                    "mailto:one@example.org"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,60 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-036-1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T03:07:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "count": 7,
+                        "interval": "2",
+                        "byyearday": "1"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

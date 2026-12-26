@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:GROUP
+MEMBER:mailto:someone@example.com
+MEMBER:mailto:sometwo@example.com
+UID:85a8db5a-35f2-485a-8a10-076e86d3d9df
+END:VCARD

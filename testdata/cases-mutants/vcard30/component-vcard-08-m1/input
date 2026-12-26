@@ -1,0 +1,5 @@
+begin:VCARD
+VERSION:2.0
+fn;ENCODING=8BIT:John Doe\;\€
+UID:foo
+END:VCARD

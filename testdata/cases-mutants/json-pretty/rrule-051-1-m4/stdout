@@ -1,0 +1,56 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests\u20ac"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-09-07T09:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "byweekno": "20",
+                        "byday": [
+                            "TU",
+                            "FR"
+                        ]
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Doe;John;;;
+FN:John Doe
+ADR;CHARSET=UTF-8;WORK:;;Münster Str. 1;Münster;;48143;Deutschland
+UID:1cd6baaf-d9e5-49a3-be94-403ad0a48a0b
+END:VCARD

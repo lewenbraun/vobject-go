@@ -1,0 +1,11 @@
+begin:VCALENDAR
+version:2.0
+METHOD:R\;\NEPLY
+BEGIN:VEVENT
+attendee;PARTSTAT=ACCEPTED:mailto:crasher@example.org
+ORGANIZER:mailto:bar@example.org
+sequence:2
+UID:foobar
+uid:foobar
+end:VEVENT
+END:VCALENDAR

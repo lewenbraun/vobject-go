@@ -1,0 +1,9 @@
+begin:VCARD
+version:3.0
+n:Gump;Forrest;;Mr.
+X-ODD:
+FN;ENCODING=QUOTED-PRINTABLE;CHARSET=ISO-8859-1:Forrest Gé\,\ump=
+=0A
+bday:foo
+X-SABRE-BDAY;X-SABRE-VCARD-UID=foo;X-SABRE-VCARD-FN=Forrest Gump:BDAY
+END:VCARD

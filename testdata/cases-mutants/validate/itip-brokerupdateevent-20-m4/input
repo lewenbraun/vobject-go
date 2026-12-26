@@ -1,0 +1,139 @@
+BEGIN
+ :VCAL
+ ENDAR
+VERSI
+ ON:2.
+ 0
+BEGIN
+	:VEVE
+	NT
+UID:f
+ oobar
+SEQUE
+	NCE:1
+SUMMA
+	RY:fo
+	o
+RRULE
+	:FREQ
+	=MONT
+	HLY;C
+	OUNT=
+	400;B
+	YDAY=
+	2WE;B
+	YSETP
+	OS=0
+ORGAN
+ IZER;
+ CN=St
+ runk:
+ mailt
+ o:str
+ unk@e
+ xampl
+ e.org
+ATTEN
+	DEE;C
+	N=Str
+	unk;P
+	ARTST
+	AT=AC
+	CEPTE
+	D:mai
+	lto:s
+	trunk
+	@exam
+	ple.o
+	rg
+ATTEN
+	DEE;C
+	N=One
+	:mail
+	to:on
+	e@exa
+	mple.
+	org
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Londo
+	n:201
+	40716
+	T1200
+	00
+DTEND
+	;TZID
+	=Euro
+	pe/Lo
+	ndon:
+	20140
+	716T1
+	30000
+END:V
+	EVENT
+BEGIN
+	:VEVE
+	NT
+UID:f
+	oobar
+SEQUE
+	NCE:1
+SUMMA
+ RY:fo
+ o
+RECUR
+	RENCE
+	-ID;T
+	ZID=E
+	urope
+	/Lond
+	on:20
+	14072
+	3T120
+	000
+ORGAN
+ IZER;
+ CN=St
+ runk:
+ mailt
+ o:str
+ unk@e
+ xampl
+ e.org
+ATTEN
+ DEE;C
+ N=Str
+ unk;P
+ ARTST
+ AT=AC
+ CEPTE
+ D:mai
+ lto:s
+ trunk
+ @exam
+ ple.o
+ rg
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Londo
+	n:201
+	40723
+	T1200
+	00
+DTEND
+ ;TZID
+ =Euro
+ pe/Lo
+ ndon:;ENCODING=8BIT:
+ 20140
+ 723T1
+ 30000
+END:V
+	EVENT
+END:V
+ CALEN
+ DAR

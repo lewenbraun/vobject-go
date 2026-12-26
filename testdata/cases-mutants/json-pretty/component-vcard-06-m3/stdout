@@ -1,0 +1,29 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "x-odd",
+            {},
+            "unknown",
+            "FREQ=DAILY\\;COUNT=2"
+        ],
+        [
+            "x-odd",
+            {},
+            "unknown",
+            "FREQ=DAILY\\;COUNT=2"
+        ]
+    ]
+]

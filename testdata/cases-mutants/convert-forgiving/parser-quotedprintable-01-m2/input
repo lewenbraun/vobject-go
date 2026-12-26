@@ -1,0 +1,8 @@
+BEGIN:VCARD
+ 
+VERSION:2.1
+n:Doe;John;;;
+FN:John Doe
+adr;WORK;CHARSET=UTF-8;ENCODING=QUOTED-PRINTABLE:
+Str. 1;M=C3=BCnster;;48143;Deutschland
+end:VCARD

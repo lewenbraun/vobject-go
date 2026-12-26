@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+FN;P1=value1; P2=value2:v€,alue
+GEO:1.5;2
+UID:1234
+END:VCARD

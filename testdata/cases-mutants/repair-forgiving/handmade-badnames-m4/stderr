@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [REPAIRED] The property name: X_FOO/BAR contains invalid characters. Only A-Z, 0-9 and - are allowed (property: "X-FOOBAR")
+  [REPAIRED] The property name: X-LOWER_CASE contains invalid characters. Only A-Z, 0-9 and - are allowed (property: "X-LOWER-CASE")
+  [REPAIRED] VERSION MUST appear exactly once in a VCALENDAR component

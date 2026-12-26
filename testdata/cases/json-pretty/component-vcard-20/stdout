@@ -1,0 +1,23 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "nickname",
+            {},
+            "text",
+            "JohnDoe"
+        ]
+    ]
+]

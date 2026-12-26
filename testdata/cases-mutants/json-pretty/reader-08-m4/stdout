@@ -1,0 +1,14 @@
+[
+    "vcalendar",
+    [
+        [
+            "dtstart",
+            {
+                "tzid": "EST5EDT"
+            },
+            "date-time",
+            "2011-05-29T00:00:00"
+        ]
+    ],
+    []
+]

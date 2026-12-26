@@ -1,0 +1,14 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught Error: Call to undefined method Sabre\VObject\Property\FloatValue::setQuotedPrintableValue() in /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php:477
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(235): Sabre\VObject\Parser\MimeDir->readProperty()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(221): Sabre\VObject\Parser\MimeDir->parseLine()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(183): Sabre\VObject\Parser\MimeDir->parseLine()
+#3 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(97): Sabre\VObject\Parser\MimeDir->parseDocument()
+#4 /home/lik2/projects/corgi-project/upstream/vobject/lib/Reader.php(48): Sabre\VObject\Parser\MimeDir->parse()
+#5 /home/lik2/projects/corgi-project/upstream/vobject/lib/Splitter/ICalendar.php(47): Sabre\VObject\Reader::read()
+#6 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(220): Sabre\VObject\Splitter\ICalendar->__construct()
+#7 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(69): ExtendedCli->runSplit()
+#8 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(318): ExtendedCli->main()
+#9 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php on line 477

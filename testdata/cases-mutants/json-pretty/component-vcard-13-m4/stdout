@@ -1,0 +1,20 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {
+                "encoding": "QUOTED-PRINTABLE",
+                "type": "HOME"
+            },
+            "text",
+            "foo"
+        ]
+    ]
+]

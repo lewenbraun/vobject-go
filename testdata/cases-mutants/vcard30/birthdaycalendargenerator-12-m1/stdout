@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Gump;Forrest;;Mr.;
+FN:Forrest Gump
+BDAY;X-APPLE-OMIT-YEAR=1604:1604--
+UID;TYPE=CELL,VOICE;UTF-8=:foo
+END:VCARD

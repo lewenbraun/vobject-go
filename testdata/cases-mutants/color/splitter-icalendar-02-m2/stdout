@@ -1,0 +1,7 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoo1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mUID[0m[1;31m;[0m[0;34mTYPE=HOME,WORK[0m[1;31m:[0m[0;32mfoo2[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

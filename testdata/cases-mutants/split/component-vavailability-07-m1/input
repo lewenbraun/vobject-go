@@ -1,0 +1,7 @@
+begin:VCALENDAR
+version:2.0
+prodid:-//id
+begin:VAVAILABILITY
+UID:foo@test
+end:VAVAILABILITY
+end:VCALENDAR

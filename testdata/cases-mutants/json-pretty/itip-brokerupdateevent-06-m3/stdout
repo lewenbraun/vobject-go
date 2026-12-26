@@ -1,0 +1,74 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    7
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": [
+                            "One",
+                            "Doe, John"
+                        ]
+                    },
+                    "cal-address",
+                    "mailto:one@example.org"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-16T12:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-16T13:00:00"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "WEEKLY"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

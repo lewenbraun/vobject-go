@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION;WORK:4.0
+UID:foo
+ORG:A\Nécme Co.
+ORG:Acme Co.
+FN:Acme Co.
+END:VCARD

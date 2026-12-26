@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Foo\;z;\;z;\,y;\,y;\,x
+ATTACH;ENCODING=BASE64;VALUE=BINARY:Zm9vYmFy
+END:VCARD

@@ -1,0 +1,263 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Apple Inc.\/\/Mac OS X 10.9.4\/\/EN"
+        ],
+        [
+            "calscale",
+            {},
+            "text",
+            "GREGORIAN"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [
+                [
+                    "tzid",
+                    {},
+                    "text",
+                    "America\/Toronto"
+                ],
+                [
+                    "tzid",
+                    {},
+                    "text",
+                    "America\/Toronto"
+                ]
+            ],
+            [
+                [
+                    "daylight",
+                    [
+                        [
+                            "tzoffsetfrom",
+                            {},
+                            "utc-offset",
+                            "-05:00"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "bymonth": "3",
+                                "byday": "2SU"
+                            }
+                        ],
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "2007-03-11T02:00:00"
+                        ],
+                        [
+                            "tzname",
+                            {},
+                            "text",
+                            "EDT"
+                        ],
+                        [
+                            "tzoffsetto",
+                            {},
+                            "utc-offset",
+                            "-04:00"
+                        ]
+                    ],
+                    []
+                ],
+                [
+                    "standard",
+                    [
+                        [
+                            "tzoffsetfrom",
+                            {},
+                            "utc-offset",
+                            "-04:00"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "bymonth": "11",
+                                "byday": "1SU"
+                            }
+                        ],
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "2007-11-04T02:00:00"
+                        ],
+                        [
+                            "tzname",
+                            {},
+                            "text",
+                            "EST"
+                        ],
+                        [
+                            "tzoffsetto",
+                            {},
+                            "utc-offset",
+                            "-05:00"
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "transp",
+                    {},
+                    "text",
+                    "OPAQUE"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-08-13T20:00:00"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "MAILTO:o@example.org"
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "20140813T212317Z-6646-1000-1221-23@evert-ubuntu"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2014-08-13T21:22:21Z"
+                ],
+                [
+                    "location",
+                    {},
+                    "text",
+                    "Online"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "CANCELLED"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    4
+                ],
+                [
+                    "class",
+                    {},
+                    "text",
+                    "PUBLIC"
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "Testing evolution"
+                ],
+                [
+                    "last-modified",
+                    {},
+                    "date-time",
+                    "2014-08-13T21:25:41Z"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto",
+                        "x-unknown": null
+                    },
+                    "date-time",
+                    "2014-08-13T18:00:00"
+                ],
+                [
+                    "created",
+                    {
+                        "tzid": "Europe\/Berlin"
+                    },
+                    "date-time",
+                    "2014-08-13T21:25:10Z"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cutype": "INDIVIDUAL",
+                        "language": "en",
+                        "partstat": "NEEDS-ACTION",
+                        "role": "REQ-PARTICIPANT",
+                        "rsvp": "TRUE"
+                    },
+                    "cal-address",
+                    "MAILTO:a2@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cutype": "INDIVIDUAL",
+                        "language": "en",
+                        "partstat": "ACCEPTED",
+                        "role": "REQ-PARTICIPANT",
+                        "rsvp": "TRUE"
+                    },
+                    "cal-address",
+                    "MAILTO:o@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cutype": "INDIVIDUAL",
+                        "language": "en",
+                        "partstat": "NEEDS-ACTION",
+                        "role": "REQ-PARTICIPANT",
+                        "rsvp": "TRUE"
+                    },
+                    "cal-address",
+                    "MAILTO:a1@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cutype": "INDIVIDUAL",
+                        "language": "en",
+                        "partstat": "NEEDS-ACTION",
+                        "role": "REQ-PARTICIPANT",
+                        "rsvp": "TRUE"
+                    },
+                    "cal-address",
+                    "MAILTO:a3@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

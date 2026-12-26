@@ -1,0 +1,8 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mX-PROP[0m[1;31m;[0m[0;34mX-PARAM=3[0m[1;31m:[0m[0;32m1234256[0m[0m
+[0m[1;33mX-PROP[0m[1;31m;[0m[0;34mX-PARAM=3[0m[1;31m:[0m[0;32m1234256[0m[0m
+[0m[1;33mATTACH[0m[1;31m;[0m[0;34mVALUE=BINARY[0m[1;31m;[0m[0;34mENCODING=BASE64[0m[1;31m:[0m[0membedded binary stripped. (0 bytes)[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

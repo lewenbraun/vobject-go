@@ -1,0 +1,6 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.,
+0
+  [ERROR] The supplied value (20140520T\) is not a correct DATE-TIME (property: "DTSTART")
+  [ERROR] The value type (DATE or DATE-TIME) must be identical for DUE and DTSTART (property: "DUE")
+  [ERROR] Only iCalendar version 2.0 as defined in rfc5545 is supported.

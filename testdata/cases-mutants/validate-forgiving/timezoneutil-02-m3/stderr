@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0	
+  [ERROR] PRODID MUST appear exactly once in a VCALENDAR component
+  [ERROR] Only iCalendar version 2.0 as defined in rfc5545 is supported.

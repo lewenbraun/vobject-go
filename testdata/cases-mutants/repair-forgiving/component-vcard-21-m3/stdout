@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:foo
+NICKNAME:JohnDoe
+FN;ENCODING=QUOTED-PRINTABLE;CHARSET=UTF-8;X-TEXT="with:colon;semi,comma":c
+ olon\;semi\,comma":JohnDoeé
+END:VCARD

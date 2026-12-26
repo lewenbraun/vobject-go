@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+UID:foo
+ORG:A\nécme Co.
+ORG:Acme Co.
+FN:Acme Co.
+END:VCARD

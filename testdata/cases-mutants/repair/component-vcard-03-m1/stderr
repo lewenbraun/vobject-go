@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 3.0
+  [REPAIRED] ENCODING=BASE64 has been transformed to ENCODING=B. (property: "ATTACH")
+  [REPAIRED] Adding a UID to a vCard property is recommended.
+  [REPAIRED] The FN property must appear in the VCARD component exactly 1 time

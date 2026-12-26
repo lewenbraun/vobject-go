@@ -1,0 +1,5 @@
+BEGIN:VCALENDAR
+geo:abc;def
+version:2.0
+prodid;TYPE="HOME","WORK":vobject
+END:VCALENDAR

@@ -1,0 +1,65 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-11T22:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-08-11T23:00:00Z"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk",
+                        "x-empty": ""
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk",
+                        "x-empty": ""
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "White",
+                        "schedule-agent": "CLIENT",
+                        "x-text": "with:colon;semi,comma"
+                    },
+                    "cal-address",
+                    "mailto:white@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

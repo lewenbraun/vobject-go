@@ -1,0 +1,30 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0\\:\ud83d\ude00\\:"
+        ],
+        [
+            "priority",
+            {},
+            "integer",
+            0
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "YoYo"
+        ]
+    ],
+    [
+        [
+            "vtodo",
+            [],
+            []
+        ]
+    ]
+]

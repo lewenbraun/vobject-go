@@ -1,0 +1,29 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "YoYo"
+        ]
+    ],
+    [
+        [
+            "vtodo",
+            [],
+            []
+        ]
+    ]
+]

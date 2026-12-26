@@ -1,0 +1,44 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar13"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2010-01-01T22:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2010-01-01T22:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2010-01-01T23:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

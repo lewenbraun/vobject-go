@@ -1,0 +1,150 @@
+[
+    "vcalendar",
+    [
+        [
+            "method",
+            {},
+            "text",
+            "REQUEST"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [
+                [
+                    "tzid",
+                    {},
+                    "text",
+                    "foo"
+                ],
+                [
+                    "x-microsoft-cdo-tzid",
+                    {},
+                    "unknown",
+                    "2000"
+                ]
+            ],
+            [
+                [
+                    "standard",
+                    [
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "1601-01-01T03:00:00"
+                        ],
+                        [
+                            "tzoffsetfrom",
+                            {},
+                            "utc-offset",
+                            "+02:00"
+                        ],
+                        [
+                            "tzoffsetto",
+                            {},
+                            "utc-offset",
+                            "+01:00"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "wkst": "MO",
+                                "interval": "1",
+                                "bymonth": "10",
+                                "byday": "-1SU"
+                            }
+                        ]
+                    ],
+                    []
+                ],
+                [
+                    "daylight",
+                    [
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "1601-01-01T02:00:00"
+                        ],
+                        [
+                            "tzoffsetfrom",
+                            {},
+                            "utc-offset",
+                            "+01:00"
+                        ],
+                        [
+                            "tzoffsetto",
+                            {},
+                            "utc-offset",
+                            "+02:00"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "wkst": "MO",
+                                "interval": "1",
+                                "bymonth": "3",
+                                "byday": "-1SU"
+                            }
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2012-04-16T09:21:49Z"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "foo"
+                    },
+                    "date-time",
+                    "2012-04-18T10:00:00Z"
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "Begin Unterhaltsreinigung"
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "040000008200E00074C5B7101A82E0080000000010DA091DC31BCD010000000000000000100000008FECD2E607780649BE5A4C9EE6418CBC"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "Sarajevo, Skopje, Sofija, Vilnius, Warsaw, Zagreb"
+                    },
+                    "date-time",
+                    "2012-04-18T10:30:00"
+                ]
+            ],
+            []
+        ]
+    ]
+]

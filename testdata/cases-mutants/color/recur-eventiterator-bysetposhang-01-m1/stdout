@@ -1,0 +1,12 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32m-//Sabre//Sabre VObject 3.4.2//EN [0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mTest event 1😀€€[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=Europe/Copenhagen[0m[1;31m:[0m[0;32m20150101T170000[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY	[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mb4071499-6fe4-418a-83b8-2b8d5ebb38e4 [0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

@@ -1,0 +1,8 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (20140724T000000Z  ) is not a correct DATE-TIME (property: "DTSTART")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] The supplied value (201407) is not a correct DATE-TIME (property: "DTEND")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] DTEND MUST NOT appear more than once in a VEVENT component
+  [ERROR] PRODID MUST appear exactly once in a VCALENDAR component

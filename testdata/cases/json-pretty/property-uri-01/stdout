@@ -1,0 +1,25 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "url",
+                    {},
+                    "uri",
+                    "http:\/\/example.org\/"
+                ]
+            ],
+            []
+        ]
+    ]
+]

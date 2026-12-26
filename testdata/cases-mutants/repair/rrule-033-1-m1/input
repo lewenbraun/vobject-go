@@ -1,0 +1,41 @@
+BEGIN
+ :VCAL
+ ENDAR
+VERSI
+	ON:2.
+	0
+PRODI
+	D:rru
+	le-te
+	sts
+BEGIN
+	:VEVE
+	NT
+UID:r
+	rule-
+	033-1
+DTSTA
+ MP:20
+ 11010
+ 1T000
+ 000Z
+DTSTA
+	RT:20
+	11040
+	7T000
+	000Z
+DURAT
+ ION:P
+ T1H
+RRULE
+ :FREQ
+ =YEAR
+ LY;CO
+ UNT=6
+ ;BYMO
+ NTHDA
+ Y=24;
+ BYMON
+ TH=
+END:V
+	EVENT

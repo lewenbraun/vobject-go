@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 3.0
+  [ERROR] Property is not valid UTF-8! Steveÿ (property: "FN")
+  [ERROR] ENCODING=BASE64 is not valid for this document type. (property: "TEL")
+  [WARNING] Adding a UID to a vCard property is recommended.

@@ -1,0 +1,1 @@
+convert --format=vcard40 INPUT

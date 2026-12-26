@@ -1,0 +1,2 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+[1;31mError: BYYEARDAY in RRULE must have value(s) from 1 to 366, or -366 to -1![0m

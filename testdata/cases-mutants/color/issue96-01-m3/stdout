@@ -1,0 +1,7 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.1[0m[0m
+[0m[1;33mSOURCE[0m[1;31m:[0m[0;32mYahoo Contacts (http://contacts.yahoo.com)[0m[0m
+[0m[1;33mURL[0m[1;31m;[0m[0;34mCHARSET=utf-8[0m[1;31m;[0m[0;34mENCODING=QUOTED-PRINTABLE[0m[1;31m;[0m[0;34mX-LOWER=value[0m[1;31m:[0m[0;32m[0m[0m
+[0m[1;33mHTTP[0m[1;31m;[0m[0;34mTYPE=HOME,WORK[0m[1;31m:[0m[0;32m//www.example.org[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

@@ -1,0 +1,57 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-03T12:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "count": 400,
+                        "bymonth": "2",
+                        "byhour": "0"
+                    }
+                ],
+                [
+                    "exdate",
+                    {},
+                    "date-time",
+                    "2014-08-03T12:00:00Z"
+                ],
+                [
+                    "summary",
+                    {
+                        "encoding": "QUOTED-PRINTABLE",
+                        "charset": "Windows-1252"
+                    },
+                    "text",
+                    "Original"
+                ]
+            ],
+            []
+        ]
+    ]
+]

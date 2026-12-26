@@ -1,0 +1,1 @@
+["vcalendar",[["version",{"type":["PREF","INTERNET","WORK"]},"text",""]],[["vevent",[["uid",{},"text","foobar"],["rrule",{},"recur",{"freq":"WEEKLY"}],["summary",{},"text","Original"]],[]]]]

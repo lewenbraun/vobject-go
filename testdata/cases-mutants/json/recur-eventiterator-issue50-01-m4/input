@@ -1,0 +1,444 @@
+BEGIN
+ :VCAL
+ ENDAR
+VERSI
+	ON:2.
+	0
+PRODI
+ D:-//
+ Mozil
+ la.or
+ g/NON
+ SGML 
+ Mozil
+ la Ca
+ lenda
+ r V1.
+ 1//EN
+BEGIN
+ :VTIM
+ EZONE
+TZID:
+	Europ
+	e/Bru
+	ssels
+X-LIC
+	-LOCA
+	TION:
+	Europ
+	e/Bru
+	ssels
+BEGIN
+ :DAYL
+ IGHT
+TZOFF
+ SETFR
+ OM:+0
+ 100
+TZOFF
+	SETTO
+	:+020
+	0
+TZNAM
+	E:CES
+	T
+DTSTA
+	RT:19
+	70032
+	9T020
+	000
+RRULE
+	:FREQ
+	=YEAR
+	LY;BY
+	DAY=-
+	1SU;B
+	YMONT
+	H=3
+END:D
+ AYLIG
+ HT
+BEGIN
+	:STAN
+	DARD
+TZOFF
+	SETFR
+	OM:+0
+	200
+TZOFF
+	SETTO
+	:+010
+	0
+TZNAM
+	E:CET
+DTSTA
+	RT:19
+	70102
+	5T030
+	000
+RRULE
+	:FREQ
+	=YEAR
+	LY;BY
+	DAY=-
+	1SU;B
+	YMONT
+	H=10
+END:S
+	TANDA
+	RD
+END:V
+ TIMEZ
+ ONE
+BEGIN
+ :VEVE
+ NT
+CREAT
+	ED:20
+	13070
+	5T142
+	510Z
+LAST-
+	MODIF
+	IED:2
+	01307
+	15T13
+	2556Z
+DTSTA
+	MP:20
+	13071
+	5T132
+	556Z
+UID:1
+ aef0b
+ 27-3d
+ 92-45
+ 81-82
+ 9a-11
+ 999dd
+ 36724
+SUMMA
+	RY:We
+	rken
+RRULE
+ :FREQ
+ =DAIL
+ Y;COU
+ NT=5
+DTSTA
+ RT;TZ
+ ID=Eu
+ rope/
+ Bruss
+ els:2
+ 01307
+ 15T09
+ 0000
+DTEND
+ ;TZID
+ =Euro
+ pe/Br
+ ussel
+ s:201
+ 30715
+ T1700
+ 00
+LOCAT
+ ION:J
+ ob
+DESCR
+	IPTIO
+	N:Vri
+	j
+X-MOZ
+ -GENE
+ RATIO
+ N:9
+END:V
+ EVENT
+BEGIN
+ :VEVE
+ NT
+CREAT
+ ED:20
+ 13071
+ 5T081
+ 654Z
+LAST-
+ MODIF
+ IED:2
+ 01307
+ 15T11
+ 0931Z
+DTSTA
+	MP:20
+	13071
+	5T110
+	931Z
+UID:1
+	aef0b
+	27-3d
+	92-45
+	81-82
+	9a-11
+	999dd
+	36724
+SUMMA
+	RY:We
+	rken
+RECUR
+	RENCE
+	-ID;T
+	ZID=E
+	urope
+	/Brus
+	sels:
+	20130
+	719T0
+	90000
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Bruss
+	els:2
+	01307
+	19T07
+	0000
+DTEND
+	;TZID
+	=Euro
+	pe/Br
+	ussel
+	s:201
+	30719
+	T1500
+	00
+SEQUE
+	NCE:1
+LOCAT
+ ION:J
+ ob
+DESCR
+	IPTIO
+	N:Vri
+	j
+X-MOZ
+ -GENE
+ RATIO
+ N:1
+END:V
+	EVENT
+BEGIN
+ :VEVE
+ NT
+CREAT
+	ED:20
+	13071
+	5T111
+	654Z
+LAST-
+	MODIF
+	IED:2
+	01307
+	15T13
+	2556Z
+DTSTA
+ MP:20
+ 13071
+ 5T132
+ 556Z
+UID:1
+	aef0b
+	27-3d
+	92-45
+	81-82
+	9a-11
+	999dd
+	36724
+SUMMA
+ RY:We
+ rken
+RECUR
+	RENCE
+	-ID;T
+	ZID=E
+	urope
+	/Brus
+	sels:
+	20130
+	716T0
+	90000
+DTSTA
+ RT;TZ
+ ID=Eu
+ rope/
+ Bruss
+ els:2
+ 01307
+ 16T07
+ 0000
+DTEND
+	;TZID
+	=Euro
+	pe/Br
+	ussel
+	s:201
+	30716
+	T1500
+	00
+SEQUE
+	NCE:1
+LOCAT
+ ION:J:é\,,
+ ob
+X-MOZ
+ -GENE
+ RATIO
+ N:2
+END:V
+ EVENT
+BEGIN
+	:VEVE
+	NT
+CREAT
+ ED:20
+ 13071
+ 5T125
+ 942Z
+LAST-
+ MODIF
+ IED:2
+ 01307
+ 15T13
+ 0023Z
+DTSTA
+ MP:20
+X-ODD;VALUE=UTC-OFFSET:+0530
+ 13071
+ 5T130
+ 023Z
+UID:1
+	aef0b
+	27-3d
+	92-45
+	81-82
+	9a-11
+	999dd
+	36724
+SUMMA
+ RY:We
+ rken
+RECUR
+	RENCE
+	-ID;T
+	ZID=E
+	urope
+	/Brus
+	sels:
+	20130
+	717T0
+	90000
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Bruss
+	els:2
+	01307
+	17T07
+	0000
+DTEND
+	;TZID
+	=Euro
+	pe/Br
+	ussel
+	s:201
+	30717
+	T1500
+	00
+SEQUE
+ NCE:1
+LOCAT
+	ION:J
+	ob
+X-MOZ
+ -GENE
+ RATIO
+ N:3
+END:V
+ EVENT
+BEGIN
+ :VEVE
+ NT
+CREAT
+ ED:20
+ 13071
+ 5T130
+ 024Z
+LAST-
+ MODIF
+ IED:2
+ 01307
+ 15T13
+ 0034Z
+DTSTA
+ MP:20
+ 13071
+ 5T130
+ 034Z
+UID:1
+ aef0b
+ 27-3d
+ 92-45
+ 81-82
+ 9a-11
+ 999dd
+ 36724
+SUMMA
+	RY:We
+	rken
+RECUR
+ RENCE
+ -ID;T
+ ZID=E
+ urope
+ /Brus
+ sels:
+ 20130
+ 718T0
+ 90000
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Bruss
+	els:2
+	01307
+	18T09
+	0000
+DTEND
+ ;TZID
+ =Euro
+ pe/Br
+ ussel
+ s:201
+ 30718
+ T1700
+ 00
+LOCAT
+	ION:J
+	ob
+X-MOZ
+	-GENE
+	RATIO
+	N:5
+DESCR
+	IPTIO
+	N:Vri
+	j
+END:V
+	EVENT
+END:V
+	CALEN
+	DAR

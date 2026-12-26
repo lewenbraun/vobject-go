@@ -1,0 +1,35 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "geo",
+                    {},
+                    "float",
+                    [
+                        90,
+                        180,
+                        7
+                    ]
+                ],
+                [
+                    "description",
+                    {},
+                    "text",
+                    "T\ud83d\ude00\nhis is a descr\ud83d\ude00,iption\nwith a linebreak and a ; , and :"
+                ]
+            ],
+            []
+        ]
+    ]
+]

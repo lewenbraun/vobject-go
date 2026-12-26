@@ -1,0 +1,25 @@
+BEGIN:VCALEN
+	DAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+SEQUENCE;x-lower=value:1
+ORGANIZER;CN
+ =Strunk:mail
+ to:strunk@ex
+ ample.org
+ATTENDEE;CN=
+ One:mailto:o
+ ne@example.o
+ rg
+RECURRENCE-I
+ D:20140724T1
+ 20000Z
+DTSTART:2014
+	0724T120000Z
+SUMMARY;ENCODING=QUOTED-PRINTABLE;CHARSET=Windows-1252:Dail=C3=A9t=C3=A9
+	y spri\,é\N
+	nt
+END:VEVENT
+END:VCALENDA
+	R

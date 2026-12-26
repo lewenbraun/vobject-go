@@ -1,0 +1,35 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prop1",
+            {},
+            "text",
+            "BLABLA"
+        ],
+        [
+            "prop1",
+            {},
+            "text",
+            "BLABLA"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [],
+            []
+        ],
+        [
+            "vevent",
+            [],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+PERCENT-COMPLETE:abc
+EMAIL;TYPE=home:1@example.org
+EMAIL;TYPE=home:1@example.org
+EMAIL;TYPE=work:2@example.org
+END:VCARD

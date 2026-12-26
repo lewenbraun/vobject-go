@@ -1,0 +1,41 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "x-text": "a\nb^c\"d"
+            },
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {
+                "x-odd": "a=b"
+            },
+            "text",
+            "-\/\/id"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo@test"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-10-05T13:32:25Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

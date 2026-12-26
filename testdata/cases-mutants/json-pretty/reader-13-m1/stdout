@@ -1,0 +1,20 @@
+[
+    "vcalendar",
+    [
+        [
+            "propname",
+            {
+                "type": [
+                    "HOME",
+                    "WORK",
+                    "WORK",
+                    "VOICE",
+                    "PREF"
+                ]
+            },
+            "unknown",
+            "propValue"
+        ]
+    ],
+    []
+]

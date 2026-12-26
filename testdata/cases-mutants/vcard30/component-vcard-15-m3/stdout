@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+GEO:abc\;def
+UID:foo
+N:Doe;John;;;;;
+FN;TYPE=WORK:John Doe
+END:VCARD

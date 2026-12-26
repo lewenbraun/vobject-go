@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Steve
+TEL;PREF=1;TYPE=HOME:+1 555 66
+	6 777
+PHOTO:data:image/jpeg;base64,Z
+	m9v
+PHOTO:data:image/gif;base64,Zm
+ 9v
+PHOTO;X-PARAM=FOO:data:image/p
+	ng;base64,Zm9v
+PHOTO;X-PARAM=FOO:data:image/p
+ ng;base64,Zm9v
+PHOTO:http://example.org/foo.p
+ ng
+END:VCARD

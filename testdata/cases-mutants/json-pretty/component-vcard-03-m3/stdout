@@ -1,0 +1,35 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "geo",
+            {},
+            "text",
+            "1.5;2"
+        ],
+        [
+            "email",
+            {},
+            "text",
+            "1@example.org"
+        ],
+        [
+            "email",
+            {},
+            "text",
+            "2@example.org"
+        ]
+    ]
+]

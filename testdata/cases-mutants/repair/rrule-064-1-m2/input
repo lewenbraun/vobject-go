@@ -1,0 +1,43 @@
+BEGIN
+ :VCAL;LANGUAGE=en-US;LANGUAGE=de:
+ ENDAR
+VERSI
+	ON:2.
+	0
+PRODI
+ D:rru
+ le-te
+ sts
+BEGIN
+	:VEVE
+	NT
+UID:r
+	rule- 
+	064-1
+DTSTA
+ MP:20
+ 11010
+ 1T000 
+ 000Z
+DTSTA
+ RT:20
+ 15010
+ 1T001 
+ 500Z
+DURAT
+ ION:P
+ T1H
+RRULE
+ :FREQ
+ =MONT
+ HLY;B
+ YDAY=	
+ 2TU;B
+ YSETP
+ OS=2  
+END:V
+	EVENT
+END:V
+	CALEN  
+	
+	DAR

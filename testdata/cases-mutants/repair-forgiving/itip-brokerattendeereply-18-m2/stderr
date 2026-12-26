@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [REPAIRED] PRODID MUST appear exactly once in a VCALENDAR component
+  [ERROR] An iCalendar object must have at least 1 component.

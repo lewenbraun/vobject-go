@@ -1,0 +1,46 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar3"
+                ],
+                [
+                    "transp",
+                    {},
+                    "text",
+                    "TRANSPARENT"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T14:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "interval": "0",
+                        "byweekno": "1"
+                    }
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2011-01-01T15:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

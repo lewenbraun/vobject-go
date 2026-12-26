@@ -1,0 +1,8 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (2026-01-01) is not a correct DATE (property: "DTSTART")
+  [ERROR] The supplied value (2026-01-01) is not a correct DATE (property: "DTSTART")
+  [ERROR] The supplied value (20260101T250000Z) is not a correct DATE-TIME (property: "DTEND")
+  [ERROR] The supplied value (20260132) is not a correct DATE-TIME (property: "EXDATE")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] DTSTART MUST appear exactly once in a VEVENT component

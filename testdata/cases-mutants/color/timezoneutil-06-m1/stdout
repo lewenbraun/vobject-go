@@ -1,0 +1,37 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32m-//Ximian//NONSGML Evolution Calendar//EN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;33mTZID[0m[1;31m:[0m[0;32m/freeassociation.sourceforge.net/Tzfile/SystemV/EST5EDT[0m[0m
+[0m[1;33mX-LIC-LOCATION[0m[1;31m:[0m[0;32mSystemV/EST5EDT[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;33mTZNAME[0m[1;31m:[0m[0;32mEST[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m19701104T020000[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mYEARLY[0m[1;31m;[0m[0;32m1SU[0m[1;31m;[0m[0;32m11[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m:[0m[0;32m-0400[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m-0500[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mDAYLIGHT
+[0m[1;33mTZNAME[0m[1;31m:[0m[0;32mEDT[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mX-TEXT="a^nb^^c^'d"[0m[1;31m:[0m[0;32m19700311T020000[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mYEARLY[0m[1;31m;[0m[0;32m2SU[0m[1;31m;[0m[0;32m3[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m:[0m[0;32m-0500[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m-0400[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mDAYLIGHT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32m20121026T021107Z-6301-1000-1-0@chAir[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20120905T172126Z[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=/freeassociation.sourceforge.net/Tzfile/SystemV/EST5EDT[0m[1;31m:[0m[0;32m20120000T153000[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mTZID=/freeassociation.sourceforge.net/Tzfile/SystemV/EST5EDT[0m[1;31m:[0m[0;32m20121026T160000[0m[0m
+[0m[1;33mTRANSP[0m[1;31m:[0m[0;32mOPAQUE[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m5[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mpick up Ibby[0m[0m
+[0m[1;33mCLASS[0m[1;31m:[0m[0;32mPUBLIC[0m[0m
+[0m[1;33mCREATED[0m[1;31m:[0m[0;32m20121026T021108Z[0m[0m
+[0m[1;33mLAST-MODIFIED[0m[1;31m:[0m[0;32m20121026T021118Z[0m[0m
+[0m[1;33mX-EVOLUTION-MOVE-CALENDAR[0m[1;31m:[0m[0;32m1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

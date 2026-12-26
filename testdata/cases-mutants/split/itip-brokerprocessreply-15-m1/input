@@ -1,0 +1,121 @@
+BEGIN
+	:VCAL
+	ENDAR
+VERSI
+	ON:2.
+	0
+BEGIN
+	:VEVE
+	NT
+SEQUE
+	NCE:2
+UID:f
+ oobar
+RRULE
+	:FREQ
+	=HOUR
+	LY;IN
+	TERVA
+	L=3;C
+	OUNT=
+	0;BYM
+	ONTHD
+	AY=1,
+	-1;BY
+	WEEKN
+	O=53
+DTSTA
+ RT;TZ
+ ID=Am
+ erica
+ /Toro
+ nto:2
+ 01407
+ 24T00
+ 0000
+DTEND
+ ;TZID
+ =Amer
+ ica/T
+ oront
+ o:201
+ 40724
+ T0100
+ 00
+ATTEN
+ DEE:m
+ ailto
+ :foo@
+ examp
+ le.or
+ g
+ORGAN
+ IZER:
+ mailt
+ o:bar
+ @exam
+ ple.o
+ rg
+END:V
+	EVENT
+BEGIN
+ :VEVE
+ NT
+SEQUE
+	NCE:2
+UID:f
+ oobar
+DTSTA
+ RT;TZ
+ ID=Am
+ erica
+ /Toro
+ nto:2
+ 01407
+ 25T00
+ 0000
+DTEND
+	;TZID
+	=Amer
+	ica/T
+	oront
+	o:201
+	40725
+	T0100
+	00
+ATTEN
+ DEE;P
+ ARTST
+ AT=AC
+ CEPTE
+ D;SCH
+ EDULE
+ -STAT
+ US=2.
+ 0:mai
+ lto:f
+ oo@ex
+ ample
+ .org
+ORGAN
+ IZER:
+ mailt
+ o:bar
+ @exam
+ ple.o
+ rg
+RECUR
+ RENCE
+ -ID;T
+ ZID=A
+ meric
+ a/Tor
+ onto:
+ 20140
+ 725T0
+ 00000
+END:V
+ EVENT
+END:V
+ CALEN
+ DAR

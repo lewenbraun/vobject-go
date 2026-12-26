@@ -1,0 +1,19 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "HOME",
+                    "INTERNET",
+                    "CELL",
+                    "PREF"
+                ]
+            },
+            "text",
+            "5.0"
+        ]
+    ],
+    []
+]

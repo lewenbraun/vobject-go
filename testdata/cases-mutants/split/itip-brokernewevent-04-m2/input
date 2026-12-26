@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:é😀2.0
+BEGIN:VEVENT
+UID:foobar
+ORGANIZER;CN=Strunk:mailto:strunk@example.org
+ATTACH;VALUE=BINARY;ENCODING=BASE64:Zm9v YmFy  
+ATTENDEE;CN=White:mailto:white@example.org
+END:VEVENT
+BEGIN:VEVENT
+UID:foobar2
+0
+ORGANIZER;CN=Strunk:mailto:strunk@example.org 
+ATTENDEE;CN=White:mailto:white@example.org	
+END:VEVENT
+END:VCALENDAR

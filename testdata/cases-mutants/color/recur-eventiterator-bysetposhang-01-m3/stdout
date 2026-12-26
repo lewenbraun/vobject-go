@@ -1,0 +1,12 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m3.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m;[0m[0;34mX-DUP=1,2[0m[1;31m:[0m[0;32m-//Sabre//Sabre VObject 3.4.2//EN[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mSUMMARY[0m[1;31m;[0m[0;34mENCODING=QUOTED-PRINTABLE[0m[1;31m;[0m[0;34mCHARSET=UTF-8[0m[1;31m:[0m[0;32mTest event 1[0;35m\n
+	[0;32m[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=Europe/Copenhagen[0m[1;31m:[0m[0;32m20150101T170000[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mMONTHLY[0m[1;31m;[0m[0;32mTH[0m[1;31m;[0m[0;32m-2[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

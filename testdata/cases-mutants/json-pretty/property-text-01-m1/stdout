@@ -1,0 +1,30 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "type": "INTERNET"
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "fn",
+            {
+                "encoding": [
+                    "QUOTED-PRINTABLE",
+                    "BASE64"
+                ]
+            },
+            "text",
+            "Hi!"
+        ]
+    ]
+]

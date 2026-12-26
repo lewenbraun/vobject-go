@@ -1,0 +1,16 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVTODO
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20121003T064931Z[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mb848cb9a7bb16e464a06c222ca1f8102@examle.com[0m[0m
+[0m[1;33mSTATUS[0m[1;31m:[0m[0;32mNEEDS-ACTION[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20121005T000000Z[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mTask 1[0m[0m
+[0m[1;33mCATEGORIES[0m[1;31m:[0m[0;32mAlarmCategory[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVALARM
+[0m[1;33mTRIGGER[0m[1;31m:[0m[0;32m-PT10M[0m[0m
+[0m[1;33mACTION[0m[1;31m:[0m[0;32mDISPLAY[0m[0m
+[0m[1;33mDESCRIPTION[0m[1;31m;[0m[0;34mX-LOWER=value[0m[1;31m:[0m[0;32mTask 1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVALARM
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVTODO
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

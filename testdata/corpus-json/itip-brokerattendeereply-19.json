@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"]],[["vevent",[["summary",{},"text","Weekly meeting"],["uid",{},"text","foobar"],["sequence",{},"integer",1],["dtstart",{},"date","2014-08-11"],["rrule",{},"recur",{"freq":"WEEKLY"}],["organizer",{},"cal-address","mailto:organizer@example.org"],["attendee",{},"cal-address","mailto:one@example.org"],["exdate",{},"date","2014-08-18"]],[]]]]

@@ -1,0 +1,47 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar11"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "encoding": "BASE64",
+                        "utf-8": null
+                    },
+                    "date-time",
+                    "2011-01-01T21:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "HOURLY",
+                        "interval": "13",
+                        "until": "2026-03-01T10:00:00Z",
+                        "byhour": [
+                            "0",
+                            "24"
+                        ]
+                    }
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

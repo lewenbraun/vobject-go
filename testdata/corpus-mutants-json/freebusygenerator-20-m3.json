@@ -1,0 +1,1 @@
+["vcalendar",[],[["vavailability",[["dtstart",{},"date-time","2015-01-01T00:00:00Z"],["dtend",{},"date-time","2016-01-31T00:00:00Z"]],[["available",[["dtstart",{},"date-time","2015-01-01T00:00:00Z"],["percent-complete",{"type":["PREF","CELL"]},"integer",1],["dtend",{},"date-time","2015-01-01T01:00:00Z"]],[]]]]]]

@@ -1,0 +1,2 @@
+# Preserve reference inputs and expected outputs byte for byte.
+testdata/** -text -diff

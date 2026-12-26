@@ -1,0 +1,72 @@
+BEGIN
+ :VCAL
+ ENDAR
+BEGIN
+ :VEVE
+ NT
+UID:f
+ oo
+DTEND
+	;TZID
+	=Euro
+	pe/Mo
+	scow:
+	20130
+	710T1
+	20000
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Mosco
+	w:201
+	30710
+	T1100
+	00
+RRULE
+	:FREQ
+	=DAIL
+	Y;UNT
+	IL=20
+	13071
+	2T195
+	959Z
+END:V
+	EVENT
+BEGIN
+ :VEVE
+ NT
+UID:f
+	oo
+DTEND
+	;TZID
+	=Euro
+	pe/Mo
+	scow:
+	20130
+	713T1
+	20000
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Mosco
+	w:201
+	30713
+	T1100
+	00
+RECUR
+ RENCE
+ -ID;T
+ ZID=E
+ urope
+ /Mosc
+ ow:20
+ 13071
+ 1T110
+ 000
+END:V
+	EVENT
+END:V
+	CALEN
+	DAR

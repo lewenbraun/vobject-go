@@ -1,0 +1,118 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "SECONDLY",
+                        "interval": "1",
+                        "count": 400,
+                        "byday": [
+                            "2SU",
+                            "5MO"
+                        ],
+                        "wkst": "SU"
+                    }
+                ],
+                [
+                    "dtstart",
+                    {
+                        "x-unknown": null,
+                        "utf-8": null
+                    },
+                    "date-time",
+                    "2014-07-24T00:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-24T01:00:00Z"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ]
+            ],
+            []
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-25T00:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-25T01:00:00Z"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ],
+                [
+                    "recurrence-id",
+                    {},
+                    "date-time",
+                    "2014-07-25T00:00:00Z"
+                ],
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED",
+                        "cn": "Crasher!"
+                    },
+                    "cal-address",
+                    "mailto:crasher@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

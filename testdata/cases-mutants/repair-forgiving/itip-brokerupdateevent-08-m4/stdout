@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+UID:foobar
+UID:foobar
+UID:sabre-vobject-f0ef726f-b1df-4618-ae3d-f5f2f248196e
+DURATION:PT1H
+SEQUENCE:1
+ORGANIZER;CN=Strunk;X-TEXT="a^nb^^c^'d":mailto:strunk@example.org
+ATTENDEE;CN=Strunk;PARTSTAT=ACCEPTED;X-ODD=a=b:mailto:strunk@example.org
+ATTENDEE;CN=One:mailto:one@example.org
+ATTENDEE;CN=Two:mailto:two@example.org
+DTSTART:20140716T120000Z
+DTEND:20140716T130000Z
+DTSTAMP:20261023T023504Z
+END:VEVENT
+END:VCALENDAR

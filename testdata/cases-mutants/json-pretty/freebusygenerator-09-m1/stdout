@@ -1,0 +1,33 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar9"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    0
+                ],
+                [
+                    "dtstart",
+                    {
+                        "type": "HOME",
+                        "x-unknown": null
+                    },
+                    "date",
+                    "2011-01-02"
+                ]
+            ],
+            []
+        ]
+    ]
+]

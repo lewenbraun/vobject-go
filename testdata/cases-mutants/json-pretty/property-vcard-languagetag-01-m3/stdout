@@ -1,0 +1,23 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "lang",
+            {},
+            "language-tag",
+            "nl"
+        ],
+        [
+            "x-odd",
+            {},
+            "boolean",
+            false
+        ]
+    ]
+]

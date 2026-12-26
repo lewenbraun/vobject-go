@@ -1,0 +1,38 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar8"
+                ],
+                [
+                    "priority",
+                    {},
+                    "integer",
+                    -12
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "Nowhere\/Invalid"
+                    },
+                    "date-time",
+                    "2011-01-01T19:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

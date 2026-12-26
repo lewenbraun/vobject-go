@@ -1,0 +1,47 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "3.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-002-1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "interval": "3",
+                        "until": "2011-10-25T00:00:00Z"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,67 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "x-text": "with:colon;semi,comma"
+            },
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "x"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2026-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2026-01-01T10:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "bymonth": [
+                            "13",
+                            "2",
+                            "AB\\N\ud83d\ude00C"
+                        ],
+                        "byweekno": [
+                            "0",
+                            "54",
+                            "3"
+                        ],
+                        "byyearday": [
+                            "400",
+                            "-1"
+                        ]
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

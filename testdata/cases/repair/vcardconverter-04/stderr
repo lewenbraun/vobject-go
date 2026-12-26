@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 2.1
+  [REPAIRED] The N property must have at least 5 values. It only has 2 (property: "N")
+  [REPAIRED] The ADR property must have at least 7 values. It only has 6 (property: "ADR")

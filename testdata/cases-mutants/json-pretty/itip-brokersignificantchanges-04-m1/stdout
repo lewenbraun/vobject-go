@@ -1,0 +1,26 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "calscale",
+            {
+                "cn": "Doe, John"
+            },
+            "text",
+            "GREGORIAN"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Ximian\/\/NONSGML Evolution Calendar\/\/EN"
+        ]
+    ],
+    []
+]

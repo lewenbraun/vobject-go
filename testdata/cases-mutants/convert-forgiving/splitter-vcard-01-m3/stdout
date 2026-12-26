@@ -1,0 +1,3 @@
+BEGIN:VCARD
+UID;X-DUP=1,2:foo\n€\n
+END:VCARD

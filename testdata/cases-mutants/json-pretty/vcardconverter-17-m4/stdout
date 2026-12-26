@@ -1,0 +1,27 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {
+                "type": "PREF"
+            },
+            "text",
+            "foo\\",
+            "",
+            ""
+        ],
+        [
+            "kind",
+            {},
+            "text",
+            "INDIVIDUAL"
+        ]
+    ]
+]

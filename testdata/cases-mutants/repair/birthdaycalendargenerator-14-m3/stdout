@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gump;Forrest;;;
+BDAY;X-EMPTY=:19850407
+UID:foo
+FN:Forrest Gump
+END:VCARD

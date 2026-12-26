@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+GEO:abc\;def
+UID:foo
+N:Doe;John;;;;;
+FN;TYPE=WORK:John Doe
+END:VCARD

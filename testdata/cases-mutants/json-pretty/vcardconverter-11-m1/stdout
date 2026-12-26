@@ -1,0 +1,41 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "x-odd",
+            {},
+            "date-time",
+            "2026-01-01T10:00:00"
+        ],
+        [
+            "kind",
+            {},
+            "text",
+            "GROUP"
+        ],
+        [
+            "member",
+            {},
+            "uri",
+            "mailto:someone@example.com"
+        ],
+        [
+            "member",
+            {},
+            "uri",
+            "mailto:sometwo@example.com"
+        ]
+    ]
+]

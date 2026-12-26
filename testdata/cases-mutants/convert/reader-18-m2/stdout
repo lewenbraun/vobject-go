@@ -1,0 +1,4 @@
+BEGIN:VCALENDAR
+PRIORITY:1
+PROPNAME;PARAMNAME="paramvalue1^nvalue2^^nvalue3":propValue
+END:VCALENDAR

@@ -1,0 +1,62 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-043-1"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "utc-offset",
+                    "+05:30"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-04-07T00:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "interval": "2",
+                        "bymonthday": [
+                            "-31",
+                            "0"
+                        ]
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

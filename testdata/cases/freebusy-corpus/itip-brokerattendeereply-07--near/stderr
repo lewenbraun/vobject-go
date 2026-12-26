@@ -1,0 +1,13 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught Error: Typed property Sabre\VObject\Recur\RRuleIterator::$frequency must not be accessed before initialization in /home/lik2/projects/corgi-project/upstream/vobject/lib/Recur/RRuleIterator.php:108
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Recur/EventIterator.php(362): Sabre\VObject\Recur\RRuleIterator->next()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Recur/EventIterator.php(335): Sabre\VObject\Recur\EventIterator->next()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/Recur/EventIterator.php(190): Sabre\VObject\Recur\EventIterator->rewind()
+#3 /home/lik2/projects/corgi-project/upstream/vobject/lib/FreeBusyGenerator.php(364): Sabre\VObject\Recur\EventIterator->__construct()
+#4 /home/lik2/projects/corgi-project/upstream/vobject/lib/FreeBusyGenerator.php(175): Sabre\VObject\FreeBusyGenerator->calculateBusy()
+#5 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(331): Sabre\VObject\FreeBusyGenerator->getResult()
+#6 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(74): ExtendedCli->runFreeBusy()
+#7 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(337): ExtendedCli->main()
+#8 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Recur/RRuleIterator.php on line 108

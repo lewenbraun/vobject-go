@@ -1,0 +1,10 @@
+begin:VCALENDAR
+begin:VEVENT
+SEQUENCE:2
+uid:foobar
+ATTENDEE:mailto:foo@example.or
+ g
+organizer:mailto:bar@example.o
+	rg
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,7 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+0
+BEGIN:VEVENT
+URL;X-TEXT="with:colon;semi,comma":http://example.org/
+END:VEVENT
+END:VCALENDAR

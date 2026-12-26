@@ -1,0 +1,4 @@
+BEGIN:VCALENDAR
+PROPNAME;PARAMNAME=paramvalue;TYPE=HOME,WORK:propValue:an\;\n😀otherrando
+ mstring
+END:VCALENDAR

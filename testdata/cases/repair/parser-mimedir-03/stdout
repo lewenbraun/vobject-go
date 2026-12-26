@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION:3.0
+FN;CHARSET=unknown:foo-bar - ü
+UID:4da988b2-b306-43d6-965d-2cac1c1e3d9b
+END:VCARD

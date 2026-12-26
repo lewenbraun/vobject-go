@@ -1,0 +1,41 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "type": "WORK"
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "org",
+            {},
+            "text",
+            [
+                "A\n\u00e9cme Co."
+            ]
+        ],
+        [
+            "org",
+            {},
+            "text",
+            [
+                "Acme Co."
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Acme Co."
+        ]
+    ]
+]

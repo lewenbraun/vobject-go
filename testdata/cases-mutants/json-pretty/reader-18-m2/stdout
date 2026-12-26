@@ -1,0 +1,20 @@
+[
+    "vcalendar",
+    [
+        [
+            "priority",
+            {},
+            "integer",
+            1
+        ],
+        [
+            "propname",
+            {
+                "paramname": "paramvalue1\nvalue2^nvalue3"
+            },
+            "unknown",
+            "propValue"
+        ]
+    ],
+    []
+]

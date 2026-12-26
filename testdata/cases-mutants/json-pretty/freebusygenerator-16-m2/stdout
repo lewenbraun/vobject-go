@@ -1,0 +1,40 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date",
+                    "2011-01-01"
+                ],
+                [
+                    "rrule",
+                    {
+                        "x-dup": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "recur",
+                    {
+                        "freq": "SECONDLY",
+                        "count": 400,
+                        "bymonthday": "31",
+                        "bymonth": "12"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

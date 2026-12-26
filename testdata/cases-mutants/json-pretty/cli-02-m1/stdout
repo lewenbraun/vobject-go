@@ -1,0 +1,31 @@
+[
+    "vcard",
+    [
+        [
+            "sequence",
+            {},
+            "unknown",
+            "abc"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {
+                "x-lower": "value"
+            },
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 3.1.0\/\/EN"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Cowboy Henk"
+        ]
+    ]
+]

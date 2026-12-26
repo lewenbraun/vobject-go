@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+sequence:1
+ORGANIZER;CN=Strunk:mailto:str
+ unk@example.org
+ATTENDEE;CN=One:mailto:one@exa
+	mple.org
+DTSTART:20140716T120000Z
+end:VEVENT
+END:VCALENDAR

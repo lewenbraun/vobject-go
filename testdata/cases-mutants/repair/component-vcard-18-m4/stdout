@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:foo
+ORG:Ac\nme Co.\,x
+FN:Ac\nme Co.\,x
+END:VCARD

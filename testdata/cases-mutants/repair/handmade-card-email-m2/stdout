@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:2.1
+EMAIL;INTERNET:john@example.org
+ADR;HOME;X-UNKNOWN=:;;Street;;;;
+ADR;HOME:;;Street;;;;
+UID:1613e7a9-3cdd-4dca-8275-3dc516cd4b13
+FN:john@example.org
+END:VCARD

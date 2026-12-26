@@ -1,0 +1,24 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "VOICE",
+                    "CELL",
+                    "HOME"
+                ],
+                "utf-8": null
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ]
+    ]
+]

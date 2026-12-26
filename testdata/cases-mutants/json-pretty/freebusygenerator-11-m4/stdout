@@ -1,0 +1,36 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "fooba\u00e9;r11"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T21:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "duration",
+                    "P1DT2H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

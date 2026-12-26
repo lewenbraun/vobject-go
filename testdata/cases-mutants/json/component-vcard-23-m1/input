@@ -1,0 +1,7 @@
+BEGIN:VCARD
+version:3.0
+uid:foo
+PRIORITY:1e2
+email;TYPE="HOME","WORK":1@example.org
+FN:1@example.org
+END:VCARD

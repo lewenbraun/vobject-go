@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+X-ODD;VALUE=URI:data:application/octet-stream;base64\,Zm9v
+FN:Cowboy Henk
+END:VCARD

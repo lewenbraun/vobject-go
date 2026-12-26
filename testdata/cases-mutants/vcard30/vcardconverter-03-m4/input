@@ -1,0 +1,10 @@
+﻿BEGIN:VCARD
+VERSION:4.0
+FN:Steve
+TEL;PREF=1;TYPE=HOME;x-lower=value:+1 555 666 777
+PHOTO:data:image/jpeg;base64,Zm9v
+photo:data:image/gif;base64,Zm9v
+photo:data:image/gif;base64,Zm9v
+PHOTO;X-PARAM=FOO:data:image/png;base64,Zm9v
+photo:http://example.org/foo.png
+END:VCARD

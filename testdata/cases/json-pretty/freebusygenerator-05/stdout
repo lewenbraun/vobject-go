@@ -1,0 +1,36 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar5"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "TENTATIVE"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T18:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2011-01-01T19:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

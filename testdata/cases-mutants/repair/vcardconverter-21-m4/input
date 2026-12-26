@@ -1,0 +1,6 @@
+BEGIN:VCARD
+version;VOICE:3.0
+item1.x-abdate;VALUE=DATE-AND-OR-TIME:20081210
+item1.x-ablabel:_$!<Anniversary>!$_
+item1.x-anniversary;VALUE=DATE-AND-OR-TIME:20081210
+END:VCARD

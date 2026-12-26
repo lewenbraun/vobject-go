@@ -1,0 +1,67 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "White"
+                    },
+                    "cal-address",
+                    "mailto:white@example.org"
+                ]
+            ],
+            []
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "White"
+                    },
+                    "cal-address",
+                    "mailto:white@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

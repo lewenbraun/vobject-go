@@ -1,0 +1,20 @@
+BEGIN:VCALEN
+ DAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+SEQUENCE:1\:\n\
+ORGANIZER;CN
+ =Strunk:mail
+ to:strunk@ex;CN="Doe, John":
+ ample.org
+ATTENDEE;CN=
+ One:mailto:o
+ ne@example.o
+ rg
+DTSTART;VALU
+ E=DATE:20140
+ 716
+END:VEVENT
+END:VCALENDA
+ R

@@ -1,0 +1,5 @@
+--availability={dir}/availability.ics
+freebusy
+{dir}/objects.ics
+20110101T110000Z
+20110103T110000Z

@@ -1,0 +1,40 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/id"
+        ],
+        [
+            "attach",
+            {
+                "encoding": "BASE64",
+                "type": "HOME"
+            },
+            "binary",
+            "Zm9vYmFy"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-10-05T13:32:25Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

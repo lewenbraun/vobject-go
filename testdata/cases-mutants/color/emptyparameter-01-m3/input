@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Doe;Jon;;;
+x-odd;VALUE=BINARY;ENCODING=BASE64:Zm9v
+FN:Jon Doe
+email;X-INTERN:foo@example.org
+UID:foo
+END:VCARD

@@ -1,0 +1,47 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {
+                "encoding": "BASE64"
+            },
+            "text",
+            "foo"
+        ],
+        [
+            "uid",
+            {
+                "encoding": "BASE64"
+            },
+            "text",
+            "foo"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Doe",
+                "John",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "John Doe"
+        ]
+    ]
+]

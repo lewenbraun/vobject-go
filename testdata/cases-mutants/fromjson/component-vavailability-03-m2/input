@@ -1,0 +1,1 @@
+["vcalendar",[],[["vavailability",[["dtstart",{},"date-time","2015-07-17T00:00:00Z"],["rrule",{},"recur",{"freq":"SECONDLY","interval":"1","count":400}],["duration",{"x-empty":""},"duration","PT1H"]],[]]]]

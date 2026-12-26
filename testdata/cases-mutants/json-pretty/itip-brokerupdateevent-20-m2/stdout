@@ -1,0 +1,147 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "summary",
+                    {
+                        "x-odd": "a=b"
+                    },
+                    "text",
+                    "foo"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "WEEKLY"
+                    }
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "Strunk",
+                        "partstat": "ACCEPTED"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "One"
+                    },
+                    "cal-address",
+                    "mailto:one@example.org"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "Europe\/London"
+                    },
+                    "date-time",
+                    "2014-07-16T12:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "Europe\/London"
+                    },
+                    "date-time",
+                    "2014-07-16T13:00:00"
+                ]
+            ],
+            []
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "foo"
+                ],
+                [
+                    "recurrence-id",
+                    {
+                        "tzid": "Europe\/London"
+                    },
+                    "date-time",
+                    "2014-07-23T12:00:00"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "Strunk",
+                        "partstat": "ACCEPTED"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "Europe\/London"
+                    },
+                    "date-time",
+                    "2014-07-23T12:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "Europe\/London"
+                    },
+                    "date-time",
+                    "2014-07-23T13:00:00"
+                ]
+            ],
+            []
+        ]
+    ]
+]

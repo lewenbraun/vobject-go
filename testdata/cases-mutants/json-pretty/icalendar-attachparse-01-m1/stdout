@@ -1,0 +1,30 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "attach",
+                    {
+                        "fmttype": "application\/postscript",
+                        "x-dup": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "uri",
+                    "ftp:\/\/"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "boolean",
+                    false
+                ]
+            ],
+            []
+        ]
+    ]
+]

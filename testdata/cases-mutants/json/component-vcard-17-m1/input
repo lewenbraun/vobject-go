@@ -1,0 +1,5 @@
+begin:VCARD
+VERSION:4.0
+UID:foo
+N:Doe;;;;,,\;;;
+END:VCARD

@@ -1,0 +1,45 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar11"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T21:00:00"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "interval": "13",
+                        "count": 3,
+                        "bymonth": [
+                            "12",
+                            "2"
+                        ],
+                        "wkst": "TH"
+                    }
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

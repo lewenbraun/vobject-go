@@ -1,0 +1,31 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "x-odd",
+            {},
+            "uri",
+            "http:\/\/x\/y,z"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "org",
+            {},
+            "text",
+            [
+                ";Acme Co."
+            ]
+        ]
+    ]
+]

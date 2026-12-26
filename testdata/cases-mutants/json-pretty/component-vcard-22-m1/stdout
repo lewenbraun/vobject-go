@@ -1,0 +1,17 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "email",
+            {},
+            "text",
+            "1@e\\\nxample.org"
+        ]
+    ]
+]

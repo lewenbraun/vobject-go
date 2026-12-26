@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0;\\"],["prodid",{},"text","-\/\/Sabre\/\/Sabre VObject 3.1.0\/\/EN"]],[["vevent",[["uid",{},"text","foo"],["dtstamp",{},"date-time","2014-01-22T23:32:26Z"],["dtstart",{},"date-time","2014-01-01T12:00:00Z"]],[]]]]

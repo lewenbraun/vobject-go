@@ -1,0 +1,12 @@
+begin:VCALENDAR
+version:2.0
+method:REPLY
+begin:VEVENT
+attendee;PARTSTAT=ACCEPTED:mailto:foo@example.org
+organizer:mailto:bar@example.org
+organizer:mailto:bar@example.org
+SEQUENCE:2
+RECURRENCE-ID;TZID=America/Toronto:20140725T000000
+uid:foobar
+END:VEVENT
+end:VCALENDAR

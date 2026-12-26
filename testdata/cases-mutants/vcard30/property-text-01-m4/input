@@ -1,0 +1,7 @@
+﻿BEGIN:VCARD
+version:4.0
+uid:foo
+fn:Hi!
+N:A
+	
+END:VCARD

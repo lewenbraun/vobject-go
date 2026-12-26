@@ -1,0 +1,9 @@
+BEGIN
+ :VCAR
+ D
+VERSI
+	ON:2.
+	1
+N:Foo
+END:V
+	CARD

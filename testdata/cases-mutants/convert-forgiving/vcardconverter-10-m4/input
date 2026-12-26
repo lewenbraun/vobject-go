@@ -1,0 +1,8 @@
+﻿BEGIN:VCARD
+VERSION:4.0
+KIND;BASE64;VOICE;HOME:GROUP
+MEMBER:mailto:someone@example.
+	com
+MEMBER:mailto:sometwo@example.
+ com
+END:

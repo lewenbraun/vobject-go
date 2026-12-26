@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","rrule-tests"]],[["vevent",[["uid",{},"text","rrule\\-060-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{"tzid":"America\/New_York"},"date-time","2013-09-23T18:30:00"],["duration",{"type":"CELL"},"duration","PT1H"],["rrule",{},"recur",{"freq":"WEEKLY","until":"2013-11-18T18:30:00"}]],[]]]]

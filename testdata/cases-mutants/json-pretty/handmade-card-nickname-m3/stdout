@@ -1,0 +1,33 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "nickname",
+            {
+                "type": "HOME",
+                "utf-8": []
+            },
+            "text",
+            "Johnny",
+            "J"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "x"
+        ]
+    ]
+]

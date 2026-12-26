@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION;X-TEXT="with:colon;semi,comma":4.0
+prodid:foo
+KIND:INDIVIDUAL
+end:VCARD

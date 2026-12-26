@@ -1,0 +1,10 @@
+begin:VCALENDAR
+VERSION:2.1
+BEGIN:VEVENT
+uid:foobar
+SEQUENCE:2
+ATTENDEE;PARTSTAT=ACCEPTED;SCHEDULE-STATUS=2.3:mailto:foo@example.org	
+organizer:mailto:bar@example.org
+end:VEVENT  
+	
+END:VCALENDAR

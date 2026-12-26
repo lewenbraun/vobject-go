@@ -1,0 +1,72 @@
+BEGIN
+ :VCA
+ L
+ ENDA
+ R
+VERSI
+ ON:2
+	.
+ 0
+PRODI
+	D:rr
+	u
+	le-t
+	e
+	sts
+BEGIN
+	:VEV
+	E
+	NT
+UID:r
+	rule
+	-
+	059-
+ 1
+DTSTA
+ MP:2
+ MP:2
+ 0
+ 1101
+	0
+ 1T00
+	0
+ 000Z
+DTSTA
+ RT:2
+	0
+ 1408
+ 0
+ 1T00
+	0
+ 000Z
+DURAT
+	ION:
+	P
+	T1H
+RRULE
+	:FRE
+	Q
+	=WEE
+	K
+	LY;I
+	N
+	TERV
+ A
+	L=1;
+ C
+	OUNT
+ =
+	4;BY
+ D
+	AY=0
+	M
+	O;WK
+ S
+	T=SA
+END:V
+ EVEN
+	T
+END:V
+ CALE
+ N
+ DAR

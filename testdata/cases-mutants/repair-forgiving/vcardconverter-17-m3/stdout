@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION;X-TEXT="with:colon;semi,comma":4.0
+PRODID:foo
+KIND:INDIVIDUAL
+UID:a7f610e1-9ef3-43dd-83ad-f941b3f1b7ce
+END:VCARD

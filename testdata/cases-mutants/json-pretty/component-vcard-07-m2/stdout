@@ -1,0 +1,22 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "John Doe"
+        ]
+    ]
+]

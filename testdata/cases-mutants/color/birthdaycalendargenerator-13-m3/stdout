@@ -1,0 +1,10 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mX-ODD
+[0m[1;33mX-A[0m[1;31m:[0m[0;32m1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mX-ODD
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m:[0m[0;32m19850407[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

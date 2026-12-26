@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+SEQUENCE:abc
+PRODID;X-LOWER=value:-//Sabre//Sabre VObject 3.1.0//EN
+FN:Cowboy Henk
+UID:6e0933be-4f69-474c-9922-fa62bd8b60a3
+END:VCARD

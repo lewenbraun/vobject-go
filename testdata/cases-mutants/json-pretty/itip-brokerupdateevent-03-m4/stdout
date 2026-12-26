@@ -1,0 +1,49 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {
+                        "type": [
+                            "HOME",
+                            "WORK"
+                        ],
+                        "encoding": "BASE64"
+                    },
+                    "text",
+                    "fo\n\\;obar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    0
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-16T13:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,92 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {
+                        "type": [
+                            "HOME",
+                            "PREF"
+                        ]
+                    },
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "HOURLY",
+                        "interval": "-1",
+                        "bymonth": "2",
+                        "byweekno": [
+                            "53",
+                            "1"
+                        ]
+                    }
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "HOURLY",
+                        "interval": "-1",
+                        "bymonth": "2",
+                        "byweekno": [
+                            "53",
+                            "1"
+                        ]
+                    }
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-24T00:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-24T01:00:00Z"
+                ],
+                [
+                    "attendee",
+                    {},
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

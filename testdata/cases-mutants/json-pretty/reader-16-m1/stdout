@@ -1,0 +1,25 @@
+[
+    "vcalendar",
+    [
+        [
+            "percent-complete",
+            {},
+            "integer",
+            7
+        ],
+        [
+            "propname",
+            {
+                "paramname": "paramvalue",
+                "paramname2": "paramvalue2",
+                "language": [
+                    "en-US",
+                    "de"
+                ]
+            },
+            "unknown",
+            "propValue"
+        ]
+    ],
+    []
+]

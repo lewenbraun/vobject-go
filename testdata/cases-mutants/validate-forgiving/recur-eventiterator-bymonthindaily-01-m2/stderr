@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (19700101T000000Z  ) is not a correct DATE-TIME (property: "DTSTAMP")
+  [ERROR] The supplied value (20070925T160000Z ) is not a correct DATE-TIME (property: "DTSTART")
+  [ERROR] The supplied value (20071004T144642Z  ) is not a correct DATE-TIME (property: "CREATED")

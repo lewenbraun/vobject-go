@@ -1,0 +1,6 @@
+BEGIN:VCARD
+version:3.0
+geo:51.5074;-0.1278
+email:1@example.org
+EMAIL:2@example.org
+END:VCARD

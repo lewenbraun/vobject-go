@@ -1,0 +1,1 @@
+["vcard",[["version",{},"text","4.0"],["prodid",{},"text","-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"],["uid",{},"text","foo"],["n",{},"text",["Doe","John","","",""]],["fn",{"language":["en-US","de"]},"text","John Do\ne"],["x-abdate",{"pref":"1","group":"ITEM1"},"unknown","2008-12-11"]]]

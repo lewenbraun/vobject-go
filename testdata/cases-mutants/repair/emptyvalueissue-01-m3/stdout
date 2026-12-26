@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION;X-LOWER=value:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+DESCRIPTION;ENCODING=BASE64;TYPE=VOICE:This is a description\nwith a linebr
+ eak and a \; \, and :
+UID:sabre-vobject-6b8cc1b0-ad4a-4e2e-8c47-aaa83bb96795
+DTSTAMP:20261023T023215Z
+END:VEVENT
+END:VCALENDAR

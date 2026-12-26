@@ -1,0 +1,46 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar13"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "encoding": "8BIT"
+                    },
+                    "date-time",
+                    "2010-01-01T22:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2010-01-01T22:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2010-01-01T23:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YE\ud83d\ude00ARLY"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

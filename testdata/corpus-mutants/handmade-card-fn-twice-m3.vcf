@@ -1,0 +1,10 @@
+BEGIN:VCARD
+VERSION:4.0
+GEO:90;180;7
+GEO:90;180;7
+FN:A\\\;\n
+FN:B
+N;LANGUAGE=en-US;LANGUAGE=de:Doe;John;Q;Mr;Jr
+KIND:individual
+KIND:group
+END:VCARD

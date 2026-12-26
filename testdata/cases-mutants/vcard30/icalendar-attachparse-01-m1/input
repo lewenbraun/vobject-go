@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+BEGIN:VEVENT
+ATTACH;FMTTYPE=application/pos
+ tscript;X-DUP=1;X-DUP=2:ftp://
+X-ODD;VALUE=BOOLEAN:yes
+ example.com/pub/reports/r-9608
+ 12.ps
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR 
+version:2.0
+BEGIN:VEVENT
+UID:foobar
+SEQUENCE:2
+organizer;CN=Strunk:mailto:strunk@example.org
+attendee;CN=One:mailto:one@example.org
+X-ODD;VALUE=BOOLEAN:yes
+DTSTART;TZID=America/Toronto:20140716T120000
+DTEND;TZID=America/Toronto:20140716T130000
+RRULE:FREQ=WEEKLY
+EXDATE;TZID=America/Toronto:20140724T120000
+
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,27 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "fn",
+            {
+                "encoding": "QUOTED-PRINTABLE",
+                "charset": "UTF-8",
+                "x-text": "with:colon;semi,comma"
+            },
+            "text",
+            "colon;semi,comma\":John Doe\u00e9t\u00e9"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ]
+    ]
+]

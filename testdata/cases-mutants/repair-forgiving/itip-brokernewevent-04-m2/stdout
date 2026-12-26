@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:é😀2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+UID:foobar
+ORGANIZER;CN=Strunk:mailto:strunk@example.org
+ATTACH;VALUE=BINARY;ENCODING=BASE64:Zm9vYmFy
+ATTENDEE;CN=White:mailto:white@example.org
+DTSTAMP:20261023T023455Z
+END:VEVENT
+BEGIN:VEVENT
+UID:foobar2
+ORGANIZER;CN=Strunk:mailto:strunk@example.org 
+ATTENDEE;CN=White:mailto:white@example.org	
+DTSTAMP:20261023T023455Z
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 3.0
+  [ERROR] Property contained a control character (0x01) (property: "FN")
+  [ERROR] Property is not valid UTF-8! Latin ιθ (property: "NOTE")
+  [WARNING] Adding a UID to a vCard property is recommended.

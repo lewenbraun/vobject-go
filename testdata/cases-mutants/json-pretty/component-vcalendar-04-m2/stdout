@@ -1,0 +1,33 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "3.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "vobject"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [
+                [
+                    "tzid",
+                    {
+                        "x-empty": ""
+                    },
+                    "text",
+                    "America\/Toronto"
+                ]
+            ],
+            []
+        ]
+    ]
+]

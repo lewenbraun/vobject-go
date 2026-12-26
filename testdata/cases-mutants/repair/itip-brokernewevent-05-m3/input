@@ -1,0 +1,58 @@
+BEGIN
+	:VCAL
+	ENDAR
+VERSI
+	ON:2.
+X-ODD;VALUE=URI:http://x/y,z
+	0
+BEGIN
+ :VEVE
+ NT
+UID:f
+	oobar
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+ DEE;C
+ N=Whi
+ te:ma
+ ilto:;CN="Doe, John":
+ white
+ @exam
+ ple.o
+ rg
+END:V
+	EVENT
+BEGIN
+	:VEVE:\:€é
+	NT
+UID:f
+ oobar
+ORGAN
+ IZER:
+ mailt
+ o:foo
+ @exam
+ ple.o
+ rg
+ATTEN
+	DEE;C
+	N=Whi
+	te:ma
+	ilto:
+	white
+	@exam
+	ple.o
+	rg
+END:V
+ EVENT
+END:V
+	CALEN
+	DAR

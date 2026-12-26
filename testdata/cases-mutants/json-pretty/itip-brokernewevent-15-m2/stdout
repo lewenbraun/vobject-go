@@ -1,0 +1,75 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "method",
+            {},
+            "text",
+            "REQUEST"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY"
+                    }
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-11T12:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-08-11T23:00:00Z"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk",
+                        "x-lower": "value"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "White",
+                        "partstat": "NEEDS-ACTION"
+                    },
+                    "cal-address",
+                    "mailto:white@example.org"
+                ],
+                [
+                    "exdate",
+                    {},
+                    "date-time",
+                    "2014-08-12T22:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

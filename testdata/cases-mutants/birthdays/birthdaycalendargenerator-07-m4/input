@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+GEO:51.5074;-0.1278
+N:Gump;Forrest;;Mr.
+FN:Forrest Gump
+UID:foo
+END:VCARD

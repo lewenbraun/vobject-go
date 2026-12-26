@@ -1,0 +1,31 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "John Doe"
+        ],
+        [
+            "tel",
+            {
+                "type": "HOME"
+            },
+            "text",
+            "+1234"
+        ]
+    ]
+]

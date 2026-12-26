@@ -1,0 +1,16 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "VOICE",
+                    "PREF"
+                ]
+            },
+            "text",
+            "4.0"
+        ]
+    ]
+]

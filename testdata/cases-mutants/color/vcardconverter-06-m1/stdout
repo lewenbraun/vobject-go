@@ -1,0 +1,11 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m3.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mFN[0m[1;31m;[0m[0;34mCHARSET=UTF-8[0m[1;31m:[0m[0;32mSteve[0m[1;31m,[0m[0;32m[0m[0m
+[0m[1;33mTEL[0m[1;31m;[0m[0;34mTYPE=PREF,HOME[0m[1;31m:[0m[0;32m+1 555 666 777[0m[0m
+[0m[1;33mPHOTO[0m[1;31m;[0m[0;34mENCODING=b[0m[1;31m;[0m[0;34mTYPE=JPEG[0m[1;31m:[0m[0membedded binary stripped. (3 bytes)[0m[0m
+[0m[1;33mPHOTO[0m[1;31m;[0m[0;34mENCODING=b[0m[1;31m;[0m[0;34mTYPE=GIF[0m[1;31m:[0m[0membedded binary stripped. (3 bytes)[0m[0m
+[0m[1;33mPHOTO[0m[1;31m;[0m[0;34mX-PARAM=FOO[0m[1;31m;[0m[0;34mENCODING=b[0m[1;31m;[0m[0;34mTYPE=PNG[0m[1;31m:[0m[0membedded binary stripped. (3 bytes)[0m[0m
+[0m[1;33mPHOTO[0m[1;31m;[0m[0;34mVALUE=URI[0m[1;31m:[0m[0;32mhttp://example.org/foo.png[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

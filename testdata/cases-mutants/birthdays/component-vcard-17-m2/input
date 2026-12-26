@@ -1,0 +1,8 @@
+begin:VCARD
+version:4.0
+VERSION:4.0
+priority:01
+uid:foo
+N:Doe;;;;;;
+FN:Doe
+end:VCARD

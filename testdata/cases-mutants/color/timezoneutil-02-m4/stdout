@@ -1,0 +1,16 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mREQUEST[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m7[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;33mTZID[0m[1;31m:[0m[0;32m(GMT+01.00) Sarajevo/Warsaw/Zagreb[0m[0m
+[0m[1;33mX-MICROSOFT-CDO-TZID[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m16010101T030000[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m;[0m[0;34mENCODING=8BIT[0m[1;31m:[0m[0;32m+0200[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m+0100[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mHOURLY[0m[1;31m;[0m[0;32m3[0m[1;31m;[0m[0;32m400[0m[1;31m;[0m[0;32mMO[0m[1;31m;[0m[0;32m24[0m[1;31m,[0m[0;32m23[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

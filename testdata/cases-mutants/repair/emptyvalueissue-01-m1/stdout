@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+GEO:90;180;7
+DESCRIPTION:T😀\nhis is a descr😀\,iption\nwith a linebreak and a \; \,
+  and :
+UID:sabre-vobject-2c9da446-55ea-495f-9ae7-ec2625222c18
+DTSTAMP:20261023T023215Z
+END:VEVENT
+END:VCALENDAR

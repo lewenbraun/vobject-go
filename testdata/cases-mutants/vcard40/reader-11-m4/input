@@ -1,0 +1,3 @@
+BEGIN:VCALENDAR
+PROPNAME;PARAMNAME=paramvalue;X-TEXT="a^nb^^c^'d":propValue
+END:VCALENDAR

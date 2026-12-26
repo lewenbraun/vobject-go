@@ -1,0 +1,53 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {
+                        "x-lower": "value"
+                    },
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "attendee",
+                    {},
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED"
+                    },
+                    "cal-address",
+                    "mailto:crasher@example.org"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

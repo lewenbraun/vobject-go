@@ -1,0 +1,22 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVAVAILABILITY
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20100101T000000Z[0m[0m
+[0m[1;33mDTEND[0m[1;31m:[0m[0;32m20120101T000000Z[0m[0m
+[0m[1;33mBUSYTYPE[0m[1;31m:[0m[0;32mBUSY-TE[0;35m\;[0;32m[0;35m\n
+	[0;32m[0;35m\\[0;32m:NTATIVE[0m[0m
+[0m[1;33mPRIORITY[0m[1;31m:[0m[0;32m1[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mAVAILABLE
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20101213T090000Z[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=RECUR[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m2[0m[0m
+[0m[1;33mDTEND[0m[1;31m:[0m[0;32m20101213T170000Z[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mWEEKLY[0m[1;31m;[0m[0;32mMO[0m[1;31m,[0m[0;32mTU[0m[1;31m,[0m[0;32mWE[0m[1;31m,[0m[0;32mTH[0m[1;31m,[0m[0;32mFR[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mAVAILABLE
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVAVAILABILITY
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVAVAILABILITY
+[0m[1;33mPRIORITY[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20101214T000000Z[0m[0m
+[0m[1;33mDTEND[0m[1;31m:[0m[0;32m20110107T000000Z[0m[0m
+[0m[1;33mBUSYTYPE[0m[1;31m:[0m[0;32mBUSY[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVAVAILABILITY
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

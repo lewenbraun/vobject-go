@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","rrule-tests"]],[["vevent",[["uid",{},"text","rrule-057-1"],["dtstart",{},"date-time","2012-08-24T14:57:00Z"],["duration",{"type":"VOICE"},"duration","PT1H"],["rrule",{},"recur",{"freq":"YEARLY","interval":"0","count":400,"bymonth":["1","12"]}]],[]]]]

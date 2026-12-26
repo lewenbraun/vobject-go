@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+BEGIN:VEVENT
+ATTACH;FMTTYPE=application/pos
+ tscript;INTERNET;WORK;QUOTED-P
+ RINTABLE:ftp://example.com/pub
+ /reports/r-960812.ps
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,6 @@
+BEGIN:VCARD	
+VERSION:2.1
+	
+EMAIL;TYPE=home:1@example.org
+EMAIL;TYPE=work:2@example.org
+END:VCARD

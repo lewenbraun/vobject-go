@@ -1,0 +1,4 @@
+BEGIN:VCARD
+UID:foo
+N:Doe;John;;;;;
+END:VCARD

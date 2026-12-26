@@ -1,0 +1,7 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mATTACH[0m[1;31m;[0m[0;34mFMTTYPE=application/postscript[0m[1;31m;[0m[0;34mTYPE=INTERNET,WORK[0m[1;31m;[0m[0;34mENCODING=QUOTED-PRINTABLE[0m[1;31m:[0m[0;32mftp://example.com/pub[0;35m\n
+	[0;32m/reports/r-960812.ps[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

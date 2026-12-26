@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+UID:foo
+N:Doe;John;;;;;
+FN:J\\:,\;ohn Doe
+END:VCARD

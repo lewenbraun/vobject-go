@@ -1,0 +1,36 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "x-prop",
+                    {
+                        "x-param": "3"
+                    },
+                    "unknown",
+                    "1234256"
+                ],
+                [
+                    "x-prop",
+                    {
+                        "x-param": "3"
+                    },
+                    "unknown",
+                    "1234256"
+                ],
+                [
+                    "attach",
+                    {
+                        "encoding": "BASE64"
+                    },
+                    "binary",
+                    ""
+                ]
+            ],
+            []
+        ]
+    ]
+]

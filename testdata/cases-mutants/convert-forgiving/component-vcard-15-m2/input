@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+UID;BASE64:foo
+UID;BASE64:foo
+N:Doe;John;;;;;
+FN:John Doe
+END:VCARD

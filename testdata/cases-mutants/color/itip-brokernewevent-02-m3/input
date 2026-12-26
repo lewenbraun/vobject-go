@@ -1,0 +1,5 @@
+BEGIN:VCALENDAR
+BEGIN:VTODO
+uid:foo\,😀bar
+end:VTODO
+end:VCALENDAR

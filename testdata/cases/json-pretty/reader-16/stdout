@@ -1,0 +1,15 @@
+[
+    "vcalendar",
+    [
+        [
+            "propname",
+            {
+                "paramname": "paramvalue",
+                "paramname2": "paramvalue2"
+            },
+            "unknown",
+            "propValue"
+        ]
+    ],
+    []
+]

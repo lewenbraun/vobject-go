@@ -1,0 +1,18 @@
+[
+    "vcalendar",
+    [
+        [
+            "percent-complete",
+            {},
+            "integer",
+            1
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    []
+]

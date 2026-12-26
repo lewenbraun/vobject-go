@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gump;Forrest;;Mr.  
+FN:Forrest Gump
+BDAY;X-APPLE-OMIT-YEAR=1604;X-ODD=a=b:1604-04-07
+UID:foo
+END:VCARD
+ 

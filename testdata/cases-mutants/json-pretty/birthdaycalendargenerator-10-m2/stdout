@@ -1,0 +1,47 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Gump",
+                "Forrest",
+                "",
+                "Mr."
+            ]
+        ],
+        [
+            "fn",
+            {
+                "x-unknown": [],
+                "type": "VOICE"
+            },
+            "text",
+            "Forrest Gump"
+        ],
+        [
+            "uid",
+            {
+                "x-odd": [
+                    "a=b"
+                ]
+            },
+            "text",
+            "foo"
+        ]
+    ]
+]

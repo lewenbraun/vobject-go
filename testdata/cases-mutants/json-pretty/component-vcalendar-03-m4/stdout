@@ -1,0 +1,24 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "vobject"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "vobject"
+        ]
+    ],
+    []
+]

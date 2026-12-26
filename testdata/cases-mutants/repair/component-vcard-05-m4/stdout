@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:4.0
+EMAIL:1@example.org
+EMAIL;PREF=3:2@example.org
+EMAIL;PREF=2:3@example.org
+UID:5640cab0-4bdf-4903-ae03-fd7a4f8929d1
+FN:1@example.org
+END:VCARD

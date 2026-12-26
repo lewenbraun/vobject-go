@@ -1,0 +1,12 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught Error: Call to undefined method Sabre\VObject\Property\FloatValue::setQuotedPrintableValue() in /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php:477
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(235): Sabre\VObject\Parser\MimeDir->readProperty()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(221): Sabre\VObject\Parser\MimeDir->parseLine()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(183): Sabre\VObject\Parser\MimeDir->parseLine()
+#3 /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php(97): Sabre\VObject\Parser\MimeDir->parseDocument()
+#4 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(610): Sabre\VObject\Parser\MimeDir->parse()
+#5 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(187): Sabre\VObject\Cli->readInput()
+#6 /home/lik2/projects/corgi-project/upstream/vobject/bin/vobject(26): Sabre\VObject\Cli->main()
+#7 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Parser/MimeDir.php on line 477

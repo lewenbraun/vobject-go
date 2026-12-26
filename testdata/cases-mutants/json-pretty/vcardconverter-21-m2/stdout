@@ -1,0 +1,28 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "anniversary",
+            {
+                "x-empty": [
+                    ""
+                ],
+                "group": "ITEM1"
+            },
+            "date-and-or-time",
+            "2008-12-10"
+        ]
+    ]
+]

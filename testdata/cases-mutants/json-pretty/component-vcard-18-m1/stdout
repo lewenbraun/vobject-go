@@ -1,0 +1,27 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {
+                "type": "HOME"
+            },
+            "text",
+            "foo"
+        ],
+        [
+            "org",
+            {},
+            "text",
+            [
+                "Acme Co."
+            ]
+        ]
+    ]
+]

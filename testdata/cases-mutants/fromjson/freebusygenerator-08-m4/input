@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["uid",{},"text","foobar8"],["dtstart",{},"date-time","2011-01-01T19:00:00Z"],["geo",{},"float",[1.5,2]],["duration",{"x-odd":"a=b","x-empty":""},"duration","PT1H"]],[]]]]

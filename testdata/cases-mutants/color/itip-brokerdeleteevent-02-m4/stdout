@@ -1,0 +1,15 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoobar[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m1[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mORGANIZER[0m[1;31m;[0m[0;34mCN=Strunk[0m[1;31m:[0m[0;32mmailto:strunk@example.org[0m[0m
+[0m[1;33mATTENDEE[0m[1;31m;[0m[0;34mCN=One[0m[1;31m:[0m[0;32mmailto:one@example.org[0m[0m
+[0m[1;33mATTENDEE[0m[1;31m;[0m[0;34mCN=Two[0m[1;31m:[0m[0;32mmailto:two@example.org[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20140200T120000Z[0m[0m
+[0m[1;33mDURATION[0m[1;31m:[0m[0;32mPT1H[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=DATE-TIME[0m[1;31m:[0m[0;32m20260101T100000[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

@@ -1,0 +1,55 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "tel",
+            {
+                "type": [
+                    "HOME",
+                    "CELL"
+                ]
+            },
+            "text",
+            "112233445566"
+        ],
+        [
+            "tel",
+            {
+                "type": [
+                    "WORK",
+                    "cell"
+                ]
+            },
+            "text",
+            "665544332211"
+        ],
+        [
+            "tel",
+            {
+                "type": "WORK"
+            },
+            "text",
+            "7778889994455"
+        ],
+        [
+            "tel",
+            {
+                "type": "EXTERNAL"
+            },
+            "text",
+            "555555555"
+        ]
+    ]
+]

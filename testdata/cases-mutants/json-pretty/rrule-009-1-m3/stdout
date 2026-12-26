@@ -1,0 +1,70 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "type": "INTERNET"
+            },
+            "text",
+            "3.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-009-1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-10-07T00:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "WEEKLY",
+                        "interval": "2",
+                        "count": 10
+                    }
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "count": 2
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

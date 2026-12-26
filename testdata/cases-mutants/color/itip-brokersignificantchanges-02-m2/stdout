@@ -1,0 +1,20 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32m-//Ximian//NONSGML Evolution Calendar//EN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32m20140813T153116Z-12176-1000-1065-6@johnny-lubuntu[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20140813T142829Z[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=America/Toronto[0m[1;31m:[0m[0;32m20140815T110000[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m;[0m[0;34mENCODING=QUOTED-PRINTABLE[0m[1;31m;[0m[0;34mCHARSET=UTF-8[0m[1;31m:[0m[0;32mEvo makes a Meeting=[0m[0m
+[0m[1;33mLOCATION[0m[1;31m:[0m[0;32mfruux HQ[0m[0m
+[0m[1;33mCLASS[0m[1;31m:[0m[0;32mPUBLIC[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m1[0m[1;31m;[0m[0;32m2TU[0m[1;31m;[0m[0;32m24[0m[0m
+[0m[1;33mORGANIZER[0m[1;31m:[0m[0;32mMAILTO:martin@fruux.com[0m[0m
+[0m[1;33mATTENDEE[0m[1;31m;[0m[0;34mCUTYPE=INDIVIDUAL[0m[1;31m;[0m[0;34mROLE=REQ-PARTICIPANT[0m[1;31m;[0m[0;34mPARTSTAT=NEEDS-ACTION[0m[1;31m;[0m[0;34mRSVP=TRUE[0m[1;31m;[0m[0;34mLANGUAGE=en[0m[1;31m:[0m[0;32mMAILTO:dominik@fruux.com[0m[0m
+[0m[1;33mCREATED[0m[1;31m:[0m[0;32m20140813T153211Z[0m[0m
+[0m[1;33mLAST-MODIFIED[0m[1;31m:[0m[0;32m20140432T155353Z[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

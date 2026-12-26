@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["uid",{},"text","foobar2"],["dtstart",{},"date-time","2011-01-01T13:00:00Z"],["rrule",{"x-lower":"value"},"recur",{"freq":"YEARLY","interval":"3","count":25,"bysetpos":"1","byweekno":"53"}],["dtend",{},"date-time","2011-01-01T14:00:00Z"]],[]]]]

@@ -1,0 +1,66 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-027-1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2012-02-29T00:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "interval": "13",
+                        "until": "2026-03-01T00:00:00",
+                        "byday": [
+                            "1TU",
+                            "-1MO",
+                            "5FR"
+                        ],
+                        "wkst": [
+                            "TH",
+                            "SU"
+                        ],
+                        "byweekno": [
+                            "1",
+                            "-1"
+                        ]
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

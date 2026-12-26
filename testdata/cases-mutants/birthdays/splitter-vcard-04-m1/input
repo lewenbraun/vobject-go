@@ -1,0 +1,39 @@
+BEGIN
+	:VCAR
+	D
+FN;ca
+	rd
+TITLE
+ ;CHAR
+ SET=U
+ TF-8;
+ ENCOD
+ ING=Q
+ UOTED
+ -PRIN
+ TABLE
+ :=D0=
+ D0=D0
+ =D0=D
+ 0=D0=
+ D0=D0
+ =D0=D
+ 0=D0=
+ D0=D0
+ =D0=D
+ 0=D0=
+ D0=D0
+ =D0=D
+ 0=D0=
+ D0=D0
+ =
+
+end:V
+	CARD
+BEGIN
+	:VCAR
+	D
+FN;ca
+	rd
+end:V
+	CARD

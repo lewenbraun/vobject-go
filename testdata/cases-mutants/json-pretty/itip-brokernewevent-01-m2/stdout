@@ -1,0 +1,34 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {
+                        "x-empty": ""
+                    },
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "x-lower": "value"
+                    },
+                    "date-time",
+                    "2014-08-11T22:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-08-11T23:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["sequence",{},"integer",2],["uid",{},"text","foobar"],["attendee",{},"cal-address","mailto:foo@example.org"],["organizer",{},"cal-address","mailto:bar@example.org"]],[]]]]

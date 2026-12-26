@@ -1,0 +1,21 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "attach",
+                    {
+                        "fmttype": "",
+                        "encoding": ""
+                    },
+                    "uri",
+                    "Zm9v"
+                ]
+            ],
+            []
+        ]
+    ]
+]

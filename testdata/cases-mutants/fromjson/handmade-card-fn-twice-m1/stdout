@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:A,é\n
+FN:B
+PERCENT-COMPLETE:1\,2
+N:Doe;John;Q;Mr;Jr
+KIND:individual	
+KIND:group
+END:VCARD

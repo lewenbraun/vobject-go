@@ -1,0 +1,33 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {
+                "cn": "Doe, John"
+            },
+            "text",
+            "vobject"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [
+                [
+                    "tzid",
+                    {},
+                    "text",
+                    "America\/Toronto"
+                ]
+            ],
+            []
+        ]
+    ]
+]

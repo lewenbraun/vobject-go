@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"]],[["vevent",[["uid",{},"text","rrule-030-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{"x-text":"a\nb^c\"d"},"date-time","2011-04-07T00:00:00Z"],["duration",{},"duration","PT1H"],["rrule",{},"recur",{"freq":"YEARLY","count":6,"bymonthday":"24","bymonth":"0"}]],[]]]]

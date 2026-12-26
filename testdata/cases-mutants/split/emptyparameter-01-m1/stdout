@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Doe\;z;Jon\,x;\,x;\;z;\,y
+FN:Jon Doe
+EMAIL;X-INTERN=:foo@example.org
+UID:foo
+END:VCARD

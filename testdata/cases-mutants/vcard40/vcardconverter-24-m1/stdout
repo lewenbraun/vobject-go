@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+UID:foo
+N:Doe;John;;;
+FN;LANGUAGE=en-US,de:John Do\ne
+ITEM1.X-ABDATE;PREF=1:2008-12-11
+END:VCARD

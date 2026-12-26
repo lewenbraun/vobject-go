@@ -1,0 +1,1 @@
+["vcalendar",[["geo",{},"float",[90,180,7]],["version",{},"text","2.0"],["prodid",{},"text","rrule-tests"]],[["vevent",[["uid",{},"text","rrule-056-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{},"date-time","2022-03-03T15:45:00Z"],["duration",{},"text","PT1H"],["rrule",{},"recur",{"freq":"YEARLY","bymonth":"5","bysetpos":"3","bymonthday":"3"}]],[]]]]

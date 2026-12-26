@@ -1,0 +1,65 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0\t"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-017-1"
+                ],
+                [
+                    "dtstamp",
+                    {
+                        "tzid": "America\/New_York"
+                    },
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-12-31T00:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "SECONDLY",
+                        "count": 3,
+                        "bysetpos": [
+                            "-1",
+                            "0"
+                        ],
+                        "byhour": "0"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

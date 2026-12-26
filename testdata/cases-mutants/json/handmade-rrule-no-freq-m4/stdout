@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","\\:;\nx"]],[["vevent",[["uid",{},"text","1"],["dtstamp",{},"date-time","2026-01-01T00:00:00Z"],["dtstart",{},"date-time","2026-01-01T10:00:00Z"],["rrule",{},"recur",{"freq":"HOURLY","interval":"1","until":"2026-03-01T00:00:00","byday":["TH","1WE","-2TU"],"bymonth":"2","byweekno":"1"}]],[]]]]

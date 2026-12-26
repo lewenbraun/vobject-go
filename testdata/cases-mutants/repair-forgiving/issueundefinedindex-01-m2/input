@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:foo
+N:Holmes;Sherlock;;;
+PRIORITY:3.14159265358979323
+FN:Sherlock Hol;;\;mes
+ORG:Acme Inc;
+ADR;type=WORK;type=pref;HOME;WORK;INTERNET:;;,
+\n221B,Baker Street;London;;12345;United Kingdom
+UID:foo
+END:VCARD

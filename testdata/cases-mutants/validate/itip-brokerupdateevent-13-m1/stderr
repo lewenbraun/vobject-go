@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] Property is not valid UTF-8! fooÿ (property: "SUMMARY")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] PRODID MUST appear exactly once in a VCALENDAR component

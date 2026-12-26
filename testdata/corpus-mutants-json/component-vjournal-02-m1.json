@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","YoYo"]],[["vjournal",[["uid",{},"text","12345678"],["uid",{},"text","12345678"],["dtstamp",{},"date-time","2014-04-02T17:41:00Z"],["url",{},"uri","http:\/\/example.org\/"],["url",{},"uri","http:\/\/example.com\/"],["url",{"type":["home","voice"]},"uri","http:\/\/example.com\/"]],[]]]]

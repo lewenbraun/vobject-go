@@ -1,0 +1,87 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.1"
+        ],
+        [
+            "prodid",
+            {
+                "type": "VOICE",
+                "utf-8": null
+            },
+            "text",
+            "-\/\/id"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo@test"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-10-05T13:32:25Z"
+                ]
+            ],
+            [
+                [
+                    "available",
+                    [
+                        [
+                            "dtstamp",
+                            {},
+                            "date-time",
+                            "2011-10-05T13:32:25Z"
+                        ],
+                        [
+                            "dtstamp",
+                            {},
+                            "date-time",
+                            "2011-10-05T13:32:25Z"
+                        ],
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "2011-10-05T13:32:25Z"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "interval": "3",
+                                "until": "2026-03-01T00:00:00",
+                                "byday": [
+                                    "-1FR",
+                                    "-2SU"
+                                ],
+                                "bysetpos": [
+                                    "1",
+                                    "-1"
+                                ],
+                                "byyearday": [
+                                    "-1",
+                                    "100"
+                                ]
+                            }
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

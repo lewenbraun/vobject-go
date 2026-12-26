@@ -1,0 +1,7 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+DESCRIPTION;ENCODING=QUOTED-PRINTABLE;CHARSET=UTF-8:This is a description\\
+ nwith a linebreak and a \\\; é\\:\\\, and :\n
+END:VEVENT
+END:VCALENDAR

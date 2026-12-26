@@ -1,0 +1,40 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Gump",
+                "Forrest",
+                "",
+                "Mr."
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Forrest Gump"
+        ],
+        [
+            "bday",
+            {},
+            "date-and-or-time",
+            "--04-07"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ]
+    ]
+]

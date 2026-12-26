@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Doe;;;;
+N:Doe;;;;
+PHOTO;VALUE=URI:data:image/jpeg;base64\,Zm9v
+LOGO:data:application/octet-stream;base64\,
+LOGO:data:application/octet-stream;base64\,
+END:VCARD

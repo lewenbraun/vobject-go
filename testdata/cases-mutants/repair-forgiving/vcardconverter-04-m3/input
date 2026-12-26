@@ -1,0 +1,25 @@
+BEGIN:VCARD
+VERSION:2.1
+N:Family;Joh
+ nson
+FN:Johnson F
+	amily
+TEL;HOME;VOI
+ CE:555-12345
+ -345
+ADR;HOME:;;1
+ 00 Street La
+ ne;Saubel Be
+ ach;ON;H0H0H
+ 0
+LABEL;HOME;E
+ NCODING=QUOT
+ ED-PRINTABLE
+ :100 Street 
+ Lane=0D=0ASa
+ ubel Beach,O
+ N H0H0H0
+REV:20110731
+ T040251Z
+UID:12345678
+END:VCARD

@@ -1,0 +1,92 @@
+BEGIN
+ :VCAR
+ D
+VERSI
+	ON:3.
+	0
+ITEM1
+ .X-AB
+ DATE;
+ VALUE
+ =DATE
+ -AND-
+ OR-TI
+ ME:20
+ 08121
+ 0
+ITEM1
+	.X-AB
+	LABEL
+	:_$!<
+	Anniv
+	ersar
+	y>!$_
+ITEM1
+ .X-AN
+ NIVER
+ SARY;
+ VALUE
+ =DATE
+ -AND-
+ OR-TI
+ ME:20
+ 08121
+ 0
+ITEM2
+ .X-AB
+ DATE;
+ VALUE
+ =DATE
+ -AND-
+ OR-TI
+ ME:20
+ 09121
+ 0
+ITEM2
+ .X-AB
+ LABEL
+ :_$!<
+ Anniv
+ ersar
+ y>!$_
+ITEM2
+	.X-AN
+	NIVER
+	SARY;
+	VALUE
+	=DATE
+	-AND-
+	OR-TI
+	ME:20
+	09121
+	0
+ITEM3
+	.X-AB
+	DATE;
+	VALUE
+	=DATE
+	-AND-
+	OR-TI
+	ME:20
+	10121
+	0
+ITEM3
+ .X-AB
+ LABEL
+ :_$!<
+ Anniv
+ ersar
+ y>!$_
+ITEM3
+	.X-AN
+	NIVER
+	SARY;
+	VALUE
+	=DATE
+	-AND-
+	OR-TI
+	ME:20
+	10121
+	0
+END:V
+ CARD

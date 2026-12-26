@@ -1,0 +1,8 @@
+﻿﻿BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT  
+ 
+UID:foobar	
+SEQUENCE:1
+ORGANIZER;CN=Strunk:mailto:strunk@example.org
+ATTENDEE;PARTSTAT=ACCEPTED;CN=Two:mailto:two@example.org  

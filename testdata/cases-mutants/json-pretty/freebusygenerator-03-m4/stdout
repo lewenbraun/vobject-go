@@ -1,0 +1,47 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {
+                        "type": [
+                            "WORK",
+                            "INTERNET"
+                        ]
+                    },
+                    "text",
+                    "foobar3"
+                ],
+                [
+                    "transp",
+                    {},
+                    "text",
+                    "TRANSPARENT"
+                ],
+                [
+                    "transp",
+                    {},
+                    "text",
+                    "TRANSPARENT"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T14:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2011-01-01T15:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

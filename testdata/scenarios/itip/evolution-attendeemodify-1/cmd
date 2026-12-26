@@ -1,0 +1,4 @@
+--user=mailto:a1@example.org
+itip
+{dir}/old.ics
+{dir}/new.ics

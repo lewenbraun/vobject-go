@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Doe;Jon;;;
+X-ODD;VALUE=URI:data:application/octet-stream;base64\,Zm9v
+FN:Jon Doe
+EMAIL;X-INTERN=:foo@example.org
+UID:foo
+END:VCARD

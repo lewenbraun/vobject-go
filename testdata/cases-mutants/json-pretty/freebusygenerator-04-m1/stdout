@@ -1,0 +1,41 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar4"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "CANCELLED"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T16:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {
+                        "x-dup": [
+                            "1",
+                            "2"
+                        ]
+                    },
+                    "date-time",
+                    "2011-01-01T17:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

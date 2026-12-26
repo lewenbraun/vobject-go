@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:GROUP
+MEMBER;X-LOWER=value:mailto:someone@example.com
+MEMBER;X-UNKNOWN=;TYPE=VOICE;ENCODING=QUOTED-PRINTABLE:mailto:sometwo@examp
+ le.com
+END:VCARD

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+begin:VTIMEZONE
+tzid:(UTC+01:00) Brussels\, Copenhagen\, Madrid\, Paris
+begin:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+tzname:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+begin:STANDARD
+TZOFFSETFROM:+0200
+tzoffsetto:+0100
+TZNAME:CET
+dtstart:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+end:STANDARD
+end:VTIMEZONE
+BEGIN:VEVENT
+sequence:2
+UID:foobar
+attendee:mailto:foo@example.org
+organizer:mailto:bar@example.org
+DTSTART;TZID="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris":20140716T120000Z
+dtend;TZID="(UTC+01:00) Brussels, Copenhagen, Madrid, Paris":20140716T130000Z
+END:VEVENT
+end:VCALENDAR

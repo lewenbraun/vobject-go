@@ -1,0 +1,24 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-01-01T00:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-01-02T00:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

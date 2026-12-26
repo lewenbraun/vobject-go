@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION:2.1
+EMAIL;INTERNET:john@example.org
+ADR;HOME;X-UNKNOWN;HOME:;;Street
+ADR;HOME:;;Street

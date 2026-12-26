@@ -1,0 +1,12 @@
+begin:VCALENDAR
+VERSION:2.0
+VERSION:2.0
+prodid:x
+begin:VEVENT
+UID:1
+dtstamp:20260101T000000Z
+dtstart;TZID=Nowhere/Invalid:20260101T100000Z
+X_FOO/bar:1
+x-lower_case:2
+end:VEVENT
+END:VCALENDAR

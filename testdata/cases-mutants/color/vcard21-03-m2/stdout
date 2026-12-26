@@ -1,0 +1,6 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.1[0m[0m
+[0m[1;33mN[0m[1;31m:[0m[0;32mFoo[0;35m\;[0;32mz[0m[1;31m;[0m[0;32m[0;35m\;[0;32mz[0m[1;31m;[0m[0;32m[0;35m\,[0;32my[0m[1;31m;[0m[0;32m[0;35m\,[0;32my[0m[1;31m;[0m[0;32m[0;35m\,[0;32mx[0m[0m
+[0m[1;33mATTACH[0m[1;31m;[0m[0;34mVALUE=BINARY[0m[1;31m;[0m[0;34mENCODING=BASE64[0m[1;31m:[0m[0membedded binary stripped. (6 bytes)[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

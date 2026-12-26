@@ -1,0 +1,19 @@
+BEGIN
+ :VCAL
+ ENDAR 
+BEGIN 
+ :VEVE
+ NT
+	
+UID:f 
+ oobar
+ 10
+DTSTA	
+ RT:20
+ 11010
+ 1T200
+ 000Z
+END:V
+	EVENT
+END:V	
+	CALEN

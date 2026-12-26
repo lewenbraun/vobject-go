@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+ORGANIZER;CN=Strunk:mailto:str
+ unk@example.org
+ATTENDEE;CN=White:mailto:white
+	@example.org
+END:VEVENT
+BEGIN:VEVENT
+UID:foobar2
+ORGANIZER;CN=Strunk;QUOTED-PRI
+	NTABLE;X-UNKNOWN;HOME:mailto:s
+	trunk@example.org
+ATTENDEE;CN=White:mailto:white
+	@example.org
+END:VEVENT
+END:VCALENDAR

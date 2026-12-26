@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+UID:foobar
+SEQUENCE:7.
+ORGANIZER;CN=Strunk:mailto:str
+ unk@example.org
+ATTENDEE;CN=One;CN="Doe, John":mailto:one@exa
+	mple.org
+DTSTART;TZID=America/Toronto:2
+ 0140716T120000
+DTEND;TZID=America/Toronto:201
+ 40716T130000
+RRULE:FREQ=WEEKLY
+END:VEVENT

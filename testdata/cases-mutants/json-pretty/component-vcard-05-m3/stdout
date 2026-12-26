@@ -1,0 +1,41 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "email",
+            {},
+            "text",
+            "1@example.o\n\ud83d\ude00\\:rg"
+        ],
+        [
+            "email",
+            {
+                "pref": "3"
+            },
+            "text",
+            "2@example.org"
+        ],
+        [
+            "email",
+            {
+                "pref": "2"
+            },
+            "text",
+            "3@example.org"
+        ],
+        [
+            "email",
+            {
+                "pref": "2"
+            },
+            "text",
+            "3@example.org"
+        ]
+    ]
+]

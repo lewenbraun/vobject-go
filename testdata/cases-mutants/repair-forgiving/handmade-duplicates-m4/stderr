@@ -1,0 +1,7 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (20260101T000000Z ) is not a correct DATE-TIME (property: "DTSTAMP")
+  [REPAIRED] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] SUMMARY MUST NOT appear more than once in a VEVENT component
+  [REPAIRED] CALSCALE MUST NOT appear more than once in a VCALENDAR component
+  [ERROR] METHOD MUST NOT appear more than once in a VCALENDAR component

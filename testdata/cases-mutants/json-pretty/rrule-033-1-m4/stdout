@@ -1,0 +1,59 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "x-text": "with:colon;semi,comma"
+            },
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-033-1"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-04-07T00:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "byday": "-1MO",
+                        "wkst": [
+                            "SU",
+                            "TH"
+                        ],
+                        "byweekno": "1"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

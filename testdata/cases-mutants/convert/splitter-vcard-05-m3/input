@@ -1,0 +1,6 @@
+begin:VCARD
+uid:foo
+end:VCARD
+begin:VCARD
+UID:foo
+END:VCARD

@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 2.1
+  [REPAIRED] The ADR property must have at least 7 values. It only has 3 (property: "ADR")
+  [REPAIRED] Adding a UID to a vCard property is recommended.
+  [ERROR] The FN property must appear in the VCARD component exactly 1 time

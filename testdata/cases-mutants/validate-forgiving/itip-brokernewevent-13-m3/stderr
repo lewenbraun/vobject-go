@@ -1,0 +1,6 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 
+  [ERROR] ENCODING=QUOTED-PRINTABLE is not valid for this document type. (property: "ATTENDEE")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] PRODID MUST appear exactly once in a VCALENDAR component
+  [ERROR] VERSION MUST appear exactly once in a VCALENDAR component

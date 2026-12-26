@@ -1,0 +1,88 @@
+BEGIN
+	:VCAL:;\,\\  
+	ENDAR
+VERSI
+ ON:2.
+ 0
+BEGIN
+ :VEVE
+ NT
+UID:f
+	oobar
+SEQUE
+ NCE:1
+DTSTA
+ RT:20 
+ 14081
+ 1T200
+ 000Z
+RRULE
+ :FREQ
+ =WEEK
+ LY
+ORGAN
+	IZER:
+	mailt
+	o:org
+	anize
+	r@exa  
+	mple.
+	org
+ATTEN
+ DEE:m
+ ailto
+ :one@
+ examp
+ le.or
+ g
+END:V
+	EVENT	
+BEGIN
+ :VEVE	
+ NT
+RECUR  
+	RENCE  
+	-ID:2
+	01408
+	18T20
+	0000Z
+UID:f
+ oobar
+SEQUE  
+	NCE:1
+DTSTA
+	RT:20
+	14081
+	8T200
+	000Z
+RRULE
+ :FREQ
+ =WEEK
+ LY
+ORGAN
+	IZER:
+BEGIN:X-ODD
+X-A:1  
+END:X-ODD
+	mailt
+	o:org
+ 
+	anize
+	r@exa
+	mple.
+	org
+ATTEN
+ DEE;P
+ ARTST
+ AT=DE
+ CLINE
+ D:mai
+ lto:o
+ ne@ex
+ ample
+ .org
+END:V
+ EVENT
+END:V
+ CALEN
+ DAR

@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+VERSION:4.0
+BEGIN:VEVENT
+UID:foobar
+ATTACH;VALUE=BINARY;ENCODING=BASE64:Zm9v YmFy
+SEQUENCE:1
+ORGANIZER;CN=Strunk:mailto:strunk@example.org
+ATTENDEE;CN=One:mailto:one@example.org

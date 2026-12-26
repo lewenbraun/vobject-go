@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 
+  [ERROR] VERSION MUST appear exactly once in a VCARD component
+  [ERROR] The FN property must appear in the VCARD component exactly 1 time
+[1;31mError: This parser only supports VCARD and VCALENDAR files[0m

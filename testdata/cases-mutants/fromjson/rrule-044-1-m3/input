@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{"x-unknown":null},"text","rrule-tests"]],[["vevent",[["uid",{},"text","rrule-044-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{},"date-time","2011-04-07T00:00:00Z"],["duration",{},"duration","PT1H"],["rrule",{},"recur",{"freq":"DAILY","interval":"13","count":3,"byday":"-2TH","bysetpos":["-1","1"]}]],[]]]]

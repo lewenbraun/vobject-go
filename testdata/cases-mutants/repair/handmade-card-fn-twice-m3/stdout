@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:4.0
+GEO:90\;180\;7
+GEO:90\;180\;7
+FN:A\\\;\n
+FN:B
+N;LANGUAGE=en-US,de:Doe;John;Q;Mr;Jr
+KIND:individual
+KIND:group
+UID:e6ad10d0-716f-4467-ace0-4f90daf00eec
+END:VCARD

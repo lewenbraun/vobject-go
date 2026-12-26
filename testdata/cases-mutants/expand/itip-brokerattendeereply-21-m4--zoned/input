@@ -1,0 +1,11 @@
+begin:VCALENDAR
+version:2.0
+begin:VEVENT
+STATUS:CANCELLED
+UID:foobar
+SEQUENCE:abc
+organizer;CN=Strunk:mailto:strunk@example.org
+attendee;CN=One:mailto:one@example.org
+DTSTART;X-EMPTY=:20140716T120000Z
+end:VEVENT
+end:VCALENDAR

@@ -1,0 +1,43 @@
+BEGIN
+ :VCAR
+ D
+VERSI
+ ON:3.
+ 0
+N:Gum
+	p;For
+	rest;
+	;Mr.
+FN;EN
+ CODIN
+ G=QUO
+ TED-P
+ RINTA
+ BLE;C
+ HARSE
+ T=Win
+ dows-
+ 1252:
+ Forre
+ st Gu
+ mp=C3
+ =A9t=
+ C3=A9
+BDAY:
+ foo
+X-SAB
+	RE-BD
+	AY;X-
+	SABRE
+	-VCAR
+	D-UID
+	=foo;
+	X-SAB
+	RE-VC
+	ARD-F
+	N=For
+	rest 
+	Gump::\:\n\:
+	BDAY
+END:V
+ CARD

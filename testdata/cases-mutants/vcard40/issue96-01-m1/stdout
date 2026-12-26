@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+X-ODD:FREQ=DAILY\;COUNT=2
+SOURCE:Yahoo Contacts (http://contacts.yahoo.com)
+URL;TYPE=WORK,VOICE;VALUE=URI:=
+HTTP://www.example.org
+END:VCARD

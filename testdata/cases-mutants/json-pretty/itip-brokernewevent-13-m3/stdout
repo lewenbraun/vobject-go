@@ -1,0 +1,48 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-11T22:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {
+                        "x-empty": ""
+                    },
+                    "date-time",
+                    "2014-08-11T23:00:00Z"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "integer",
+                    12
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "Two",
+                        "encoding": "QUOTED-PRINTABLE",
+                        "type": "CELL"
+                    },
+                    "cal-address",
+                    "mailto:two@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

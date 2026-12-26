@@ -1,0 +1,12 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mYoYo[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mX-ODD
+[0m[1;33mX-A[0m[1;31m:[0m[0;32m1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mX-ODD
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVJOURNAL
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=INTEGER[0m[1;31m:[0m[0;32m12[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m;[0m[0;34mUTF-8=[0m[1;31m;[0m[0;34mTYPE=CELL,HOME[0m[1;31m:[0m[0;32m20140402T174100Z[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVJOURNAL
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

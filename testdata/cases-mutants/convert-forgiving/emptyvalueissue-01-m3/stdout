@@ -1,0 +1,7 @@
+BEGIN:VCALENDAR
+VERSION;X-LOWER=value:2.0
+BEGIN:VEVENT
+DESCRIPTION;ENCODING=BASE64;TYPE=VOICE:This is a description\nwith a linebr
+ eak and a \; \, and :
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,71 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-006-1"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "duration",
+                    "P1DT2H"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-01T18:03:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "HOURLY",
+                        "interval": "-1",
+                        "count": 7,
+                        "bymonthday": [
+                            "1",
+                            "31"
+                        ],
+                        "byweekno": "-1",
+                        "byhour": "0"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

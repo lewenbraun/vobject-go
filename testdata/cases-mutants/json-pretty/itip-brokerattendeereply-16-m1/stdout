@@ -1,0 +1,53 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto",
+                        "type": "VOICE"
+                    },
+                    "date-time",
+                    "2013-12-31T20:00:00"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "WEEKLY"
+                    }
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:organizer@example.org"
+                ],
+                [
+                    "attendee",
+                    {},
+                    "cal-address",
+                    "mailto:one@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

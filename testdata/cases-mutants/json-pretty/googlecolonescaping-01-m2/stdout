@@ -1,0 +1,71 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Evert P\\\u20acot"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Pot",
+                "Evert",
+                "",
+                "",
+                ""
+            ]
+        ],
+        [
+            "email",
+            {
+                "type": [
+                    "INTERNET",
+                    "WORK"
+                ]
+            },
+            "text",
+            "evert@fruux.com"
+        ],
+        [
+            "email",
+            {
+                "type": [
+                    "INTERNET",
+                    "WORK"
+                ]
+            },
+            "text",
+            "evert@fruux.com"
+        ],
+        [
+            "bday",
+            {},
+            "date-and-or-time",
+            "1985-04-07"
+        ],
+        [
+            "url",
+            {
+                "group": "ITEM7"
+            },
+            "uri",
+            "http:\/\/www.rooftopsolutions.nl\/"
+        ]
+    ]
+]

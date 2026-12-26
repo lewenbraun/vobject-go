@@ -1,0 +1,6 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRIORITY:1
+PROPNAME;PARAMNAME="paramvalue1^nvalue2^^nvalue3":propValue
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+END:VCALENDAR

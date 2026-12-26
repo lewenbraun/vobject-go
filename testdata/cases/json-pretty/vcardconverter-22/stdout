@@ -1,0 +1,35 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "anniversary",
+            {
+                "group": "ITEM1"
+            },
+            "date-and-or-time",
+            "2008-12-10"
+        ],
+        [
+            "anniversary",
+            {
+                "group": "ITEM2"
+            },
+            "date-and-or-time",
+            "2009-12-10"
+        ],
+        [
+            "anniversary",
+            {
+                "group": "ITEM3"
+            },
+            "date-and-or-time",
+            "2010-12-10"
+        ]
+    ]
+]

@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] Property is not valid UTF-8! fruux HQé (property: "LOCATION")
+  [ERROR] ENCODING=QUOTED-PRINTABLE is not valid for this document type. (property: "LOCATION")

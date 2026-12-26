@@ -1,0 +1,137 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "interval": "-1",
+                        "count": 400,
+                        "byday": "1SU",
+                        "bymonthday": "15",
+                        "bysetpos": [
+                            "2",
+                            "-1"
+                        ],
+                        "byhour": [
+                            "23",
+                            "24"
+                        ]
+                    }
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-24T00:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-24T01:00:00"
+                ],
+                [
+                    "attendee",
+                    {},
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ]
+            ],
+            []
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-25T00:00:00"
+                ],
+                [
+                    "dtend",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-25T01:00:00"
+                ],
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED"
+                    },
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "organizer",
+                    {
+                        "encoding": "8BIT"
+                    },
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ],
+                [
+                    "recurrence-id",
+                    {
+                        "tzid": "America\/Toronto"
+                    },
+                    "date-time",
+                    "2014-07-25T00:00:00"
+                ]
+            ],
+            []
+        ]
+    ]
+]

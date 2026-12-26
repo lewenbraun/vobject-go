@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+GEO:1.5\;2
+EMAIL:1@example.org
+EMAIL:2@example.org
+UID:4baff477-a66e-4ad5-b956-2b70e3b8ca54
+FN:1@example.org
+END:VCARD

@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION;VALUE=TEXT:2.1
+SOURCE:Yahoo Contacts (http://contacts.yahoo.com)
+URL;CHARSET=utf-8:http://www.example.org
+END:VCARD

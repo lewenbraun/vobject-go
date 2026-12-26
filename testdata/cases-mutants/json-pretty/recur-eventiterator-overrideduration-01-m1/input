@@ -1,0 +1,80 @@
+BEGIN
+	:VCAL
+	ENDAR
+BEGIN
+ :VEVE
+ NT
+UID:1
+SUMMA
+ RY:9-
+ 10Uhr
+RRULE
+ :FREQ
+ =DAIL
+ Y
+DTSTA
+	RT;TZ
+	ID=Eu
+	rope/
+	Berli
+	n:202
+	10517
+	T0900
+	00
+DTEND
+ ;TZID
+ =Euro
+ pe/Be
+ rlin:
+ 20210
+ 517T1
+ 00000
+END:V
+	EVENT
+BEGIN
+ :VEVE
+ NT
+UID:2
+SUMMA
+	RY;CH
+	ARSET
+	=Wind
+	ows-1
+	252:9
+	-12Uh
+	r€Ÿ
+DTSTA
+ RT;TZ
+ ID=Eu
+ rope/
+ Berli
+ n:202
+ 10519
+ T0900
+ 00
+PERCE
+	NT-CO
+	MPLET
+	E:.5
+DTEND
+ ;TZID
+ =Euro
+ pe/Be
+ 20210
+ 519T1
+ 20000
+RECUR
+ RENCE
+ -ID;T
+ ZID=E
+ urope
+ /Berl
+ in:20
+ 21051
+ 9T090
+ 000
+END:V
+	EVENT
+END:V
+ CALEN
+ DAR

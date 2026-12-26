@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 
+  [ERROR] Property is not valid UTF-8! colon\;semi\,comma":JohnDoeé (property: "FN")
+  [ERROR] VERSION MUST appear exactly once in a VCARD component

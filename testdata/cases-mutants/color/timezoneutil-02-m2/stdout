@@ -1,0 +1,15 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mREQUEST[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;33mTZID[0m[1;31m:[0m[0;32m(GMT+01.00) Sarajevo/Warsaw/Zagreb[0m[0m
+[0m[1;33mX-MICROSOFT-CDO-TZID[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m16011332T030000[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m:[0m[0;32m+0200[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m+0100[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mMONTHLY[0m[1;31m;[0m[0;32m3[0m[1;31m;[0m[0;32m20260301[0m[1;31m;[0m[0;32m-1FR[0m[1;31m;[0m[0;32m-1[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

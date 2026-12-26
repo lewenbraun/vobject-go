@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:2.1
+PERCENT-COMPLETE:0
+N:Gump,x;Forrest\,y;\;z;Mr.\,y
+FN:Forrest Gump
+BDAY:19850407
+UID:foo
+END:VCARD

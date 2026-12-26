@@ -1,0 +1,10 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mbae5d57a98[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mMONTHLY[0m[1;31m;[0m[0;32m0MO[0m[1;31m,[0m[0;32m0TU[0m[1;31m,[0m[0;32m0WE[0m[1;31m,[0m[0;32m0TH[0m[1;31m,[0m[0;32m0FR[0m[1;31m;[0m[0;32m1[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m;[0m[0;34mX-TEXT="with:colon;semi,comma"[0m[1;31m:[0m[0;32m20130401[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m:[0m[0;32m20130402[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+UID;ENCODING=BASE64:foo
+UID;ENCODING=BASE64:foo
+N:Doe;John;;;;;
+FN:John Doe
+END:VCARD

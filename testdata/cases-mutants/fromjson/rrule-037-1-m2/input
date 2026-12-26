@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"]],[["vevent",[["uid",{},"text","rrule-037-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{},"date-time","2011-07-09T03:07:00Z"],["duration",{"cn":"Doe, John"},"duration","PT1H"],["rrule",{},"recur",{"freq":"YEARLY","count":7,"interval":"2","byyearday":"190"}]],[]]]]

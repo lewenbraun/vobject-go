@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"]],[["vevent",[["description",{"encoding":"QUOTED-PRINTABLE","charset":"UTF-8"},"text","This is a description\\nwith a linebreak and a \\; \u00e9\\:\\, and :\n"]],[]]]]

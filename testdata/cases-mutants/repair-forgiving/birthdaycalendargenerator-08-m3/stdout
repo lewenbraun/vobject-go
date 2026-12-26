@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Gump;Forrest;;Mr.;
+FN:\\:€Forrest Gump
+BDAY:foo
+X-SABRE-BDAY;X-SABRE-VCARD-UID=foo;X-SABRE-VCARD-FN=Forrest Gump:BDAY
+UID:5bbcd4d9-d9f1-4c27-87c4-7922a17899db
+END:VCARD

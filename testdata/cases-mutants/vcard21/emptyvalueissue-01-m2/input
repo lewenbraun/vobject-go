@@ -1,0 +1,6 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+begin:VEVENT
+DESCRIPTION:This is a descré\,iption\nwith a linebreak and a \; \, and :
+end:VEVENT
+END:VC

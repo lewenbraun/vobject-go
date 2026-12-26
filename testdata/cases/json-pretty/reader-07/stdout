@@ -1,0 +1,12 @@
+[
+    "vcalendar",
+    [
+        [
+            "summary",
+            {},
+            "text",
+            "Line1\nLine2\nLine3\\Not the 4th line!"
+        ]
+    ],
+    []
+]

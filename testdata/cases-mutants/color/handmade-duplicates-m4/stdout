@@ -1,0 +1,18 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mx	[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mREQUEST[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mPUBLISH	[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32m1	[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20260101T000000Z [0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20260101T000000Z[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mx[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mx[0;35m\\[0;32m:€[0;35m\\[0;32m[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20260101T100000Z[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m20260301T100000Z[0m[1;31m;[0m[0;32m5WE  [0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

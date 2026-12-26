@@ -1,0 +1,44 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-08-11T22:00:00Z"
+                ],
+                [
+                    "percent-complete",
+                    {},
+                    "integer",
+                    100
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-08-11T23:00:00"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "Two"
+                    },
+                    "cal-address",
+                    "mailto:two@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

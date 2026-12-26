@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+PRIORITY:01
+UID:foo
+N:Doe;;;;;;
+FN:Doe
+END:VCARD

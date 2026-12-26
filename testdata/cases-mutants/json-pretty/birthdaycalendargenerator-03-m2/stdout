@@ -1,0 +1,52 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Doe;z",
+                "John;z",
+                ",y",
+                "Mr.,y"
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "John D\ud83d\ude00oe"
+        ],
+        [
+            "attach",
+            {},
+            "uri",
+            "data:application\/octet-stream;base64,Zm9vYmFy"
+        ],
+        [
+            "bday",
+            {},
+            "date-and-or-time",
+            "1982-02-10"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "bar"
+        ]
+    ]
+]

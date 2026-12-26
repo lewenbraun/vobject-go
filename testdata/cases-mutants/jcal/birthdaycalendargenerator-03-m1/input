@@ -1,0 +1,19 @@
+BEGIN
+ :VCAR
+ D
+VERSI
+	ON:3.
+	0
+N:Doe
+	;John
+	;;Mr.
+FN:Jo
+	hn Do
+	e
+BDAY:
+ 19820
+ 210
+UID:b
+	ar
+END:V
+	CARD

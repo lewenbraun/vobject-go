@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+X-ODD;VALUE=URI:http://x/y\,z
+UID:foo
+ORG:\;Acme Co.
+FN:\;Acme Co.
+END:VCARD

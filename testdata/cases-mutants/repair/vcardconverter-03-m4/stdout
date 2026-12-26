@@ -1,0 +1,11 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Steve
+TEL;PREF=1;TYPE=HOME;X-LOWER=value:+1 555 666 777
+PHOTO;VALUE=URI:data:image/jpeg;base64\,Zm9v
+PHOTO;VALUE=URI:data:image/gif;base64\,Zm9v
+PHOTO;VALUE=URI:data:image/gif;base64\,Zm9v
+PHOTO;X-PARAM=FOO;VALUE=URI:data:image/png;base64\,Zm9v
+PHOTO;VALUE=URI:http://example.org/foo.png
+UID:1514f2e6-d8dc-43ba-9dcf-d30f3e181374
+END:VCARD

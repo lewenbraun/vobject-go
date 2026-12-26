@@ -1,0 +1,28 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mREQUEST[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;33mTZID[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mX-MICROSOFT-CDO-TZID[0m[1;31m:[0m[0;32m2000[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTYPE=home,voice,WORK[0m[1;31m;[0m[0;34mENCODING=BASE64[0m[1;31m:[0m[0;32m16010101T030000[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m:[0m[0;32m+0200[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m+0100[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mYEARLY[0m[1;31m;[0m[0;32mMO[0m[1;31m;[0m[0;32m1[0m[1;31m;[0m[0;32m10[0m[1;31m;[0m[0;32m-1SU[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mSTANDARD
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mDAYLIGHT
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m16010101T020000[0m[0m
+[0m[1;33mTZOFFSETFROM[0m[1;31m:[0m[0;32m+0100[0m[0m
+[0m[1;33mTZOFFSETTO[0m[1;31m:[0m[0;32m+0200[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mWEEKLY[0m[1;31m;[0m[0;32m7[0m[1;31m;[0m[0;32m2[0m[1;31m;[0m[0;32m1[0m[1;31m,[0m[0;32m53[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mDAYLIGHT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVTIMEZONE
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20120416T092149Z[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=foo[0m[1;31m:[0m[0;32m20120418T100000[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mBegin Unterhaltsreinigung[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32m040000008200E00074C5B7101A82E0080000000010DA091DC31BCD010000000000000000100000008FECD2E607780649BE5A4C9EE6418CBC[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mTZID="Sarajevo, Skopje, Sofija, Vilnius, Warsaw, Zagreb"[0m[1;31m:[0m[0;32m20120418T103000[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

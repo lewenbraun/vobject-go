@@ -1,0 +1,31 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Eur\u00c3\u00a9\n\u00f0\u009f\u0098\u0080o"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Test2"
+            ]
+        ]
+    ]
+]

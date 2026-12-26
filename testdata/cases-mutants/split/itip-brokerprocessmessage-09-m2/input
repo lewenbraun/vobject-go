@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR	
+VERSION:2.0
+method:PUBLISH
+
+BEGIN:VEVENT
+sequence:2  
+uid:foobar
+end:VEVENT
+END:VCALENDAR

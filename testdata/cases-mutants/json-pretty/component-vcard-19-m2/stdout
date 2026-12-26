@@ -1,0 +1,45 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "org",
+            {},
+            "text",
+            [
+                "Acme Co."
+            ]
+        ],
+        [
+            "x-odd",
+            {
+                "encoding": "BASE64"
+            },
+            "binary",
+            "Zm9v"
+        ],
+        [
+            "x-odd",
+            {},
+            "date-time",
+            "2026-01-01T10:00:00"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Acme Co."
+        ]
+    ]
+]

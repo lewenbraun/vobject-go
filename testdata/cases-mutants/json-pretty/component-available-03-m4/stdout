@@ -1,0 +1,37 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "available",
+            [
+                [
+                    "dtstart",
+                    {
+                        "x-text": "a\nb^c\"d"
+                    },
+                    "date-time",
+                    "2015-07-17T16:22:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "\\\\\\\\PT1H"
+                ],
+                [
+                    "duration",
+                    {
+                        "type": [
+                            "WORK",
+                            "PREF"
+                        ]
+                    },
+                    "duration",
+                    "\\\\\\\\PT1H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

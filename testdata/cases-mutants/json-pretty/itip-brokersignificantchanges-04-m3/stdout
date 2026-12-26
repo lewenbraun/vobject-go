@@ -1,0 +1,30 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "calscale",
+            {},
+            "text",
+            "GREGORIAN"
+        ],
+        [
+            "priority",
+            {},
+            "integer",
+            9223372036854775807
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Ximian\/\/NONSGML Evolution Calendar\/\/EN"
+        ]
+    ],
+    []
+]

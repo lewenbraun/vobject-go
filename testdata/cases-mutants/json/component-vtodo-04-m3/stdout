@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","YoYo"]],[["vtodo",[["uid",{},"text","FOO"],["dtstart",{},"date-time","2014-05-20T13:16:00Z"],["due",{},"date","2014-05-20"],["geo",{},"float",[0.1,0.2]],["dtstamp",{"type":"INTERNET"},"date-time","2014-05-20T13:16:00Z"]],[]]]]

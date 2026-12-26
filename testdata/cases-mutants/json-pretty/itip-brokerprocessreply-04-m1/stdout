@@ -1,0 +1,48 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar\t"
+                ],
+                [
+                    "attendee",
+                    {
+                        "partstat": "ACCEPTED",
+                        "schedule-status": "2.0",
+                        "type": "WORK",
+                        "encoding": "BASE64"
+                    },
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org  "
+                ]
+            ],
+            []
+        ]
+    ]
+]

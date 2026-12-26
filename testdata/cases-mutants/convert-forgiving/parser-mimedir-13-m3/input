@@ -1,0 +1,6 @@
+BEGIN:VCARD  
+VERSION:4.0 
+X-ODD;VALUE=TIME:1030
+0
+FN;P1=value1; P2=value2:value
+UID:1234

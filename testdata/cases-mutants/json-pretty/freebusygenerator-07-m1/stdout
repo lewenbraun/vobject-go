@@ -1,0 +1,32 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {
+                        "x-odd": "a=b"
+                    },
+                    "text",
+                    "foob\nar7"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-04T09:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2011-01-04T10:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

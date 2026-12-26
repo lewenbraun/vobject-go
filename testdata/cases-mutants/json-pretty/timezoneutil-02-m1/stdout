@@ -1,0 +1,68 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vtimezone",
+            [
+                [
+                    "tzid",
+                    {},
+                    "text",
+                    "(GMT+01.00) Sarajevo\/Warsaw\/Zagreb"
+                ],
+                [
+                    "x-microsoft-cdo-tzid",
+                    {},
+                    "unknown",
+                    "2\\n\\n\\;"
+                ]
+            ],
+            [
+                [
+                    "standard",
+                    [
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "1601-01-01T03:00:00"
+                        ],
+                        [
+                            "tzoffsetfrom",
+                            {},
+                            "utc-offset",
+                            "+02:00"
+                        ],
+                        [
+                            "tzoffsetto",
+                            {},
+                            "utc-offset",
+                            "+01:00"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "YEARLY",
+                                "wkst": "MO",
+                                "interval": "1",
+                                "bymonth": "10",
+                                "byday": "-1SU"
+                            }
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

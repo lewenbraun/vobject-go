@@ -1,0 +1,14 @@
+﻿BEGIN:VCALENDAR
+version:2.0
+prodid:x\N\:
+begin:VTIMEZONE
+TZID:Custom
+x-lic-location:SystemV/EST5EDT
+end:VTIMEZONE
+begin:VTODO
+UID:1
+DTSTAMP:20260101T000000Z
+dtstart;TZID=Custom:20260110T100000
+DUE;TZID=W. Europe Standard Time:20260110T155959
+end:VTODO
+END:VCALENDAR

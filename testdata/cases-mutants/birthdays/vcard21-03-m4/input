@@ -1,0 +1,6 @@
+BEGIN:VCARD  
+VERSION;X-TEXT="a^nb^^c^'d":2.1
+ 
+N:Foo,x;\,y;,x;\,y;\,y
+0
+END:VCARD

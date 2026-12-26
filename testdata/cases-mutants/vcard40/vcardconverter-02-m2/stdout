@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+FN:Steve
+TEL;PREF=1;TYPE=HOME:+1 555 666 777
+ITEM1.TEL:+1 444 555 666
+ITEM1.X-ABLABEL:CustomLabel
+PHOTO;VALUE=URI:data:application/octet-stream;base64\,
+PHOTO;X-PARAM=FOO;VALUE=URI:data:application/octet-stream;base64\,
+PHOTO;VALUE=URI:data:application/octet-stream;base64\,
+X-ODD:
+KIND:ORG
+END:VCARD

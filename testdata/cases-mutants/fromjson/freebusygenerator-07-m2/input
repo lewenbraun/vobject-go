@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["uid",{"x-text":"a\nb^c\"d"},"text","f;\noobar7"],["dtstart",{},"date-time","2011-01-04T09:00:00Z"],["rrule",{},"recur",{"freq":"HOURLY","interval":"-1","count":400,"byday":"2SA","bymonth":["1","13"]}],["dtend",{},"date-time","2011-01-04T10:00:00Z"]],[]]]]

@@ -1,0 +1,76 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "rrule-054-1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-05-16T00:00:00Z"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "x-odd",
+                    {
+                        "encoding": "BASE64"
+                    },
+                    "binary",
+                    "Zm9v"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "SECONDLY",
+                        "interval": "2",
+                        "count": 0,
+                        "bymonth": [
+                            "2",
+                            "13"
+                        ]
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

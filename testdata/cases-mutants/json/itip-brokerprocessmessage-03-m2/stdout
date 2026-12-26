@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.1"],["method",{},"text","REQUEST"],["x-odd",{},"float",1000]],[["vevent",[["sequence",{},"integer",2],["uid",{},"text","foobar"]],[]]]]

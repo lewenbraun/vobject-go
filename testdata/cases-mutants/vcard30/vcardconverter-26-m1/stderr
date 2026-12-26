@@ -1,0 +1,10 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught TypeError: Sabre\VObject\Property\IntegerValue::getRawMimeDirValue(): Return value must be of type string, array returned in /home/lik2/projects/corgi-project/upstream/vobject/lib/Property/IntegerValue.php:35
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Property.php(213): Sabre\VObject\Property\IntegerValue->getRawMimeDirValue()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Component.php(312): Sabre\VObject\Property->serialize()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(378): Sabre\VObject\Component->serialize()
+#3 /home/lik2/projects/corgi-project/upstream/vobject/lib/Cli.php(189): Sabre\VObject\Cli->convert()
+#4 /home/lik2/projects/corgi-project/upstream/vobject/bin/vobject(26): Sabre\VObject\Cli->main()
+#5 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Property/IntegerValue.php on line 35

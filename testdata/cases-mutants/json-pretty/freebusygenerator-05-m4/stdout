@@ -1,0 +1,54 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar5"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "TENTATIVE"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    100
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2011-01-01T18:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "interval": "2",
+                        "count": 3
+                    }
+                ],
+                [
+                    "dtend",
+                    {
+                        "encoding": "BASE64"
+                    },
+                    "date-time",
+                    "2011-01-01T19:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

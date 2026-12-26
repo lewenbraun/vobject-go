@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+EMAIL:1@example.o\n😀\\:rg
+EMAIL:2@example.org
+EMAIL:3@example.org
+EMAIL:3@example.org
+END:VCARD

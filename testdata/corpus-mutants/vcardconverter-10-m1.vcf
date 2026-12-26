@@ -1,0 +1,7 @@
+BEGIN:VCARD
+	
+VERSION:4.0
+KIND:GROUP	
+MEMBER:mailto:someone@example.com
+MEMBER;X-TEXT="with:colon;semi,comma":mailto:sometwo@example.com
+END:VCARD

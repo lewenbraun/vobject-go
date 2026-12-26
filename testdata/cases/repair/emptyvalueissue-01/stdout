@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+DESCRIPTION:This is a description\nwith a linebreak and a \; \, and :
+UID:sabre-vobject-c94bf806-af29-418a-9dfe-86ad3a08b584
+DTSTAMP:20261023T001141Z
+END:VEVENT
+END:VCALENDAR

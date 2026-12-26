@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+FN:\n\;Evert Pot
+N:Pot;Evert;;;
+EMAIL;TYPE=INTERNET,WORK:evert@fruux.com
+BDAY:1985-04-07
+ITEM7.URL;VALUE=URI:http://www.rooftopsolutions.nl/
+UID:1f61e3f5-4dcc-4919-a0b5-db41d4986d21
+END:VCARD

@@ -1,0 +1,24 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "attach",
+                    {
+                        "fmttype": "application\/postscript",
+                        "type": [
+                            "home",
+                            "voice"
+                        ]
+                    },
+                    "uri",
+                    "ftp:\/\/example.com\/pub\/reports\/r-960812.ps"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+KIND:GROUP	
+MEMBER:mailto:someone@example.com
+MEMBER;X-TEXT="with:colon;semi,comma":mailto:sometwo@example.com
+UID:dc46cfcc-f2bb-419c-966b-4928986fa339
+END:VCARD

@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:
+UID:foo
+FN;X-DUP=1,2:Hi!
+N:A;;;;
+END:VCARD

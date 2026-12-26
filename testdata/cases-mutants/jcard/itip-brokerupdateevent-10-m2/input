@@ -1,0 +1,10 @@
+begin:VCALENDAR
+version:2.0
+begin:VEVENT
+UID:foobar
+attendee;CN=Strunk;PARTSTAT=ACCEPTED:mailto:strunk@example.org
+attendee;CN=One:mailto:one@example.org
+dtstart:20140716T120000Z
+dtend:20140716T130000Z
+END:VEVENT
+end:VCALENDAR

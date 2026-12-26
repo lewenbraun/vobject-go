@@ -1,0 +1,59 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "foo"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "count": 1,
+                        "byday": "1MO",
+                        "bysetpos": "-1",
+                        "byweekno": "1",
+                        "byhour": [
+                            "0",
+                            "23"
+                        ]
+                    }
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-16T13:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

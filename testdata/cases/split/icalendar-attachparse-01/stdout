@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+ATTACH;FMTTYPE=application/postscript:ftp://example.com/pub/reports/r-96081
+ 2.ps
+UID:802fd526d1a7765631ec29cfcc92cf17ba88d4ed-vobjectimport
+END:VEVENT
+END:VCALENDAR

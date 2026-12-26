@@ -1,0 +1,9 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m4.0[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mORG[0m[1;31m:[0m[0;32mAcme Co.[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=BINARY[0m[1;31m;[0m[0;34mENCODING=BASE64[0m[1;31m:[0m[0membedded binary stripped. (3 bytes)[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=DATE-TIME[0m[1;31m:[0m[0;32m20260101T100000[0m[0m
+[0m[1;33mFN[0m[1;31m:[0m[0;32mAcme Co.[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

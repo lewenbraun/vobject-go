@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (20150109T185;200Z) is not a correct DATE-TIME (property: "RECURRENCE-ID")
+  [ERROR] The supplied value (20150109T185;200Z) is not a correct DATE-TIME (property: "RECURRENCE-ID")
+  [ERROR] RECURRENCE-ID MUST NOT appear more than once in a VEVENT component

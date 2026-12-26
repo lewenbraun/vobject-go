@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [REPAIRED] Property is not valid UTF-8! Te\;â‚¬\nst€Ÿ (property: "SUMMARY")
+  [REPAIRED] PRODID MUST appear exactly once in a VCALENDAR component

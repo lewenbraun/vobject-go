@@ -1,0 +1,8 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 
+  [REPAIRED] Property is not valid UTF-8! –D0–\n–=D\n0–D0–\n–=D\n0–D0–\n–=D\n0–D0–\n–=D\n0–D0–\n (property: "TITLE")
+  [REPAIRED] VERSION MUST appear exactly once in a VCARD component
+  [REPAIRED] Adding a UID to a vCard property is recommended.
+vCard: 
+  [REPAIRED] VERSION MUST appear exactly once in a VCARD component
+  [REPAIRED] Adding a UID to a vCard property is recommended.

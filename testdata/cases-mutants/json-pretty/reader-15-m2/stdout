@@ -1,0 +1,18 @@
+[
+    "vcalendar",
+    [
+        [
+            "propname",
+            {
+                "paramname": "paramvalue",
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "unknown",
+            "propValue:an\\;\\n\ud83d\ude00otherrandomstring"
+        ]
+    ],
+    []
+]

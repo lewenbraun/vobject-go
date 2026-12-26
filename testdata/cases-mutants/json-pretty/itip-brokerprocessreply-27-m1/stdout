@@ -1,0 +1,45 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2\\;.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    3
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "attendee",
+                    {
+                        "rsvp": "TRUE"
+                    },
+                    "cal-address",
+                    "mailto:foo@example.org"
+                ],
+                [
+                    "organizer",
+                    {},
+                    "cal-address",
+                    "mailto:bar@example.org"
+                ]
+            ],
+            []
+        ]
+    ]
+]

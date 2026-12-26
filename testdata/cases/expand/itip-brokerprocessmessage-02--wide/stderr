@@ -1,0 +1,8 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught Error: Call to a member function getDateTime() on null in /home/lik2/projects/corgi-project/upstream/vobject/lib/Component/VEvent.php:64
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/Component/VCalendar.php(321): Sabre\VObject\Component\VEvent->isInTimeRange()
+#1 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(50): Sabre\VObject\Component\VCalendar->expand()
+#2 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(117): ExtendedCli->main()
+#3 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/Component/VEvent.php on line 64

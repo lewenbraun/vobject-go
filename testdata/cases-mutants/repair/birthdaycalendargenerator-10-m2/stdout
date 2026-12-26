@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION;X-LOWER=value:3.0
+N:Gump;Forrest;;Mr.;
+FN;ENCODING=B;X-UNKNOWN=;TYPE=VOICE:Forrest Gump
+UID;X-ODD=a=b:foo
+END:VCARD

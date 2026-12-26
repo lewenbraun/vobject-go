@@ -1,0 +1,39 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "email",
+            {
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "evert@fruux.com"
+        ],
+        [
+            "email",
+            {
+                "type": [
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "evert@fruux.com"
+        ]
+    ]
+]

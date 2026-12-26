@@ -1,0 +1,24 @@
+[
+    "vcalendar",
+    [
+        [
+            "priority",
+            {},
+            "integer",
+            0
+        ],
+        [
+            "propname",
+            {
+                "type": [
+                    "WORK",
+                    "VOICE",
+                    "PREF"
+                ]
+            },
+            "unknown",
+            "propValue"
+        ]
+    ],
+    []
+]

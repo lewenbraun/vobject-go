@@ -1,0 +1,1 @@
+["vcalendar",[],[["vevent",[["uid",{},"text","foobar"],["sequence",{},"integer",0],["dtstart",{"tzid":"Asia\/Kolkata"},"date-time","2014-08-11T22:00:00Z"],["rrule",{},"recur",{"freq":"MONTHLY","interval":"-1","byday":"5SU","byweekno":"53"}],["dtend",{},"date-time","2014-08-11T23:00:00Z"],["attendee",{"cn":"Two"},"cal-address","mailto:two@example.org"]],[]]]]

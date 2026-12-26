@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:foo
+FN:St\;\;eve
+TEL;PREF=1;TYPE=HOME:+1 555 666 777
+PHOTO:data:image/jpeg;base64,Zm9v
+PHOTO:data:image/gif,foo
+PHOTO;X-PARAM=FOO;X-UNKNOWN;X-UNKNOWN:data:image/png;base64,Zm9v
+PHOTO:http://example.org/foo.png
+X-ODD;VALUE=INTEGER:12
+KIND:ORG
+END:VCARD

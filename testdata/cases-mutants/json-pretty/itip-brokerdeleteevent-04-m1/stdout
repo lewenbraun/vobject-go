@@ -1,0 +1,37 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.1"
+        ],
+        [
+            "x-odd",
+            {},
+            "float",
+            1000
+        ]
+    ],
+    [
+        [
+            "vtodo",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ]
+            ],
+            []
+        ]
+    ]
+]

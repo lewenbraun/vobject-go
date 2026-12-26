@@ -1,0 +1,13 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32m**ANY**[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m**ANY**[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mForrest Gump's Birthday[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m:[0m[0;32m19850407[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m13[0m[1;31m;[0m[0;32m1[0m[1;31m;[0m[0;32m53[0m[1;31m,[0m[0;32m-1[0m[0m
+[0m[1;33mTRANSP[0m[1;31m:[0m[0;32mTRANSPARENT[0m[0m
+[0m[1;33mX-SABRE-BDAY[0m[1;31m;[0m[0;34mX-SABRE-VCARD-UID=foo[0m[1;31m;[0m[0;34mX-SABRE-VCARD-FN=Forrest Gump[0m[1;31m:[0m[0;32mBDAY	[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

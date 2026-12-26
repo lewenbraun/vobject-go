@@ -1,0 +1,7 @@
+BEGIN:VCARD
+PRIORITY:1.50
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 3.1.0//EN
+uid:foo
+fn:Cowboy Henk
+END:VCARD

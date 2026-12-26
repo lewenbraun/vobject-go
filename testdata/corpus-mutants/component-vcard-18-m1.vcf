@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION:4.0
+UID;HOME:foo
+ORG:Acme Co.
+end:VCARD

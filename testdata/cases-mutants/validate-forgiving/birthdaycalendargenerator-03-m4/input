@@ -1,0 +1,8 @@
+BEGIN:VCARD  
+VERSION:3.0
+N:Doe;John;;Mr.
+FN:J€ohn Doe
+BDAY:19820210
+UID:bar 
+END:VCARD  
+	

@@ -1,0 +1,41 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "1.0"
+        ],
+        [
+            "prodid",
+            {
+                "x-lower": "value"
+            },
+            "text",
+            "YoYo"
+        ]
+    ],
+    [
+        [
+            "vfreebusy",
+            [
+                [
+                    "uid",
+                    {
+                        "x-lower": "value"
+                    },
+                    "text",
+                    "some-random-id"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2014-04-02T18:02:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

@@ -1,0 +1,1 @@
+["vcard",[["version",{},"text","4.0"],["prodid",{},"text","-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"],["x-odd",{},"unknown","FREQ=DAILY\\;COUNT=2"],["kind",{},"text","GROUP"],["member",{},"uri","mailto:someone@example.com"],["member",{},"uri","mailto:sometwo@example.com"],["sequence",{},"unknown","0"]]]

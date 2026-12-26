@@ -1,0 +1,30 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "x-lower": "value"
+            },
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "description",
+                    {
+                        "encoding": "BASE64",
+                        "type": "VOICE"
+                    },
+                    "text",
+                    "This is a description\nwith a linebreak and a ; , and :"
+                ]
+            ],
+            []
+        ]
+    ]
+]

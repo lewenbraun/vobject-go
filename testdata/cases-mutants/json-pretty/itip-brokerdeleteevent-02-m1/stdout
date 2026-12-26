@@ -1,0 +1,91 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "\n;\u00e9foo"
+                ],
+                [
+                    "organizer",
+                    {
+                        "cn": "Strunk"
+                    },
+                    "cal-address",
+                    "mailto:strunk@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "One"
+                    },
+                    "cal-address",
+                    "mailto:one@example.org"
+                ],
+                [
+                    "attendee",
+                    {
+                        "cn": "Two"
+                    },
+                    "cal-address",
+                    "mailto:two@example.org"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "count": 0,
+                        "byday": [
+                            "-2SU",
+                            "5TH",
+                            "SA"
+                        ],
+                        "byyearday": [
+                            "1",
+                            "-1"
+                        ]
+                    }
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ]
+            ],
+            []
+        ]
+    ]
+]

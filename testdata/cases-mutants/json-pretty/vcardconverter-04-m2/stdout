@@ -1,0 +1,74 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Family",
+                "Johnson"
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Johnson Family"
+        ],
+        [
+            "tel",
+            {
+                "type": [
+                    "HOME",
+                    "VOICE"
+                ]
+            },
+            "text",
+            "555-12345-345"
+        ],
+        [
+            "adr",
+            {
+                "type": "HOME"
+            },
+            "text",
+            [
+                "",
+                "",
+                "100 Street Lane",
+                "Saubel Beach",
+                "ON",
+                "H0H0H0"
+            ]
+        ],
+        [
+            "rev",
+            {
+                "cn": [
+                    "Doe, John"
+                ]
+            },
+            "timestamp",
+            "2011-07-31T04:02:51Z"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "12345678"
+        ]
+    ]
+]

@@ -1,0 +1,21 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32m-//Apple Inc.//iCal 4.0.4//EN[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mTRANSP[0m[1;31m:[0m[0;32mOPAQUE[0m[0m
+[0m[1;33mDTEND[0m[1;31m:[0m[0;32m20070925T183000Z[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32muuid[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m19700101T000000Z[0m[0m
+[0m[1;33mLOCATION[0m[1;31m:[0m[0;32m[0m[0m
+[0m[1;33mDESCRIPTION[0m[1;31m:[0m[0;32m[0m[0m
+[0m[1;33mSTATUS[0m[1;31m;[0m[0;34mX-TEXT="with:colon;semi,comma"[0m[1;31m:[0m[0;32mCONFIRMED[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m18[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mStuff[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20070925T160000Z[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20070925T160000Z[0m[0m
+[0m[1;33mCREATED[0m[1;31m:[0m[0;32m20071004T144642Z[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m9[0m[1;31m,[0m[0;32m10[0m[1;31m;[0m[0;32mSU[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

@@ -1,0 +1,52 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Gump",
+                "Forrest",
+                "",
+                "Mr."
+            ]
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Forrest Gump"
+        ],
+        [
+            "bday",
+            {},
+            "date-and-or-time",
+            ""
+        ],
+        [
+            "uid",
+            {
+                "type": [
+                    "CELL",
+                    "VOICE"
+                ],
+                "utf-8": []
+            },
+            "text",
+            "foo"
+        ]
+    ]
+]

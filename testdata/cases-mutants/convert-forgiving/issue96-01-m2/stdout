@@ -1,0 +1,5 @@
+BEGIN:VCARD
+VERSION;PREF;WORK;CELL;ENCODING=QUOTED-PRINTABLE:2.1=0A
+SOURCE:Yahoo Contacts (http://contacts.yahoo.com)
+URL;CHARSET=utf-8:http://www.example.org
+END:VCARD

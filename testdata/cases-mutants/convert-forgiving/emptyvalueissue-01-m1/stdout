@@ -1,0 +1,8 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+GEO:90;180;7
+DESCRIPTION:T😀\nhis is a descr😀\,iption\nwith a linebreak and a \; \,
+  and :
+END:VEVENT
+END:VCALENDAR

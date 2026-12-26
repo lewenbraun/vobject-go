@@ -1,0 +1,23 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32m-//Apple Inc.//Mac OS X 10.8//EN[0m[0m
+[0m[1;33mCALSCALE[0m[1;31m:[0m[0;32mGREGORIAN[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mCREATED[0m[1;31m;[0m[0;34mVALUE=DATE-TIME[0m[1;31m:[0m[0;32m20120605T072109Z[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mD6716295-C10F-4B20-82F9-E1A3026C7DCF[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m:[0m[0;32m20120717[0m[0m
+[0m[1;33mTRANSP[0m[1;31m:[0m[0;32mTRANSPARENT[0m[0m
+[0m[1;33mSUMMARY[0m[1;31m:[0m[0;32mStart Vorbereitung[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mVALUE=DATE[0m[1;31m:[0m[0;32m20120716[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20120605T072115Z[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVALARM
+[0m[1;33mX-WR-ALARMUID[0m[1;31m:[0m[0;32mA99EDA6A-35EB-4446-B8BC-CDA3C60C627D[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mA99EDA6A-35EB-4446-B8BC-CDA3C60C627D[0m[0m
+[0m[1;33mTRIGGER[0m[1;31m:[0m[0;32m-PT15H[0m[0m
+[0m[1;33mX-APPLE-DEFAULT-ALARM[0m[1;31m:[0m[0;32mTRUE[0m[0m
+[0m[1;33mACTION[0m[1;31m;[0m[0;34mX-TEXT="a^nb^^c^'d"[0m[1;31m:[0m[0;32mAUDIO[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVALARM
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

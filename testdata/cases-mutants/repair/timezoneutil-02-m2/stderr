@@ -1,0 +1,4 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (16011332T030000) is not a correct DATE-TIME (property: "DTSTART")
+  [REPAIRED] PRODID MUST appear exactly once in a VCALENDAR component

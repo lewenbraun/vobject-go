@@ -1,0 +1,37 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/id"
+        ],
+        [
+            "x-odd",
+            {},
+            "unknown",
+            "\\\\:\u20ac"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo@test"
+                ]
+            ],
+            []
+        ]
+    ]
+]

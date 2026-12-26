@@ -1,0 +1,27 @@
+[
+    "vcalendar",
+    [
+        [
+            "summary",
+            {
+                "type": [
+                    "home",
+                    "voice",
+                    "HOME",
+                    "WORK"
+                ]
+            },
+            "text",
+            "propValue"
+        ],
+        [
+            "x-odd",
+            {
+                "encoding": "BASE64"
+            },
+            "binary",
+            "Zm9v"
+        ]
+    ],
+    []
+]

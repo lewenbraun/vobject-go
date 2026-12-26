@@ -1,0 +1,25 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "x-text": "with:colon;semi,comma"
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "kind",
+            {},
+            "text",
+            "INDIVIDUAL"
+        ]
+    ]
+]

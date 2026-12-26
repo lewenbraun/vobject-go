@@ -1,0 +1,7 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 3.0
+  [ERROR] ENCODING=8BIT is not valid for this document type. (property: "VERSION")
+  [ERROR] ENCODING=8BIT is not valid for this document type. (property: "VERSION")
+  [ERROR] Property is not valid UTF-8! foo-\,\,€bar - 😀� (property: "FN")
+  [ERROR] VERSION MUST appear exactly once in a VCARD component
+  [WARNING] Adding a UID to a vCard property is recommended.

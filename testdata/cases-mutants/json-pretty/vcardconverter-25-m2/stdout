@@ -1,0 +1,37 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "John Doe"
+        ],
+        [
+            "tel",
+            {
+                "type": "HOME"
+            },
+            "text",
+            "+1234"
+        ]
+    ]
+]

@@ -1,0 +1,9 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoobaé[0;35m\;[0;32mr11[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20110101T210000Z[0m[0m
+[0m[1;33mDURATION[0m[1;31m:[0m[0;32mPT1H[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=DURATION[0m[1;31m:[0m[0;32mP1DT2H[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

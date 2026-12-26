@@ -1,0 +1,9 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+URL;X-TEXT="with:colon;semi,comma";VALUE=URI:http://example.org/
+UID:sabre-vobject-d9ce1469-d4d7-4493-9c64-5698badc3b27
+DTSTAMP:20261023T023510Z
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN
+ :VCAR
+ D
+VERSI
+	ON:4.
+	0
+EMAIL
+	:1@ex
+	ample
+	.org
+EMAIL
+	;PREF
+	=3:2@
+	examp
+	le.or
+	g
+EMAIL
+ ;PREF
+ =2:3@
+ examp
+ le.or
+ g
+END:V
+	CARD

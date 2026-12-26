@@ -1,0 +1,45 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "type": "CELL"
+            },
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/id"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo@test"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-10-05T13:32:25Z"
+                ]
+            ],
+            [
+                [
+                    "available",
+                    [],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

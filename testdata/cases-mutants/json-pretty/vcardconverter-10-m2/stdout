@@ -1,0 +1,35 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "kind",
+            {},
+            "text",
+            "GROUP"
+        ],
+        [
+            "member",
+            {
+                "x-lower": "value"
+            },
+            "uri",
+            "mailto:someone@example.com"
+        ],
+        [
+            "member",
+            {
+                "x-unknown": null,
+                "type": "VOICE",
+                "encoding": "QUOTED-PRINTABLE"
+            },
+            "uri",
+            "mailto:sometwo@example.com"
+        ]
+    ]
+]

@@ -1,0 +1,7 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+iCalendar: 2.0
+  [ERROR] The supplied value (**ANY**) is not a correct DATE-TIME (property: "DTSTAMP")
+  [ERROR] The supplied value (**ANY**) is not a correct DATE-TIME (property: "DTSTAMP")
+  [ERROR] BYMONTH in RRULE must have value(s) between 1 and 12! (property: "RRULE")
+  [ERROR] DTSTAMP MUST appear exactly once in a VEVENT component
+  [ERROR] PRODID MUST appear exactly once in a VCALENDAR component

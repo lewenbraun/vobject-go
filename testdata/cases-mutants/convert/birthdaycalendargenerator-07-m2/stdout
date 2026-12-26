@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:
+N:Gump;Forrest;;Mr.;
+SEQUENCE:7.
+FN:Forrest Gump
+BDAY:--04-07
+UID:foo
+END:VCARD

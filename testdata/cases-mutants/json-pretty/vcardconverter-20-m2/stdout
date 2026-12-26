@@ -1,0 +1,37 @@
+[
+    "vcard",
+    [
+        [
+            "geo",
+            {},
+            "text",
+            "1e1;2e-1"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "x-odd",
+            {},
+            "boolean",
+            false
+        ],
+        [
+            "anniversary",
+            {
+                "group": "ITEM1"
+            },
+            "date-and-or-time",
+            "2008-12-10"
+        ]
+    ]
+]

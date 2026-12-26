@@ -1,0 +1,61 @@
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - errcheck
+    - govet
+    - staticcheck
+    - unused
+    - ineffassign
+    - revive
+    - gocritic
+    - gosec
+    - unparam
+    - errorlint
+    - funlen
+    - gocyclo
+    - nestif
+    - dupl
+    - goconst
+    - exhaustive
+    - misspell
+    - unconvert
+    - copyloopvar
+    - nolintlint
+  settings:
+    funlen:
+      lines: 40
+      statements: 25
+    gocyclo:
+      min-complexity: 12
+    nestif:
+      min-complexity: 4
+    goconst:
+      min-occurrences: 3
+    revive:
+      rules:
+        - name: exported
+          disabled: true
+        - name: package-comments
+          disabled: true
+    gosec:
+      excludes:
+        - G204
+        - G304
+  exclusions:
+    rules:
+      - path: internal/timezone/
+        linters:
+          - goconst
+      - path: _test\.go
+        linters:
+          - funlen
+          - goconst
+          - dupl
+
+formatters:
+  enable:
+    - gofmt
+    - gofumpt
+    - goimports

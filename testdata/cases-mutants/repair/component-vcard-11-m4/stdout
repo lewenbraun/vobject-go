@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:4.0
+FN;ENCODING=QUOTED-PRINTABLE;CHARSET=UTF-8;X-TEXT="with:colon;semi,comma":c
+ olon\;semi\,comma":John Doeété
+UID:foo
+END:VCARD

@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:3.0
+PERCENT-COMPLETE:abc
+EMAIL;TYPE=home:1@example.org
+EMAIL;TYPE=home:1@example.org
+EMAIL;TYPE=work:2@example.org
+UID:ae738b14-73b5-4c5e-b6ea-6dc29b31c631
+FN:1@example.org
+END:VCARD

@@ -1,0 +1,14 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mMETHOD[0m[1;31m:[0m[0;32mREPLY[0m[0m
+[0m[1;33mX-ODD[0m[1;31m;[0m[0;34mVALUE=BOOLEAN[0m[1;31m:[0m[0;32m[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoobar[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoobar[0m[0m
+[0m[1;33mREQUEST-STATUS[0m[1;31m:[0m[0;32m2.3[0;35m\;[0;32mz[0m[1;31m;[0m[0;32mfoo-bar![0;35m\;[0;32mz[0m[0m
+[0m[1;33mATTENDEE[0m[1;31m;[0m[0;34mPARTSTAT=ACCEPTED[0m[1;31m:[0m[0;32mmailto:foo@example.org[0m[0m
+[0m[1;33mORGANIZER[0m[1;31m:[0m[0;32mmailto:bar@example.org[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m2[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

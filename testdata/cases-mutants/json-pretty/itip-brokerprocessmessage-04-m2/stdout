@@ -1,0 +1,33 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "uid",
+                    {
+                        "type": "PREF",
+                        "encoding": "BASE64"
+                    },
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ]
+            ],
+            []
+        ]
+    ]
+]

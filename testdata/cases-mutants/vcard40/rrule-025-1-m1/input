@@ -1,0 +1,47 @@
+BEGIN
+	:VCAL
+	ENDAR
+VERSI
+	ON:2.
+	0
+PRODI
+	D:rru;CELL;VOICE:
+	le-te
+	sts
+BEGIN
+	:VEVE
+	NT
+UID:r\,é
+	rule-
+	025-1
+DTSTA
+	MP:20
+	11010
+	1T000
+	000Z
+DTSTA
+	RT:20
+	11010
+	3T000
+	000Z
+DURAT
+ ION:P
+ T1H
+RRULE
+	:FREQ
+	=MONT
+	HLY;C
+	OUNT=
+	10;BY
+	DAY=M
+	O,TU,
+	WE,TH
+	,FR;B
+	YSETP
+	OS=1,
+	-1
+END:V
+	EVENT
+END:V
+	CALEN
+	D

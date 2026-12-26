@@ -1,0 +1,31 @@
+[
+    "vcalendar",
+    [
+        [
+            "method",
+            {},
+            "text",
+            "CANCEL"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ]
+            ],
+            []
+        ]
+    ]
+]

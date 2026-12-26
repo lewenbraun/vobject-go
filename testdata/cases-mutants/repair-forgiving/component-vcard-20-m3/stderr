@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 4.0
+  [ERROR] ENCODING parameter is not valid in vCard 4. (property: "NICKNAME")
+  [REPAIRED] VERSION MUST appear exactly once in a VCARD component
+  [REPAIRED] The FN property must appear in the VCARD component exactly 1 time

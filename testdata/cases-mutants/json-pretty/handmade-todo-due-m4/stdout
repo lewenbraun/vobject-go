@@ -1,0 +1,109 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "x"
+        ]
+    ],
+    [
+        [
+            "vtodo",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2026-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "Europe\/Moscow"
+                    },
+                    "date-time",
+                    "2026-01-10T10:00:00"
+                ],
+                [
+                    "due",
+                    {
+                        "tzid": "America\/New_York"
+                    },
+                    "date-time",
+                    "2026-01-10T02:00:00"
+                ]
+            ],
+            []
+        ],
+        [
+            "vtodo",
+            [
+                [
+                    "geo",
+                    {},
+                    "float",
+                    [
+                        -0,
+                        180
+                    ]
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "2"
+                ],
+                [
+                    "dtstamp",
+                    {
+                        "tzid": "Europe\/Moscow"
+                    },
+                    "date-time",
+                    "2026-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date",
+                    "2026-01-10"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "YEARLY",
+                        "byday": [
+                            "2FR",
+                            "2TH"
+                        ],
+                        "bymonth": "12",
+                        "byyearday": "100",
+                        "byhour": "24"
+                    }
+                ],
+                [
+                    "due",
+                    {},
+                    "date-time",
+                    "2026-01-11T00:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

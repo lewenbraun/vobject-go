@@ -1,0 +1,94 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vtodo",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2012-10-03T06:49:31Z"
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "b848cb9a7bb16e464a06c222ca1f8102@examle.com"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "NEEDS-ACTION"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2012-10-05T00:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "DAILY",
+                        "until": "2026-03-01T10:00:00",
+                        "bymonthday": "-31",
+                        "wkst": "TH",
+                        "byyearday": [
+                            "1",
+                            "366"
+                        ],
+                        "byweekno": [
+                            "1",
+                            "-1"
+                        ]
+                    }
+                ],
+                [
+                    "summary",
+                    {},
+                    "text",
+                    "Task 1"
+                ],
+                [
+                    "categories",
+                    {
+                        "cn": "Doe, John"
+                    },
+                    "text",
+                    "AlarmCategory"
+                ]
+            ],
+            [
+                [
+                    "valarm",
+                    [
+                        [
+                            "trigger",
+                            {},
+                            "duration",
+                            "-PT10M"
+                        ],
+                        [
+                            "action",
+                            {},
+                            "text",
+                            "DISPLAY"
+                        ],
+                        [
+                            "description",
+                            {},
+                            "text",
+                            "Task 1"
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

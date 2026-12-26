@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+N:Gump\,x;Forrest\;z;\,y;Mr.\,y;
+BDAY:19850407
+UID:foo
+FN:Forrest\\ Gump\\\,x
+END:VCARD

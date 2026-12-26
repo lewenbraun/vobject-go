@@ -1,0 +1,11 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+PHP Fatal error:  Uncaught TypeError: Sabre\VObject\VCardConverter::convertProperty(): Argument #3 ($property) must be of type Sabre\VObject\Property, Sabre\VObject\Component given, called in /home/lik2/projects/corgi-project/upstream/vobject/lib/VCardConverter.php on line 58 and defined in /home/lik2/projects/corgi-project/upstream/vobject/lib/VCardConverter.php:69
+Stack trace:
+#0 /home/lik2/projects/corgi-project/upstream/vobject/lib/VCardConverter.php(58): Sabre\VObject\VCardConverter->convertProperty()
+#1 /home/lik2/projects/corgi-project/upstream/vobject/lib/Component/VCard.php(179): Sabre\VObject\VCardConverter->convert()
+#2 /home/lik2/projects/corgi-project/upstream/vobject/lib/BirthdayCalendarGenerator.php(104): Sabre\VObject\Component\VCard->convert()
+#3 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(252): Sabre\VObject\BirthdayCalendarGenerator->getResult()
+#4 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(70): ExtendedCli->runBirthdays()
+#5 /home/lik2/projects/corgi-project/tools/php/vobject-ext.php(318): ExtendedCli->main()
+#6 {main}
+  thrown in /home/lik2/projects/corgi-project/upstream/vobject/lib/VCardConverter.php on line 69

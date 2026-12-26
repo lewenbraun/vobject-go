@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["prodid",{},"text","rrule-tests"]],[["vevent",[["uid",{},"text","rrule-022-1"],["dtstamp",{},"date-time","2011-01-01T00:00:00Z"],["dtstart",{"tzid":"Europe\/Zurich"},"date-time","2023-01-01T02:30:00"],["duration",{},"duration","PT1H"],["rrule",{},"recur",{"freq":"MONTHLY","interval":"2","count":13,"byday":"SU"}]],[]]]]

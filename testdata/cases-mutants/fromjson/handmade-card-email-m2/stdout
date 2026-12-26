@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+EMAIL;TYPE=INTERNET:john@example.org
+ADR;TYPE=HOME;X-UNKNOWN=:;;Street;;;;
+ADR;TYPE=HOME:;;Street;;;;
+END:VCARD

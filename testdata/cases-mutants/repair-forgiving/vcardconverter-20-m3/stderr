@@ -1,0 +1,5 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 4.0
+  [ERROR] The supplied value (\,20081210) is not a correct DATE-AND-OR-TIME property (property: "ANNIVERSARY")
+  [REPAIRED] Adding a UID to a vCard property is recommended.
+  [ERROR] The FN property must appear in the VCARD component exactly 1 time

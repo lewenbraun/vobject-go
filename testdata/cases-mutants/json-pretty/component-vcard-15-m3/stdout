@@ -1,0 +1,45 @@
+[
+    "vcard",
+    [
+        [
+            "geo",
+            {},
+            "text",
+            "abc;def"
+        ],
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Doe",
+                "John",
+                "",
+                "",
+                "",
+                "",
+                ""
+            ]
+        ],
+        [
+            "fn",
+            {
+                "type": "WORK"
+            },
+            "text",
+            "John Doe"
+        ]
+    ]
+]

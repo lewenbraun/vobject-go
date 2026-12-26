@@ -1,0 +1,37 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "PRODID"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "0",
+                    {},
+                    "unknown",
+                    "test"
+                ],
+                [
+                    "x-odd",
+                    {},
+                    "utc-offset",
+                    "+05:30"
+                ]
+            ],
+            []
+        ]
+    ]
+]

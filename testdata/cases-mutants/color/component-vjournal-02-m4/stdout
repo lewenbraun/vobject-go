@@ -1,0 +1,11 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mYoYo[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVJOURNAL
+[0m[1;33mUID[0m[1;31m:[0m[0;32m12345678[0m[0m
+[0m[1;33mUID[0m[1;31m:[0m[0;32m12345678[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m:[0m[0;32m20140402T174100Z[0m[0m
+[0m[1;33mURL[0m[1;31m:[0m[0;32mhttp://example.org/[0m[0m
+[0m[1;33mURL[0m[1;31m:[0m[0;32mhttp://example.com/[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVJOURNAL
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

@@ -1,0 +1,3 @@
+begin:VCALENDAR
+PROPNAME;PARAMNAME=paramvalue;PARAMNAME2=paramvalue2:propValue
+END:VCALENDAR

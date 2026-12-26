@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+METHOD:R\;\nEPLY
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+BEGIN:VEVENT
+ATTENDEE;PARTSTAT=ACCEPTED:mailto:crasher@example.org
+ORGANIZER:mailto:bar@example.org
+SEQUENCE:2
+UID:foobar
+UID:foobar
+UID:sabre-vobject-869a5e7a-e93b-4dc3-8d6d-47bcf88ecc39
+DTSTAMP:20261023T023230Z
+END:VEVENT
+END:VCALENDAR

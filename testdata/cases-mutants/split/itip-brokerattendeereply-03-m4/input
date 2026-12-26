@@ -1,0 +1,148 @@
+BEGIN
+	:VCAL
+	ENDAR
+VERSI
+	ON:2.
+	1
+BEGIN
+ :VTIM
+ EZONE
+TZID:
+	(UTC+
+	01:00
+	) Bru
+	ssels
+	\, Co
+	penha
+	gen\,
+	 Madr
+	id\, 
+	Paris
+BEGIN
+	:DAYL
+	IGHT
+TZOFF
+	SETFR
+	OM:+0
+	100
+TZOFF
+	SETTO
+	:+020
+	0
+TZNAM
+ E:CES
+ T
+DTSTA
+	RT:19
+	70032
+	9T020
+	000
+RRULE
+	:FREQ
+	=YEAR
+	LY;BY
+	MONTH
+	=3;BY
+	DAY=-
+	1SU
+END:D
+ AYLIG
+ HT
+BEGIN
+	:STAN
+	DARD
+TZOFF
+ SETFR
+ OM:+0
+ 200
+TZOFF
+	SETTO
+	:+010
+	0
+TZNAM
+ E:CET
+DTSTA
+	RT:19
+	70102
+	5T030
+	000
+RRULE
+ :FREQ
+ =YEAR
+ LY;BY
+ MONTH
+ =10;B
+ YDAY=
+ -1SU
+END:S
+	TANDA
+	RD
+END:V
+ TIMEZ
+ ONE
+BEGIN
+	:VEVE
+	NT
+UID:f
+	oobar
+SUMMA
+	RY:B-
+	day p
+	arty
+SEQUE
+ NCE:a
+ bc
+ORGAN
+	IZER;
+	CN=St
+	runk:
+	mailt
+	o:str
+	unk@e
+	xampl
+	e.org
+ATTEN
+ DEE;C
+ N=One
+ :mail
+ to:on
+ e@exa
+ mple.
+ org
+DTSTA
+	RT;TZ
+	ID="(
+	UTC+0
+	1:00)
+	 Brus
+	sels,
+	 Cope
+	nhage
+	n, Ma
+	drid,
+	 Pari
+	s":20
+	14071
+	6T120
+	000Z
+DTEND
+ ;TZID
+ ="(UT
+ C+01:
+ 00) B
+ russe
+ ls, C
+ openh
+ agen,
+  Madr
+ id, P
+ aris"
+ :2014
+ 0716T
+ 13000
+	0Z
+END:V
+ EVENT
+END:V
+ CALEN
+ DAR

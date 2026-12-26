@@ -1,0 +1,19 @@
+begin:VCALENDAR
+VERSION:1.0
+begin:VEVENT
+uid:foobar
+summary:B-day party
+SEQUENCE:1
+DTSTART:20140716T120000Z
+rrule:FREQ=DAILY
+END:VEVENT
+begin:VEVENT
+uid:foobar
+recurrence-id:20140717T120000Z
+SUMMARY:B-day party
+sequence:abc
+organizer;CN=Strunk:mailto:strunk@example.org
+DTSTART:20140717T120000Z
+RRULE:FREQ=DAILY
+END:VEVENT
+END:VCALENDAR

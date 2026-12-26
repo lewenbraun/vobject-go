@@ -1,0 +1,74 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/id"
+        ]
+    ],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo@test"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-10-05T13:32:25Z"
+                ]
+            ],
+            [
+                [
+                    "available",
+                    [
+                        [
+                            "dtstamp",
+                            {},
+                            "date-time",
+                            "2011-10-05T13:32:25Z"
+                        ],
+                        [
+                            "dtstart",
+                            {},
+                            "date-time",
+                            "2011-10-05T13:32:25Z"
+                        ],
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "MONTHLY",
+                                "interval": "2",
+                                "count": 25,
+                                "byday": [
+                                    "2SA",
+                                    "5SU"
+                                ],
+                                "bysetpos": [
+                                    "1",
+                                    "-1"
+                                ]
+                            }
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "bae5d57a98"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "byday": [
+                            "0MO",
+                            "0TU",
+                            "0WE",
+                            "0TH",
+                            "0FR"
+                        ],
+                        "interval": "1"
+                    }
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date",
+                    "2013-04-01"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date",
+                    "2013-04-02"
+                ]
+            ],
+            []
+        ]
+    ]
+]

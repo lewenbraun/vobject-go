@@ -1,0 +1,79 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2013-07-11T05:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2013-07-11T05:30:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "HOURLY",
+                        "interval": "1",
+                        "count": 0,
+                        "bymonth": "13",
+                        "byhour": "0"
+                    }
+                ]
+            ],
+            []
+        ],
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foo"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2013-07-19T05:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2013-07-19T05:30:00Z"
+                ],
+                [
+                    "recurrence-id",
+                    {},
+                    "date-time",
+                    "2013-07-12T05:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

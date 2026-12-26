@@ -1,0 +1,60 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {
+                "x-text": "with:colon;semi,comma"
+            },
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    2
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "until": "2026-03-01T10:00:00",
+                        "byday": "-2TH",
+                        "bymonthday": [
+                            "31",
+                            "1"
+                        ],
+                        "byhour": "23"
+                    }
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-16T13:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

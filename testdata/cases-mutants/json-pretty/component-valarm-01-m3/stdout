@@ -1,0 +1,101 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vtodo",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2012-10-03T06:49:31Z"
+                ],
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "b848cb9a7bb16e464a06c222ca1f8102@examle.com"
+                ],
+                [
+                    "status",
+                    {},
+                    "text",
+                    "NEEDS-ACTION"
+                ],
+                [
+                    "geo",
+                    {},
+                    "float",
+                    [
+                        0,
+                        0
+                    ]
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2012-10-05T00:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "count": 25,
+                        "wkst": [
+                            "TH",
+                            "MO"
+                        ],
+                        "byweekno": "1"
+                    }
+                ],
+                [
+                    "summary",
+                    {
+                        "type": [
+                            "home",
+                            "voice"
+                        ]
+                    },
+                    "text",
+                    "Task 1"
+                ],
+                [
+                    "categories",
+                    {},
+                    "text",
+                    "AlarmCategory"
+                ]
+            ],
+            [
+                [
+                    "valarm",
+                    [
+                        [
+                            "trigger",
+                            {},
+                            "duration",
+                            "-PT10M"
+                        ],
+                        [
+                            "action",
+                            {},
+                            "text",
+                            "DISPLAY"
+                        ],
+                        [
+                            "description",
+                            {},
+                            "text",
+                            "Task 1"
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

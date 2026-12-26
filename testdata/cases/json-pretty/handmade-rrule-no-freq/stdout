@@ -1,0 +1,52 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "x"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "1"
+                ],
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2026-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2026-01-01T10:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "count": 0,
+                        "interval": "2"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

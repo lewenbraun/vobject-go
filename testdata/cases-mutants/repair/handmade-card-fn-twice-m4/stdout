@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:A
+FN:B
+N;TYPE=PREF:Doe;John;Q;Mr;Jr
+KIND:individual
+KIND:group
+UID:7e7edbd4-00b5-4213-ba1f-a65a078f10f8
+END:VCARD

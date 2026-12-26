@@ -1,0 +1,65 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "rrule-tests"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "dtstamp",
+                    {},
+                    "date-time",
+                    "2011-01-01T00:00:00Z"
+                ],
+                [
+                    "dtstart",
+                    {
+                        "tzid": "Europe\/Zurich"
+                    },
+                    "date-time",
+                    "2023-01-01T02:15:00"
+                ],
+                [
+                    "duration",
+                    {},
+                    "duration",
+                    "PT1H"
+                ],
+                [
+                    "percent-complete",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "MONTHLY",
+                        "count": 0,
+                        "wkst": [
+                            "SU",
+                            "TH"
+                        ],
+                        "byhour": "23"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

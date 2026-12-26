@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+BEGIN:VEVENT
+SUMMARY;X-DUP=1;X-DUP=2:Weekly meeting
+UID:foobar
+sequence:1
+dtstart;VALUE=DATE:20140811
+rrule:FREQ=WEEKLY
+organizer;LANGUAGE=en-US;LANGUAGE=de:mailto:organizer@example.org
+attendee:mailto:one@example.org
+END:VEVENT
+END:VCALENDAR

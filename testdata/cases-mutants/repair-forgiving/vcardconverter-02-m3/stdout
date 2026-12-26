@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:Steve
+TEL;PREF=1;TYPE=HOME:+1 555 666 777
+ITEM1.TEL:+1 444 555 666
+GEO:-0.0\;180
+ITEM1.X-ABLABEL:CustomLabel
+PHOTO;TYPE=HOME;VALUE=URI:data:image/jpeg;base64\,Zm9v
+PHOTO;VALUE=URI:data:image/gif;base64\,Zm9v
+PHOTO;VALUE=URI:http://example.org/foo.png
+UID:df8ea922-8c3b-41ed-b319-1b594f5dde96
+END:VCARD

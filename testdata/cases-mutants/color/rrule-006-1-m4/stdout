@@ -1,0 +1,12 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m2.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mrrule-tests[0m[0m
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mrrule-006-1[0m[0m
+[0m[1;33mDTSTAMP[0m[1;31m;[0m[0;34mX-EMPTY=[0m[1;31m:[0m[0;32m20110101T000000Z[0m[0m
+[0m[1;33mDTSTART[0m[1;31m:[0m[0;32m20140801T180300Z[0m[0m
+[0m[1;33mDURATION[0m[1;31m:[0m[0;32mPT1H[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m5[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

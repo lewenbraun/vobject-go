@@ -1,0 +1,7 @@
+BEGIN:VCARD
+VERSION:4.0
+EMAIL:1@example.org
+EMAIL;PREF=3:2@example.org
+EMAIL;PREF=2:3@example.org
+X-ODD;VALUE=INTEGER:12
+END:VCARD

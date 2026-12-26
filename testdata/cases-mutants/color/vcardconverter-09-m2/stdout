@@ -1,0 +1,9 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCARD
+[0m[1;33mVERSION[0m[1;31m:[0m[0;32m3.0[0m[0m
+[0m[1;33mPRODID[0m[1;31m:[0m[0;32mfooé[0m[0m
+[0m[1;33mX-ADDRESSBOOKSERVER-KIND[0m[1;31m:[0m[0;32mGROUP[0m[0m
+[0m[1;33mX-ADDRESSBOOKSERVER-MEMBER[0m[1;31m:[0m[0;32mmailto:someone@example.com[0m[0m
+[0m[1;33mX-ADDRESSBOOKSERVER-MEMBER[0m[1;31m:[0m[0;32mmailto:sometwo@example.com[0m[0m
+[0m[1;33mSEQUENCE[0m[1;31m:[0m[0;32m-12[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCARD
+[0m

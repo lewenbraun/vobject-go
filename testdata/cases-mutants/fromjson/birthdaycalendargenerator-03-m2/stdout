@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Doe\;z;John\;z;\,y;Mr.\,y;
+FN:John D😀oe
+ATTACH;VALUE=URI:data:application/octet-stream;base64\,Zm9vYmFy
+BDAY:1982-02-10
+UID:bar
+END:VCARD

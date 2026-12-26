@@ -1,0 +1,57 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "x"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {
+                        "utf-8": null,
+                        "encoding": "QUOTED-PRINTABLE"
+                    },
+                    "text",
+                    "1"
+                ],
+                [
+                    "attach",
+                    {
+                        "encoding": "BASE64"
+                    },
+                    "binary",
+                    "Zm9vYmFy"
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2026-01-01T10:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "count": 0,
+                        "interval": "2"
+                    }
+                ]
+            ],
+            []
+        ]
+    ]
+]

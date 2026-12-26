@@ -1,0 +1,68 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Steve"
+        ],
+        [
+            "tel",
+            {
+                "pref": "1",
+                "type": "HOME"
+            },
+            "text",
+            "+1 555 666 777"
+        ],
+        [
+            "tel",
+            {
+                "group": "ITEM1"
+            },
+            "text",
+            "+1 444 555 666"
+        ],
+        [
+            "geo",
+            {},
+            "text",
+            "-0.0;180"
+        ],
+        [
+            "x-ablabel",
+            {
+                "group": "ITEM1"
+            },
+            "unknown",
+            "CustomLabel"
+        ],
+        [
+            "photo",
+            {
+                "type": "HOME"
+            },
+            "uri",
+            "data:image\/jpeg;base64,Zm9v"
+        ],
+        [
+            "photo",
+            {},
+            "uri",
+            "data:image\/gif;base64,Zm9v"
+        ],
+        [
+            "photo",
+            {},
+            "uri",
+            "http:\/\/example.org\/foo.png"
+        ]
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    "vcalendar",
+    [],
+    [
+        [
+            "vavailability",
+            [
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2010-01-01T00:00:00Z"
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2012-01-01T00:00:00Z"
+                ],
+                [
+                    "busytype",
+                    {},
+                    "text",
+                    "BUSY-TENTAT\\:\nIVE"
+                ]
+            ],
+            [
+                [
+                    "available",
+                    [
+                        [
+                            "rrule",
+                            {},
+                            "recur",
+                            {
+                                "freq": "WEEKLY",
+                                "byday": [
+                                    "MO",
+                                    "TU",
+                                    "WE",
+                                    "TH",
+                                    "FR"
+                                ]
+                            }
+                        ]
+                    ],
+                    []
+                ]
+            ]
+        ]
+    ]
+]

@@ -1,0 +1,6 @@
+BEGIN:VCARD
+VERSION:3.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+FN;CHARSET=iSo-8859-1:Euro
+N;CHARSET=utf-8:Test2;;;;
+END:VCARD

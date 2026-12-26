@@ -1,0 +1,6 @@
+[0;32msabre/vobject [0m[1;33m5.0.0[0m
+vCard: 4.
+,0
+  [ERROR] Only vcard version 4.0 (RFC6350), version 3.0 (RFC2426) or version 2.1 (icm-vcard-2.1) are supported.
+  [WARNING] Adding a UID to a vCard property is recommended.
+  [ERROR] The FN property must appear in the VCARD component exactly 1 time

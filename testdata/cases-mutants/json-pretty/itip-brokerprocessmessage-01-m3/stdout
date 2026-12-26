@@ -1,0 +1,43 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ],
+        [
+            "method",
+            {},
+            "text",
+            "REQUEST"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "uid",
+                    {
+                        "type": [
+                            "CELL",
+                            "PREF"
+                        ],
+                        "utf-8": null
+                    },
+                    "text",
+                    "foobar"
+                ]
+            ],
+            []
+        ]
+    ]
+]

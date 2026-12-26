@@ -1,0 +1,54 @@
+[
+    "vcalendar",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "2.0"
+        ]
+    ],
+    [
+        [
+            "vevent",
+            [
+                [
+                    "uid",
+                    {},
+                    "text",
+                    "foobar"
+                ],
+                [
+                    "sequence",
+                    {},
+                    "integer",
+                    1
+                ],
+                [
+                    "dtstart",
+                    {},
+                    "date-time",
+                    "2014-07-16T12:00:00Z"
+                ],
+                [
+                    "rrule",
+                    {},
+                    "recur",
+                    {
+                        "freq": "SECONDLY",
+                        "count": 7,
+                        "byday": "5FR",
+                        "byyearday": "366"
+                    }
+                ],
+                [
+                    "dtend",
+                    {},
+                    "date-time",
+                    "2014-07-16T13:00:00Z"
+                ]
+            ],
+            []
+        ]
+    ]
+]

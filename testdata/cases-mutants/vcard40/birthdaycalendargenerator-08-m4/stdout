@@ -1,0 +1,9 @@
+BEGIN:VCARD
+VERSION:4.0
+PRODID:-//Sabre//Sabre VObject 5.0.0//EN
+N:Gump;Forrest;;Mr.;
+FN:\nForre\nst Gu\nmp√\n©tC3©
+BDAY:foo
+X-SABRE-BDAY;X-SABRE-VCARD-UID=foo;X-SABRE-VCARD-FN=Forrest Gump::\\:\n\\:B
+ DAY
+END:VCARD

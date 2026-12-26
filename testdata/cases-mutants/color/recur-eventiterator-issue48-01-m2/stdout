@@ -1,0 +1,17 @@
+[1;36mBEGIN[0m[1;31m:[0m[1;33mVCALENDAR
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mGEO[0m[1;31m:[0m[0;32m10[0m[1;31m;[0m[0;32m0.2[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m:[0m[0;32m20130710T120000[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m:[0m[0;32m20130710T110000[0m[0m
+[0m[1;33mRRULE[0m[1;31m:[0m[0;32mDAILY[0m[1;31m;[0m[0;32m20130712T195959Z[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mBEGIN[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;33mUID[0m[1;31m:[0m[0;32mfoo[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m:[0m[0;32m20130713T120000[0m[0m
+[0m[1;33mDTEND[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m:[0m[0;32m20130713T120000[0m[0m
+[0m[1;33mDTSTART[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m;[0m[0;34mX-EMPTY=[0m[1;31m:[0m[0;32m20130713T110000[0m[0m
+[0m[1;33mRECURRENCE-ID[0m[1;31m;[0m[0;34mTZID=Europe/Moscow[0m[1;31m:[0m[0;32m20130711T110000[0m[0m
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVEVENT
+[0m[1;36mEND[0m[1;31m:[0m[1;33mVCALENDAR
+[0m

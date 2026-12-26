@@ -1,0 +1,1 @@
+["vcalendar",[["version",{},"text","2.0"],["method",{},"text","R;\u00e9\nEPLY"]],[["vevent",[["sequence",{},"integer",2],["uid",{},"text","foobar"],["attendee",{"partstat":"ACCEPTED"},"cal-address","mailto:foo@example.org"],["organizer",{},"cal-address","mailto:bar@example.org"]],[]]]]

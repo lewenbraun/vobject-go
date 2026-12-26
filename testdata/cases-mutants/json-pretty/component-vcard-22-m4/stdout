@@ -1,0 +1,27 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {
+                "encoding": "BASE64",
+                "utf-8": null,
+                "type": "HOME"
+            },
+            "text",
+            "4.0"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ],
+        [
+            "email",
+            {},
+            "text",
+            "1@example.org"
+        ]
+    ]
+]

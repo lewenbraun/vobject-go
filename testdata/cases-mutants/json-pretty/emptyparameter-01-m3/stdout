@@ -1,0 +1,55 @@
+[
+    "vcard",
+    [
+        [
+            "version",
+            {},
+            "text",
+            "4.0"
+        ],
+        [
+            "prodid",
+            {},
+            "text",
+            "-\/\/Sabre\/\/Sabre VObject 5.0.0\/\/EN"
+        ],
+        [
+            "n",
+            {},
+            "text",
+            [
+                "Doe",
+                "Jon",
+                "",
+                "",
+                ""
+            ]
+        ],
+        [
+            "x-odd",
+            {},
+            "uri",
+            "data:application\/octet-stream;base64,Zm9v"
+        ],
+        [
+            "fn",
+            {},
+            "text",
+            "Jon Doe"
+        ],
+        [
+            "email",
+            {
+                "x-intern": []
+            },
+            "text",
+            "foo@example.org"
+        ],
+        [
+            "uid",
+            {},
+            "text",
+            "foo"
+        ]
+    ]
+]
